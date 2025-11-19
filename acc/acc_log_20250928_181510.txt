@@ -1,0 +1,846 @@
+*** ADAPTIVE CRUISE CONTROL LOG ***
+*** START TIME: 2025-09-28 18:15:10.971952 ***
+------------------------------------------------------------
+18:15:10.972: Starting Adaptive Cruise Control System
+18:15:11.085: Camera initialized successfully
+18:15:11.109: Radar initialized on channel 1
+18:15:11.110: GNSS initialized on /dev/ttyTHS1
+18:15:11.111: GNSS monitoring started
+18:15:11.111: Radar monitoring started
+18:15:11.112: ACC control loop started
+18:15:11.113: Camera display started
+18:15:11.113: All systems started successfully
+18:15:11.116: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:11.222: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:11.328: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:11.433: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:11.537: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:11.641: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:11.746: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:11.850: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:11.955: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:12.061: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:12.166: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:12.272: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:12.379: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:12.485: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:12.591: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:12.697: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:12.804: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:12.910: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:13.016: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:13.122: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:13.228: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:13.334: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:13.440: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:13.547: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:13.654: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:13.760: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:13.867: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:13.973: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:14.079: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:14.186: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:14.292: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:14.399: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:14.505: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:14.611: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:14.717: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:14.823: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:14.929: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:15.035: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:15.141: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:15.248: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:15.354: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:15.460: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:15.566: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:15.672: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:15.779: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:15.885: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:15.991: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:16.097: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:16.204: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:16.310: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:16.417: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:16.523: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:16.629: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:16.736: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:16.840: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:16.947: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:17.053: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:17.158: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:17.263: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:17.370: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:17.474: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:17.579: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:17.686: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:17.792: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:17.899: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:18.005: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:18.111: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:18.216: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:18.322: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:18.427: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:18.531: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:18.637: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:18.743: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:18.848: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:18.955: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:19.061: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:19.166: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:19.272: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:19.378: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:19.483: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:19.589: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:19.695: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:19.800: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:19.907: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:20.011: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:20.117: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:20.223: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:20.329: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:20.435: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:20.541: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:20.647: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:20.753: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 6.6m
+18:15:20.859: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 6.8m
+18:15:20.965: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 7.2m
+18:15:21.071: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 7.4m
+18:15:21.177: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 7.6m
+18:15:21.283: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 7.8m
+18:15:21.388: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 7.8m
+18:15:21.494: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 8.0m
+18:15:21.600: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 8.1m
+18:15:21.706: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 8.1m
+18:15:21.812: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 8.1m
+18:15:21.918: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 8.1m
+18:15:22.024: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 8.1m
+18:15:22.130: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 8.1m
+18:15:22.237: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 8.1m
+18:15:22.342: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 8.1m
+18:15:22.448: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 8.1m
+18:15:22.554: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 8.1m
+18:15:22.660: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 8.1m
+18:15:22.765: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 6.8m
+18:15:22.871: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 6.7m
+18:15:22.976: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 6.6m
+18:15:23.082: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 6.5m
+18:15:23.189: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 6.1m
+18:15:23.295: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 6.0m
+18:15:23.401: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 5.9m
+18:15:23.508: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 5.8m
+18:15:23.613: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 5.7m
+18:15:23.719: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 5.6m
+18:15:23.825: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 5.4m
+18:15:23.930: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 5.2m
+18:15:24.036: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 5.1m
+18:15:24.143: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 5.1m
+18:15:24.248: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 5.0m
+18:15:24.355: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 4.9m
+18:15:24.461: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 5.0m
+18:15:24.567: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 4.9m
+18:15:24.673: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 4.8m
+18:15:24.779: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 4.8m
+18:15:24.884: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 4.7m
+18:15:24.991: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 4.5m
+18:15:25.096: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 4.5m
+18:15:25.201: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 4.4m
+18:15:25.306: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 4.3m
+18:15:25.413: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 4.1m
+18:15:25.518: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 4.1m
+18:15:25.624: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.8m
+18:15:25.730: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.7m
+18:15:25.836: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.6m
+18:15:25.942: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.5m
+18:15:26.048: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.4m
+18:15:26.154: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:15:26.261: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:15:26.367: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:15:26.474: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:15:26.580: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:15:26.686: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:15:26.792: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:15:26.898: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:15:27.004: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:15:27.111: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:15:27.217: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:15:27.323: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:15:27.429: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:15:27.535: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:15:27.641: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:15:27.747: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:15:27.853: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:15:27.960: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:15:28.066: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:28.172: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:28.278: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:28.384: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:28.491: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:28.597: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:28.703: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:28.808: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:28.914: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:29.020: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:29.126: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:29.232: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:29.338: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:29.445: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:29.550: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:29.656: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:29.762: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:29.868: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:29.974: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:30.080: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:30.186: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:30.293: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:30.398: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:30.505: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:30.611: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:30.717: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:30.823: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:30.929: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:31.036: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:31.142: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:31.248: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:31.354: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:31.461: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:31.567: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:31.673: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:31.780: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:31.886: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:31.992: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:32.099: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:32.205: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:32.311: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:32.420: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:32.526: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:32.632: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:32.738: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:32.844: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:32.950: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:33.056: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:33.163: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:33.269: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:33.375: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:33.482: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:33.588: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:33.694: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:33.800: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:33.906: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:34.013: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:34.119: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:34.225: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:34.332: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:34.438: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:34.544: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:34.650: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm
+18:15:34.719: ACC ACTIVATED - Cruise control enabled
+18:15:34.757: Control: Brake: 15% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:34.864: Control: Brake: 10% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:34.969: Control: Throttle: 3% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:35.076: Control: Throttle: 6% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:35.182: Control: Throttle: 9% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:35.288: Control: Throttle: 12% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:35.395: Control: Throttle: 15% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:35.501: Control: Throttle: 18% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:35.607: Control: Throttle: 21% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:35.713: Control: Throttle: 24% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:35.819: Control: Throttle: 27% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:35.926: Control: Throttle: 30% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:36.032: Control: Throttle: 33% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:36.138: Control: Throttle: 36% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:36.244: Control: Throttle: 39% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:36.350: Control: Throttle: 42% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:36.457: Control: Throttle: 45% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:36.563: Control: Throttle: 48% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:36.669: Control: Throttle: 51% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:36.775: Control: Throttle: 54% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:36.881: Control: Throttle: 57% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:36.987: Control: Throttle: 60% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:37.094: Control: Throttle: 63% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:37.200: Control: Throttle: 66% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:37.306: Control: Throttle: 69% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:37.412: Control: Throttle: 72% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:37.519: Control: Throttle: 75% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:37.625: Control: Throttle: 78% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:37.731: Control: Throttle: 81% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:37.837: Control: Throttle: 84% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:37.943: Control: Throttle: 87% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:38.049: Control: Throttle: 90% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:38.156: Control: Throttle: 93% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:38.262: Control: Throttle: 96% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:38.369: Control: Throttle: 99% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:38.475: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:38.581: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:38.687: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:38.794: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:38.900: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:39.006: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:39.112: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:39.218: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:39.325: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:39.431: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:39.535: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:39.641: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:39.747: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:39.852: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:39.958: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:40.065: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:40.171: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:40.277: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:40.383: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:40.489: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:40.596: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:40.702: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:40.809: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:40.915: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:41.021: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:41.127: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:41.228: FOLLOWING: 12.8m - Target speed: 20.9 km/h
+18:15:41.233: Control: Throttle: 100% | Speed: 0.0/20.9 km/h | Distance: 12.8m
+18:15:41.334: FOLLOWING: 13.1m - Target speed: 21.5 km/h
+18:15:41.340: Control: Throttle: 100% | Speed: 0.0/21.5 km/h | Distance: 13.1m
+18:15:41.441: FOLLOWING: 13.4m - Target speed: 22.1 km/h
+18:15:41.447: Control: Throttle: 100% | Speed: 0.0/22.1 km/h | Distance: 13.7m
+18:15:41.548: FOLLOWING: 13.7m - Target speed: 22.7 km/h
+18:15:41.553: Control: Throttle: 100% | Speed: 0.0/22.7 km/h | Distance: 13.7m
+18:15:41.654: FOLLOWING: 14.4m - Target speed: 24.0 km/h
+18:15:41.659: Control: Throttle: 100% | Speed: 0.0/24.0 km/h | Distance: 14.4m
+18:15:41.760: FOLLOWING: 14.8m - Target speed: 24.7 km/h
+18:15:41.766: Control: Throttle: 100% | Speed: 0.0/24.7 km/h | Distance: 15.1m
+18:15:41.866: FREE DRIVING: 15.4m - Cruising at 25.0 km/h
+18:15:41.872: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 15.4m
+18:15:41.973: FREE DRIVING: 15.7m - Cruising at 25.0 km/h
+18:15:41.978: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 15.7m
+18:15:42.079: FREE DRIVING: 16.0m - Cruising at 25.0 km/h
+18:15:42.085: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 16.3m
+18:15:42.185: FREE DRIVING: 16.6m - Cruising at 25.0 km/h
+18:15:42.191: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 16.6m
+18:15:42.292: FREE DRIVING: 16.9m - Cruising at 25.0 km/h
+18:15:42.296: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 16.9m
+18:15:42.396: FREE DRIVING: 17.1m - Cruising at 25.0 km/h
+18:15:42.400: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 17.1m
+18:15:42.501: FREE DRIVING: 17.6m - Cruising at 25.0 km/h
+18:15:42.506: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 17.6m
+18:15:42.607: FREE DRIVING: 17.8m - Cruising at 25.0 km/h
+18:15:42.613: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 17.8m
+18:15:42.714: FREE DRIVING: 18.0m - Cruising at 25.0 km/h
+18:15:42.720: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 18.0m
+18:15:42.821: FREE DRIVING: 18.0m - Cruising at 25.0 km/h
+18:15:42.826: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 18.0m
+18:15:42.927: FREE DRIVING: 18.0m - Cruising at 25.0 km/h
+18:15:42.932: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 18.0m
+18:15:43.033: FREE DRIVING: 18.0m - Cruising at 25.0 km/h
+18:15:43.039: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 18.0m
+18:15:43.139: FREE DRIVING: 18.0m - Cruising at 25.0 km/h
+18:15:43.144: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 18.0m
+18:15:43.245: FREE DRIVING: 18.0m - Cruising at 25.0 km/h
+18:15:43.249: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 18.0m
+18:15:43.350: FREE DRIVING: 18.0m - Cruising at 25.0 km/h
+18:15:43.355: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 18.0m
+18:15:43.456: FREE DRIVING: 18.0m - Cruising at 25.0 km/h
+18:15:43.462: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 18.0m
+18:15:43.562: FREE DRIVING: 18.0m - Cruising at 25.0 km/h
+18:15:43.568: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 18.0m
+18:15:43.668: FREE DRIVING: 18.0m - Cruising at 25.0 km/h
+18:15:43.674: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 18.0m
+18:15:43.775: FREE DRIVING: 18.0m - Cruising at 25.0 km/h
+18:15:43.780: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 18.0m
+18:15:43.881: FREE DRIVING: 18.0m - Cruising at 25.0 km/h
+18:15:43.887: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 18.0m
+18:15:43.988: FREE DRIVING: 18.0m - Cruising at 25.0 km/h
+18:15:43.994: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 18.0m
+18:15:44.094: FREE DRIVING: 18.0m - Cruising at 25.0 km/h
+18:15:44.100: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 18.0m
+18:15:44.201: FREE DRIVING: 18.0m - Cruising at 25.0 km/h
+18:15:44.206: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 18.0m
+18:15:44.307: FREE DRIVING: 18.0m - Cruising at 25.0 km/h
+18:15:44.313: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 18.0m
+18:15:44.414: FREE DRIVING: 18.0m - Cruising at 25.0 km/h
+18:15:44.419: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 18.0m
+18:15:44.520: FREE DRIVING: 18.0m - Cruising at 25.0 km/h
+18:15:44.526: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 18.0m
+18:15:44.626: FREE DRIVING: 18.0m - Cruising at 25.0 km/h
+18:15:44.632: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 18.0m
+18:15:44.738: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:44.845: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:44.951: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:45.057: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:45.164: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:45.270: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:45.377: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:45.482: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:45.587: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:45.692: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:45.793: FOLLOWING: 12.6m - Target speed: 20.7 km/h
+18:15:45.799: Control: Throttle: 100% | Speed: 0.0/20.7 km/h | Distance: 12.6m
+18:15:45.899: FOLLOWING: 12.1m - Target speed: 19.8 km/h
+18:15:45.905: Control: Throttle: 100% | Speed: 0.0/19.8 km/h | Distance: 12.1m
+18:15:46.006: FOLLOWING: 11.7m - Target speed: 19.0 km/h
+18:15:46.012: Control: Throttle: 100% | Speed: 0.0/19.0 km/h | Distance: 11.7m
+18:15:46.112: FOLLOWING: 11.3m - Target speed: 18.3 km/h
+18:15:46.118: Control: Throttle: 100% | Speed: 0.0/18.3 km/h | Distance: 11.3m
+18:15:46.219: FOLLOWING: 11.0m - Target speed: 17.8 km/h
+18:15:46.223: Control: Throttle: 100% | Speed: 0.0/17.8 km/h | Distance: 11.0m
+18:15:46.324: FOLLOWING: 10.7m - Target speed: 17.2 km/h
+18:15:46.330: Control: Throttle: 100% | Speed: 0.0/17.2 km/h | Distance: 10.7m
+18:15:46.431: FOLLOWING: 10.2m - Target speed: 16.2 km/h
+18:15:46.437: Control: Throttle: 100% | Speed: 0.0/16.2 km/h | Distance: 10.2m
+18:15:46.538: FOLLOWING: 9.9m - Target speed: 15.7 km/h
+18:15:46.542: Control: Throttle: 100% | Speed: 0.0/15.7 km/h | Distance: 9.9m
+18:15:46.642: FOLLOWING: 9.6m - Target speed: 15.3 km/h
+18:15:46.646: Control: Throttle: 100% | Speed: 0.0/15.3 km/h | Distance: 9.6m
+18:15:46.747: FOLLOWING: 9.3m - Target speed: 14.6 km/h
+18:15:46.753: Control: Throttle: 100% | Speed: 0.0/14.6 km/h | Distance: 9.3m
+18:15:46.854: FOLLOWING: 9.0m - Target speed: 14.2 km/h
+18:15:46.858: Control: Throttle: 100% | Speed: 0.0/14.2 km/h | Distance: 9.0m
+18:15:46.959: FOLLOWING: 8.8m - Target speed: 13.7 km/h
+18:15:46.964: Control: Throttle: 100% | Speed: 0.0/13.7 km/h | Distance: 8.8m
+18:15:47.065: FOLLOWING: 8.2m - Target speed: 12.7 km/h
+18:15:47.071: Control: Throttle: 100% | Speed: 0.0/12.7 km/h | Distance: 8.2m
+18:15:47.172: FOLLOWING: 8.0m - Target speed: 12.3 km/h
+18:15:47.176: Control: Throttle: 100% | Speed: 0.0/12.3 km/h | Distance: 8.0m
+18:15:47.277: FOLLOWING: 7.8m - Target speed: 11.9 km/h
+18:15:47.283: Control: Throttle: 100% | Speed: 0.0/11.9 km/h | Distance: 7.8m
+18:15:47.384: FOLLOWING: 7.5m - Target speed: 11.4 km/h
+18:15:47.390: Control: Throttle: 100% | Speed: 0.0/11.4 km/h | Distance: 7.5m
+18:15:47.490: FOLLOWING: 7.3m - Target speed: 10.9 km/h
+18:15:47.494: Control: Throttle: 100% | Speed: 0.0/10.9 km/h | Distance: 7.3m
+18:15:47.595: FOLLOWING: 7.0m - Target speed: 10.5 km/h
+18:15:47.601: Control: Throttle: 100% | Speed: 0.0/10.5 km/h | Distance: 6.8m
+18:15:47.702: FOLLOWING: 6.6m - Target speed: 9.7 km/h
+18:15:47.708: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 6.6m
+18:15:47.809: FOLLOWING: 6.3m - Target speed: 9.2 km/h
+18:15:47.813: Control: Throttle: 100% | Speed: 0.0/9.2 km/h | Distance: 6.3m
+18:15:47.913: FOLLOWING: 6.0m - Target speed: 8.7 km/h
+18:15:47.919: Control: Throttle: 100% | Speed: 0.0/8.7 km/h | Distance: 6.0m
+18:15:48.020: FOLLOWING: 5.8m - Target speed: 8.4 km/h
+18:15:48.025: Control: Throttle: 100% | Speed: 0.0/8.4 km/h | Distance: 5.8m
+18:15:48.126: FOLLOWING: 5.7m - Target speed: 8.0 km/h
+18:15:48.130: Control: Throttle: 100% | Speed: 0.0/8.0 km/h | Distance: 5.5m
+18:15:48.231: FOLLOWING: 5.3m - Target speed: 7.3 km/h
+18:15:48.237: Control: Throttle: 100% | Speed: 0.0/7.3 km/h | Distance: 5.3m
+18:15:48.337: FOLLOWING: 4.9m - Target speed: 6.7 km/h
+18:15:48.343: Control: Throttle: 100% | Speed: 0.0/6.7 km/h | Distance: 4.9m
+18:15:48.444: FOLLOWING: 4.7m - Target speed: 6.3 km/h
+18:15:48.449: Control: Throttle: 100% | Speed: 0.0/6.3 km/h | Distance: 4.7m
+18:15:48.550: FOLLOWING: 4.5m - Target speed: 5.9 km/h
+18:15:48.557: Control: Throttle: 100% | Speed: 0.0/5.9 km/h | Distance: 4.5m
+18:15:48.658: FOLLOWING: 4.2m - Target speed: 5.4 km/h
+18:15:48.664: Control: Throttle: 100% | Speed: 0.0/5.4 km/h | Distance: 4.2m
+18:15:48.765: EMERGENCY ZONE: 3.8m - Target speed: 0 km/h
+18:15:48.771: Control: Throttle: 97% | Speed: 0.0/0.0 km/h | Distance: 3.8m
+18:15:48.871: EMERGENCY ZONE: 3.7m - Target speed: 0 km/h
+18:15:48.877: Control: Throttle: 94% | Speed: 0.0/0.0 km/h | Distance: 3.7m
+18:15:48.978: EMERGENCY ZONE: 3.5m - Target speed: 0 km/h
+18:15:48.983: Control: Throttle: 91% | Speed: 0.0/0.0 km/h | Distance: 3.5m
+18:15:49.084: EMERGENCY ZONE: 3.3m - Target speed: 0 km/h
+18:15:49.089: Control: Throttle: 88% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:15:49.190: EMERGENCY ZONE: 3.1m - Target speed: 0 km/h
+18:15:49.196: Control: Throttle: 85% | Speed: 0.0/0.0 km/h | Distance: 3.1m
+18:15:49.296: EMERGENCY ZONE: 2.9m - Target speed: 0 km/h
+18:15:49.301: Control: Throttle: 82% | Speed: 0.0/0.0 km/h | Distance: 2.6m
+18:15:49.401: EMERGENCY ZONE: 2.4m - Target speed: 0 km/h
+18:15:49.408: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 2.4m
+18:15:49.509: EMERGENCY ZONE: 2.3m - Target speed: 0 km/h
+18:15:49.515: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 2.3m
+18:15:49.617: EMERGENCY ZONE: 2.1m - Target speed: 0 km/h
+18:15:49.621: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 2.1m
+18:15:49.722: EMERGENCY ZONE: 1.9m - Target speed: 0 km/h
+18:15:49.728: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 1.9m
+18:15:49.829: EMERGENCY ZONE: 1.8m - Target speed: 0 km/h
+18:15:49.834: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 1.8m
+18:15:49.935: EMERGENCY ZONE: 1.4m - Target speed: 0 km/h
+18:15:49.941: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 1.4m
+18:15:50.041: EMERGENCY ZONE: 1.2m - Target speed: 0 km/h
+18:15:50.048: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 1.2m
+18:15:50.148: EMERGENCY ZONE: 1.0m - Target speed: 0 km/h
+18:15:50.153: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 1.0m
+18:15:50.254: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:15:50.260: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:15:50.360: EMERGENCY ZONE: 0.7m - Target speed: 0 km/h
+18:15:50.367: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.7m
+18:15:50.467: EMERGENCY ZONE: 0.7m - Target speed: 0 km/h
+18:15:50.472: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.7m
+18:15:50.572: EMERGENCY ZONE: 0.7m - Target speed: 0 km/h
+18:15:50.578: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.7m
+18:15:50.679: EMERGENCY ZONE: 0.7m - Target speed: 0 km/h
+18:15:50.686: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.7m
+18:15:50.787: EMERGENCY ZONE: 0.7m - Target speed: 0 km/h
+18:15:50.790: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.7m
+18:15:50.891: EMERGENCY ZONE: 0.7m - Target speed: 0 km/h
+18:15:50.896: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.7m
+18:15:50.997: EMERGENCY ZONE: 0.7m - Target speed: 0 km/h
+18:15:51.002: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.7m
+18:15:51.103: EMERGENCY ZONE: 0.7m - Target speed: 0 km/h
+18:15:51.107: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.7m
+18:15:51.208: EMERGENCY ZONE: 0.7m - Target speed: 0 km/h
+18:15:51.213: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.7m
+18:15:51.314: EMERGENCY ZONE: 0.7m - Target speed: 0 km/h
+18:15:51.320: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.7m
+18:15:51.420: EMERGENCY ZONE: 0.7m - Target speed: 0 km/h
+18:15:51.425: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.7m
+18:15:51.525: EMERGENCY ZONE: 0.7m - Target speed: 0 km/h
+18:15:51.531: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.7m
+18:15:51.632: EMERGENCY ZONE: 0.7m - Target speed: 0 km/h
+18:15:51.637: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.7m
+18:15:51.738: EMERGENCY ZONE: 0.7m - Target speed: 0 km/h
+18:15:51.742: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.7m
+18:15:51.843: EMERGENCY ZONE: 0.7m - Target speed: 0 km/h
+18:15:51.847: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.7m
+18:15:51.948: EMERGENCY ZONE: 0.7m - Target speed: 0 km/h
+18:15:51.954: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.7m
+18:15:52.055: EMERGENCY ZONE: 0.7m - Target speed: 0 km/h
+18:15:52.060: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.7m
+18:15:52.160: EMERGENCY ZONE: 0.7m - Target speed: 0 km/h
+18:15:52.166: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.7m
+18:15:52.267: EMERGENCY ZONE: 0.7m - Target speed: 0 km/h
+18:15:52.273: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.7m
+18:15:52.378: Control: Throttle: 83% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:52.484: Control: Throttle: 86% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:52.591: Control: Throttle: 89% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:52.697: Control: Throttle: 92% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:52.803: Control: Throttle: 95% | Speed: 0.0/25.0 km/h | Distance: infm
+18:15:52.904: EMERGENCY ZONE: 2.8m - Target speed: 0 km/h
+18:15:52.910: Control: Throttle: 92% | Speed: 0.0/0.0 km/h | Distance: 2.8m
+18:15:53.011: EMERGENCY ZONE: 2.9m - Target speed: 0 km/h
+18:15:53.016: Control: Throttle: 89% | Speed: 0.0/0.0 km/h | Distance: 2.9m
+18:15:53.117: EMERGENCY ZONE: 3.0m - Target speed: 0 km/h
+18:15:53.123: Control: Throttle: 86% | Speed: 0.0/0.0 km/h | Distance: 3.0m
+18:15:53.224: EMERGENCY ZONE: 3.3m - Target speed: 0 km/h
+18:15:53.230: Control: Throttle: 83% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:15:53.331: EMERGENCY ZONE: 3.5m - Target speed: 0 km/h
+18:15:53.336: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 3.5m
+18:15:53.437: EMERGENCY ZONE: 3.5m - Target speed: 0 km/h
+18:15:53.443: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 3.5m
+18:15:53.544: EMERGENCY ZONE: 3.8m - Target speed: 0 km/h
+18:15:53.548: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 3.8m
+18:15:53.649: EMERGENCY ZONE: 3.9m - Target speed: 0 km/h
+18:15:53.654: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 3.9m
+18:15:53.755: FOLLOWING: 4.1m - Target speed: 5.1 km/h
+18:15:53.760: Control: Throttle: 83% | Speed: 0.0/5.1 km/h | Distance: 4.1m
+18:15:53.861: FOLLOWING: 4.1m - Target speed: 5.2 km/h
+18:15:53.866: Control: Throttle: 86% | Speed: 0.0/5.2 km/h | Distance: 4.1m
+18:15:53.967: FOLLOWING: 4.1m - Target speed: 5.2 km/h
+18:15:53.972: Control: Throttle: 89% | Speed: 0.0/5.2 km/h | Distance: 4.1m
+18:15:54.073: FOLLOWING: 4.1m - Target speed: 5.2 km/h
+18:15:54.079: Control: Throttle: 92% | Speed: 0.0/5.2 km/h | Distance: 4.1m
+18:15:54.180: FOLLOWING: 4.1m - Target speed: 5.2 km/h
+18:15:54.184: Control: Throttle: 95% | Speed: 0.0/5.2 km/h | Distance: 4.1m
+18:15:54.285: FOLLOWING: 4.1m - Target speed: 5.2 km/h
+18:15:54.291: Control: Throttle: 98% | Speed: 0.0/5.2 km/h | Distance: 4.1m
+18:15:54.392: FOLLOWING: 4.1m - Target speed: 5.2 km/h
+18:15:54.398: Control: Throttle: 100% | Speed: 0.0/5.2 km/h | Distance: 4.1m
+18:15:54.499: FOLLOWING: 4.1m - Target speed: 5.2 km/h
+18:15:54.503: Control: Throttle: 100% | Speed: 0.0/5.2 km/h | Distance: 4.1m
+18:15:54.603: FOLLOWING: 4.1m - Target speed: 5.2 km/h
+18:15:54.610: Control: Throttle: 100% | Speed: 0.0/5.2 km/h | Distance: 4.1m
+18:15:54.711: FOLLOWING: 4.1m - Target speed: 5.2 km/h
+18:15:54.716: Control: Throttle: 100% | Speed: 0.0/5.2 km/h | Distance: 4.1m
+18:15:54.817: FOLLOWING: 4.1m - Target speed: 5.2 km/h
+18:15:54.822: Control: Throttle: 100% | Speed: 0.0/5.2 km/h | Distance: 4.1m
+18:15:54.922: FOLLOWING: 4.1m - Target speed: 5.2 km/h
+18:15:54.929: Control: Throttle: 100% | Speed: 0.0/5.2 km/h | Distance: 4.1m
+18:15:55.030: FOLLOWING: 4.1m - Target speed: 5.2 km/h
+18:15:55.034: Control: Throttle: 100% | Speed: 0.0/5.2 km/h | Distance: 4.1m
+18:15:55.134: FOLLOWING: 4.1m - Target speed: 5.2 km/h
+18:15:55.138: Control: Throttle: 100% | Speed: 0.0/5.2 km/h | Distance: 4.1m
+18:15:55.239: FOLLOWING: 4.1m - Target speed: 5.2 km/h
+18:15:55.243: Control: Throttle: 100% | Speed: 0.0/5.2 km/h | Distance: 4.1m
+18:15:55.344: FOLLOWING: 4.1m - Target speed: 5.2 km/h
+18:15:55.349: Control: Throttle: 100% | Speed: 0.0/5.2 km/h | Distance: 4.1m
+18:15:55.450: FOLLOWING: 4.1m - Target speed: 5.2 km/h
+18:15:55.454: Control: Throttle: 100% | Speed: 0.0/5.2 km/h | Distance: 4.1m
+18:15:55.556: FOLLOWING: 4.1m - Target speed: 5.2 km/h
+18:15:55.562: Control: Throttle: 100% | Speed: 0.0/5.2 km/h | Distance: 4.1m
+18:15:55.662: FOLLOWING: 4.1m - Target speed: 5.2 km/h
+18:15:55.668: Control: Throttle: 100% | Speed: 0.0/5.2 km/h | Distance: 4.1m
+18:15:55.769: FOLLOWING: 4.1m - Target speed: 5.2 km/h
+18:15:55.773: Control: Throttle: 100% | Speed: 0.0/5.2 km/h | Distance: 4.1m
+18:15:55.873: FOLLOWING: 5.4m - Target speed: 7.6 km/h
+18:15:55.879: Control: Throttle: 100% | Speed: 0.0/7.6 km/h | Distance: 5.4m
+18:15:55.980: FOLLOWING: 5.4m - Target speed: 7.6 km/h
+18:15:55.986: Control: Throttle: 100% | Speed: 0.0/7.6 km/h | Distance: 5.4m
+18:15:56.087: FOLLOWING: 4.1m - Target speed: 5.2 km/h
+18:15:56.091: Control: Throttle: 97% | Speed: 0.0/5.2 km/h | Distance: 4.1m
+18:15:56.192: EMERGENCY ZONE: 3.9m - Target speed: 0 km/h
+18:15:56.198: Control: Throttle: 94% | Speed: 0.0/0.0 km/h | Distance: 3.9m
+18:15:56.298: EMERGENCY ZONE: 3.8m - Target speed: 0 km/h
+18:15:56.304: Control: Throttle: 91% | Speed: 0.0/0.0 km/h | Distance: 3.8m
+18:15:56.405: EMERGENCY ZONE: 3.4m - Target speed: 0 km/h
+18:15:56.410: Control: Throttle: 88% | Speed: 0.0/0.0 km/h | Distance: 3.4m
+18:15:56.510: EMERGENCY ZONE: 3.2m - Target speed: 0 km/h
+18:15:56.516: Control: Throttle: 85% | Speed: 0.0/0.0 km/h | Distance: 3.2m
+18:15:56.617: EMERGENCY ZONE: 3.1m - Target speed: 0 km/h
+18:15:56.621: Control: Throttle: 82% | Speed: 0.0/0.0 km/h | Distance: 3.1m
+18:15:56.722: EMERGENCY ZONE: 2.9m - Target speed: 0 km/h
+18:15:56.726: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 2.9m
+18:15:56.826: EMERGENCY ZONE: 2.7m - Target speed: 0 km/h
+18:15:56.832: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 2.7m
+18:15:56.933: EMERGENCY ZONE: 2.4m - Target speed: 0 km/h
+18:15:56.938: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 2.4m
+18:15:57.039: EMERGENCY ZONE: 1.9m - Target speed: 0 km/h
+18:15:57.045: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 1.9m
+18:15:57.146: EMERGENCY ZONE: 1.7m - Target speed: 0 km/h
+18:15:57.152: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 1.7m
+18:15:57.253: EMERGENCY ZONE: 1.4m - Target speed: 0 km/h
+18:15:57.258: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 1.4m
+18:15:57.359: EMERGENCY ZONE: 1.1m - Target speed: 0 km/h
+18:15:57.364: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 1.1m
+18:15:57.465: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:15:57.470: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:15:57.571: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:15:57.575: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:15:57.676: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:15:57.680: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:15:57.780: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:15:57.785: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:15:57.885: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:15:57.891: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:15:57.992: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:15:57.996: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:15:58.097: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:15:58.103: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:15:58.204: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:15:58.209: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:15:58.310: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:15:58.314: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:15:58.415: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:15:58.421: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:15:58.521: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:15:58.527: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:15:58.628: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:15:58.634: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:15:58.734: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:15:58.739: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:15:58.840: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:15:58.846: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:15:58.947: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:15:58.952: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:15:59.052: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:15:59.058: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:15:59.159: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:15:59.164: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:15:59.265: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:15:59.269: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:15:59.369: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:15:59.375: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:15:59.476: EMERGENCY ZONE: 3.6m - Target speed: 0 km/h
+18:15:59.481: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 3.6m
+18:15:59.582: EMERGENCY ZONE: 3.6m - Target speed: 0 km/h
+18:15:59.586: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 3.6m
+18:15:59.686: FOLLOWING: 4.1m - Target speed: 5.3 km/h
+18:15:59.692: Control: Throttle: 83% | Speed: 0.0/5.3 km/h | Distance: 4.4m
+18:15:59.793: FOLLOWING: 4.4m - Target speed: 5.8 km/h
+18:15:59.799: Control: Throttle: 86% | Speed: 0.0/5.8 km/h | Distance: 4.4m
+18:15:59.900: FOLLOWING: 4.4m - Target speed: 5.8 km/h
+18:15:59.904: Control: Throttle: 89% | Speed: 0.0/5.8 km/h | Distance: 4.4m
+18:16:00.005: FOLLOWING: 4.4m - Target speed: 5.8 km/h
+18:16:00.011: Control: Throttle: 92% | Speed: 0.0/5.8 km/h | Distance: 5.4m
+18:16:00.112: FOLLOWING: 5.6m - Target speed: 8.0 km/h
+18:16:00.117: Control: Throttle: 95% | Speed: 0.0/8.0 km/h | Distance: 5.6m
+18:16:00.218: FOLLOWING: 5.8m - Target speed: 8.3 km/h
+18:16:00.223: Control: Throttle: 98% | Speed: 0.0/8.3 km/h | Distance: 5.8m
+18:16:00.324: FOLLOWING: 6.0m - Target speed: 8.7 km/h
+18:16:00.328: Control: Throttle: 100% | Speed: 0.0/8.7 km/h | Distance: 6.0m
+18:16:00.429: FOLLOWING: 6.4m - Target speed: 9.4 km/h
+18:16:00.435: Control: Throttle: 100% | Speed: 0.0/9.4 km/h | Distance: 6.4m
+18:16:00.536: FOLLOWING: 6.6m - Target speed: 9.7 km/h
+18:16:00.540: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 6.6m
+18:16:00.641: FOLLOWING: 6.6m - Target speed: 9.7 km/h
+18:16:00.647: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 6.6m
+18:16:00.748: FOLLOWING: 6.6m - Target speed: 9.7 km/h
+18:16:00.754: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 6.6m
+18:16:00.854: FOLLOWING: 6.6m - Target speed: 9.7 km/h
+18:16:00.860: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 6.6m
+18:16:00.961: FOLLOWING: 6.6m - Target speed: 9.7 km/h
+18:16:00.966: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 6.6m
+18:16:01.067: FOLLOWING: 6.6m - Target speed: 9.7 km/h
+18:16:01.073: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 6.6m
+18:16:01.174: FOLLOWING: 6.6m - Target speed: 9.7 km/h
+18:16:01.179: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 6.6m
+18:16:01.280: FOLLOWING: 6.6m - Target speed: 9.7 km/h
+18:16:01.286: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 6.6m
+18:16:01.387: FOLLOWING: 6.6m - Target speed: 9.7 km/h
+18:16:01.391: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 6.6m
+18:16:01.492: FOLLOWING: 6.6m - Target speed: 9.7 km/h
+18:16:01.496: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 6.6m
+18:16:01.597: FOLLOWING: 6.6m - Target speed: 9.7 km/h
+18:16:01.603: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 6.6m
+18:16:01.703: FOLLOWING: 6.6m - Target speed: 9.7 km/h
+18:16:01.708: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 6.6m
+18:16:01.809: FOLLOWING: 6.6m - Target speed: 9.7 km/h
+18:16:01.815: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 6.6m
+18:16:01.915: FOLLOWING: 6.6m - Target speed: 9.7 km/h
+18:16:01.921: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 6.6m
+18:16:02.022: FOLLOWING: 6.6m - Target speed: 9.7 km/h
+18:16:02.027: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 6.6m
+18:16:02.128: FOLLOWING: 6.6m - Target speed: 9.7 km/h
+18:16:02.133: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 6.6m
+18:16:02.234: FOLLOWING: 6.6m - Target speed: 9.7 km/h
+18:16:02.240: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 6.6m
+18:16:02.341: FOLLOWING: 6.6m - Target speed: 9.7 km/h
+18:16:02.345: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 6.6m
+18:16:02.446: FOLLOWING: 6.6m - Target speed: 9.7 km/h
+18:16:02.451: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 6.6m
+18:16:02.552: FOLLOWING: 10.9m - Target speed: 17.5 km/h
+18:16:02.558: Control: Throttle: 100% | Speed: 0.0/17.5 km/h | Distance: 10.9m
+18:16:02.658: FOLLOWING: 11.2m - Target speed: 18.1 km/h
+18:16:02.663: Control: Throttle: 100% | Speed: 0.0/18.1 km/h | Distance: 11.2m
+18:16:02.764: FOLLOWING: 11.3m - Target speed: 18.4 km/h
+18:16:02.769: Control: Throttle: 100% | Speed: 0.0/18.4 km/h | Distance: 11.3m
+18:16:02.870: FOLLOWING: 11.5m - Target speed: 18.6 km/h
+18:16:02.876: Control: Throttle: 100% | Speed: 0.0/18.6 km/h | Distance: 11.5m
+18:16:02.976: FOLLOWING: 11.7m - Target speed: 19.1 km/h
+18:16:02.980: Control: Throttle: 100% | Speed: 0.0/19.1 km/h | Distance: 11.7m
+18:16:03.081: FOLLOWING: 11.8m - Target speed: 19.3 km/h
+18:16:03.087: Control: Throttle: 100% | Speed: 0.0/19.3 km/h | Distance: 11.8m
+18:16:03.187: FOLLOWING: 12.0m - Target speed: 19.5 km/h
+18:16:03.193: Control: Throttle: 100% | Speed: 0.0/19.5 km/h | Distance: 12.0m
+18:16:03.294: FOLLOWING: 12.1m - Target speed: 19.7 km/h
+18:16:03.298: Control: Throttle: 100% | Speed: 0.0/19.7 km/h | Distance: 12.1m
+18:16:03.399: FOLLOWING: 12.1m - Target speed: 19.7 km/h
+18:16:03.405: Control: Throttle: 100% | Speed: 0.0/19.7 km/h | Distance: 12.1m
+18:16:03.506: FOLLOWING: 12.1m - Target speed: 19.7 km/h
+18:16:03.511: Control: Throttle: 100% | Speed: 0.0/19.7 km/h | Distance: 12.1m
+18:16:03.612: FOLLOWING: 12.1m - Target speed: 19.7 km/h
+18:16:03.617: Control: Throttle: 100% | Speed: 0.0/19.7 km/h | Distance: 12.1m
+18:16:03.717: FOLLOWING: 12.1m - Target speed: 19.7 km/h
+18:16:03.723: Control: Throttle: 100% | Speed: 0.0/19.7 km/h | Distance: 12.1m
+18:16:03.824: FOLLOWING: 12.1m - Target speed: 19.7 km/h
+18:16:03.829: Control: Throttle: 100% | Speed: 0.0/19.7 km/h | Distance: 12.1m
+18:16:03.929: FOLLOWING: 12.1m - Target speed: 19.7 km/h
+18:16:03.933: Control: Throttle: 100% | Speed: 0.0/19.7 km/h | Distance: 12.1m
+18:16:04.034: FOLLOWING: 12.1m - Target speed: 19.7 km/h
+18:16:04.038: Control: Throttle: 100% | Speed: 0.0/19.7 km/h | Distance: 12.1m
+18:16:04.139: FOLLOWING: 12.1m - Target speed: 19.7 km/h
+18:16:04.145: Control: Throttle: 100% | Speed: 0.0/19.7 km/h | Distance: 12.1m
+18:16:04.245: FOLLOWING: 12.1m - Target speed: 19.7 km/h
+18:16:04.250: Control: Throttle: 100% | Speed: 0.0/19.7 km/h | Distance: 12.1m
+18:16:04.351: FOLLOWING: 12.1m - Target speed: 19.7 km/h
+18:16:04.356: Control: Throttle: 100% | Speed: 0.0/19.7 km/h | Distance: 12.1m
+18:16:04.457: FOLLOWING: 12.1m - Target speed: 19.7 km/h
+18:16:04.463: Control: Throttle: 100% | Speed: 0.0/19.7 km/h | Distance: 12.1m
+18:16:04.564: FOLLOWING: 12.1m - Target speed: 19.7 km/h
+18:16:04.568: Control: Throttle: 100% | Speed: 0.0/19.7 km/h | Distance: 12.1m
+18:16:04.669: FOLLOWING: 9.9m - Target speed: 15.7 km/h
+18:16:04.675: Control: Throttle: 100% | Speed: 0.0/15.7 km/h | Distance: 9.9m
+18:16:04.775: FOLLOWING: 9.7m - Target speed: 15.4 km/h
+18:16:04.781: Control: Throttle: 100% | Speed: 0.0/15.4 km/h | Distance: 9.7m
+18:16:04.882: FOLLOWING: 9.2m - Target speed: 14.5 km/h
+18:16:04.887: Control: Throttle: 100% | Speed: 0.0/14.5 km/h | Distance: 9.2m
+18:16:04.987: FOLLOWING: 9.0m - Target speed: 14.0 km/h
+18:16:04.993: Control: Throttle: 100% | Speed: 0.0/14.0 km/h | Distance: 9.0m
+18:16:05.094: FOLLOWING: 8.7m - Target speed: 13.6 km/h
+18:16:05.100: Control: Throttle: 100% | Speed: 0.0/13.6 km/h | Distance: 8.7m
+18:16:05.201: FOLLOWING: 8.4m - Target speed: 13.1 km/h
+18:16:05.206: Control: Throttle: 100% | Speed: 0.0/13.1 km/h | Distance: 8.4m
+18:16:05.307: FOLLOWING: 8.1m - Target speed: 12.5 km/h
+18:16:05.313: Control: Throttle: 100% | Speed: 0.0/12.5 km/h | Distance: 8.1m
+18:16:05.414: FOLLOWING: 7.6m - Target speed: 11.5 km/h
+18:16:05.420: Control: Throttle: 100% | Speed: 0.0/11.5 km/h | Distance: 7.6m
+18:16:05.520: FOLLOWING: 7.3m - Target speed: 11.0 km/h
+18:16:05.526: Control: Throttle: 100% | Speed: 0.0/11.0 km/h | Distance: 7.3m
+18:16:05.627: FOLLOWING: 7.0m - Target speed: 10.5 km/h
+18:16:05.633: Control: Throttle: 100% | Speed: 0.0/10.5 km/h | Distance: 7.0m
+18:16:05.733: FOLLOWING: 6.7m - Target speed: 10.0 km/h
+18:16:05.739: Control: Throttle: 100% | Speed: 0.0/10.0 km/h | Distance: 6.7m
+18:16:05.840: FOLLOWING: 6.4m - Target speed: 9.4 km/h
+18:16:05.846: Control: Throttle: 100% | Speed: 0.0/9.4 km/h | Distance: 6.4m
+18:16:05.946: FOLLOWING: 5.8m - Target speed: 8.2 km/h
+18:16:05.952: Control: Throttle: 100% | Speed: 0.0/8.2 km/h | Distance: 5.8m
+18:16:06.053: FOLLOWING: 5.5m - Target speed: 7.7 km/h
+18:16:06.057: Control: Throttle: 100% | Speed: 0.0/7.7 km/h | Distance: 5.5m
+18:16:06.158: FOLLOWING: 5.2m - Target speed: 7.2 km/h
+18:16:06.162: Control: Throttle: 100% | Speed: 0.0/7.2 km/h | Distance: 5.2m
+18:16:06.263: FOLLOWING: 4.9m - Target speed: 6.7 km/h
+18:16:06.269: Control: Throttle: 100% | Speed: 0.0/6.7 km/h | Distance: 4.9m
+18:16:06.370: FOLLOWING: 4.6m - Target speed: 6.1 km/h
+18:16:06.376: Control: Throttle: 100% | Speed: 0.0/6.1 km/h | Distance: 4.6m
+18:16:06.477: FOLLOWING: 4.4m - Target speed: 5.7 km/h
+18:16:06.482: Control: Throttle: 100% | Speed: 0.0/5.7 km/h | Distance: 4.1m
+18:16:06.583: EMERGENCY ZONE: 3.8m - Target speed: 0 km/h
+18:16:06.589: Control: Throttle: 97% | Speed: 0.0/0.0 km/h | Distance: 3.8m
+18:16:06.690: EMERGENCY ZONE: 3.6m - Target speed: 0 km/h
+18:16:06.694: Control: Throttle: 94% | Speed: 0.0/0.0 km/h | Distance: 3.6m
+18:16:06.794: EMERGENCY ZONE: 3.3m - Target speed: 0 km/h
+18:16:06.800: Control: Throttle: 91% | Speed: 0.0/0.0 km/h | Distance: 3.3m
+18:16:06.901: EMERGENCY ZONE: 3.1m - Target speed: 0 km/h
+18:16:06.907: Control: Throttle: 88% | Speed: 0.0/0.0 km/h | Distance: 3.1m
+18:16:07.007: EMERGENCY ZONE: 2.9m - Target speed: 0 km/h
+18:16:07.011: Control: Throttle: 85% | Speed: 0.0/0.0 km/h | Distance: 2.9m
+18:16:07.112: EMERGENCY ZONE: 2.5m - Target speed: 0 km/h
+18:16:07.118: Control: Throttle: 82% | Speed: 0.0/0.0 km/h | Distance: 2.5m
+18:16:07.219: EMERGENCY ZONE: 2.3m - Target speed: 0 km/h
+18:16:07.225: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 2.3m
+18:16:07.325: EMERGENCY ZONE: 2.1m - Target speed: 0 km/h
+18:16:07.330: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 2.1m
+18:16:07.431: EMERGENCY ZONE: 2.0m - Target speed: 0 km/h
+18:16:07.436: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 2.0m
+18:16:07.537: EMERGENCY ZONE: 1.8m - Target speed: 0 km/h
+18:16:07.543: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 1.8m
+18:16:07.643: EMERGENCY ZONE: 1.4m - Target speed: 0 km/h
+18:16:07.647: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 1.4m
+18:16:07.748: EMERGENCY ZONE: 1.2m - Target speed: 0 km/h
+18:16:07.754: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 1.2m
+18:16:07.854: EMERGENCY ZONE: 1.1m - Target speed: 0 km/h
+18:16:07.860: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 1.1m
+18:16:07.961: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:16:07.967: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:16:08.068: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:16:08.074: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:16:08.174: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:16:08.180: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:16:08.280: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:16:08.286: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:16:08.387: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:16:08.393: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:16:08.494: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:16:08.498: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:16:08.600: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:16:08.605: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:16:08.706: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:16:08.711: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:16:08.812: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:16:08.816: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:16:08.917: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:16:08.922: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:16:09.022: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:16:09.028: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:16:09.129: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:16:09.133: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:16:09.234: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:16:09.240: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:16:09.341: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:16:09.347: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:16:09.447: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:16:09.452: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:16:09.552: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:16:09.559: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:16:09.660: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:16:09.665: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:16:09.766: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:16:09.770: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:16:09.870: EMERGENCY ZONE: 0.9m - Target speed: 0 km/h
+18:16:09.875: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: 0.9m
+18:16:09.981: Control: Throttle: 83% | Speed: 0.0/25.0 km/h | Distance: infm
+18:16:10.087: Control: Throttle: 86% | Speed: 0.0/25.0 km/h | Distance: infm
+18:16:10.193: Control: Throttle: 89% | Speed: 0.0/25.0 km/h | Distance: infm
+18:16:10.299: Control: Throttle: 92% | Speed: 0.0/25.0 km/h | Distance: infm
+18:16:10.404: Control: Throttle: 95% | Speed: 0.0/25.0 km/h | Distance: infm
+18:16:10.511: Control: Throttle: 98% | Speed: 0.0/25.0 km/h | Distance: infm
+18:16:10.618: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:16:10.723: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:16:10.828: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:16:10.934: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:16:11.039: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:16:11.146: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:16:11.252: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:16:11.357: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:16:11.463: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:16:11.569: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:16:11.675: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:16:11.781: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:16:11.887: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:16:11.993: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: infm
+18:16:12.034: Stopping ACC System
+*** END TIME: 2025-09-28 18:16:12.083364 ***

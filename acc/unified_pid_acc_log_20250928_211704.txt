@@ -1,0 +1,1994 @@
+*** UNIFIED PID ACC CONTROL LOG ***
+*** FRIEND'S SUGGESTED APPROACH ***
+*** START TIME: 2025-09-28 21:17:04.339330 ***
+------------------------------------------------------------
+21:17:04.339: Starting Unified PID ACC System (Friend's Approach)
+21:17:04.454: Camera initialized successfully
+21:17:04.478: Radar initialized on channel 1
+21:17:04.479: GNSS initialized on /dev/ttyTHS1
+21:17:04.480: GNSS monitoring started
+21:17:04.481: Radar monitoring started
+21:17:04.482: UNIFIED PID CONTROL LOOP STARTED (Friend's Approach)
+21:17:04.482: Camera display started
+21:17:04.482: PID: Error=0.00, Output=0.00
+21:17:04.482: All systems started successfully
+21:17:04.483: COASTING: PID=0.00 → Coast
+21:17:04.587: PID: Error=0.00, Output=0.00
+21:17:04.588: COASTING: PID=0.00 → Coast
+21:17:04.693: PID: Error=0.00, Output=0.00
+21:17:04.694: COASTING: PID=0.00 → Coast
+21:17:04.799: PID: Error=0.00, Output=0.00
+21:17:04.799: COASTING: PID=0.00 → Coast
+21:17:04.905: PID: Error=0.00, Output=0.00
+21:17:04.905: COASTING: PID=0.00 → Coast
+21:17:05.010: PID: Error=0.00, Output=0.00
+21:17:05.010: COASTING: PID=0.00 → Coast
+21:17:05.116: PID: Error=0.00, Output=0.00
+21:17:05.116: COASTING: PID=0.00 → Coast
+21:17:05.222: PID: Error=0.00, Output=0.00
+21:17:05.222: COASTING: PID=0.00 → Coast
+21:17:05.329: PID: Error=0.00, Output=0.00
+21:17:05.329: COASTING: PID=0.00 → Coast
+21:17:05.434: PID: Error=0.00, Output=0.00
+21:17:05.434: COASTING: PID=0.00 → Coast
+21:17:05.540: PID: Error=0.00, Output=0.00
+21:17:05.541: COASTING: PID=0.00 → Coast
+21:17:05.647: PID: Error=0.00, Output=0.00
+21:17:05.648: COASTING: PID=0.00 → Coast
+21:17:05.754: PID: Error=0.00, Output=0.00
+21:17:05.754: COASTING: PID=0.00 → Coast
+21:17:05.860: PID: Error=0.00, Output=0.00
+21:17:05.860: COASTING: PID=0.00 → Coast
+21:17:05.966: PID: Error=0.00, Output=0.00
+21:17:05.967: COASTING: PID=0.00 → Coast
+21:17:06.073: PID: Error=0.00, Output=0.00
+21:17:06.073: COASTING: PID=0.00 → Coast
+21:17:06.179: PID: Error=0.00, Output=0.00
+21:17:06.179: COASTING: PID=0.00 → Coast
+21:17:06.286: PID: Error=0.00, Output=0.00
+21:17:06.286: COASTING: PID=0.00 → Coast
+21:17:06.304: TARGET MOVEMENT DETECTED: Vel=1.60m/s, Dist=4.5m
+21:17:06.393: PID: Error=0.00, Output=0.00
+21:17:06.393: COASTING: PID=0.00 → Coast
+21:17:06.499: PID: Error=0.00, Output=0.00
+21:17:06.499: COASTING: PID=0.00 → Coast
+21:17:06.605: PID: Error=0.00, Output=0.00
+21:17:06.606: COASTING: PID=0.00 → Coast
+21:17:06.711: PID: Error=0.00, Output=0.00
+21:17:06.712: COASTING: PID=0.00 → Coast
+21:17:06.818: PID: Error=0.00, Output=0.00
+21:17:06.818: COASTING: PID=0.00 → Coast
+21:17:06.924: PID: Error=0.00, Output=0.00
+21:17:06.924: COASTING: PID=0.00 → Coast
+21:17:07.031: PID: Error=0.00, Output=0.00
+21:17:07.031: COASTING: PID=0.00 → Coast
+21:17:07.137: PID: Error=0.00, Output=0.00
+21:17:07.137: COASTING: PID=0.00 → Coast
+21:17:07.243: PID: Error=0.00, Output=0.00
+21:17:07.243: COASTING: PID=0.00 → Coast
+21:17:07.349: PID: Error=0.00, Output=0.00
+21:17:07.349: COASTING: PID=0.00 → Coast
+21:17:07.455: PID: Error=0.00, Output=0.00
+21:17:07.456: COASTING: PID=0.00 → Coast
+21:17:07.561: PID: Error=0.00, Output=0.00
+21:17:07.562: COASTING: PID=0.00 → Coast
+21:17:07.667: PID: Error=0.00, Output=0.00
+21:17:07.668: COASTING: PID=0.00 → Coast
+21:17:07.773: PID: Error=0.00, Output=0.00
+21:17:07.774: COASTING: PID=0.00 → Coast
+21:17:07.879: PID: Error=0.00, Output=0.00
+21:17:07.880: COASTING: PID=0.00 → Coast
+21:17:07.986: PID: Error=0.00, Output=0.00
+21:17:07.986: COASTING: PID=0.00 → Coast
+21:17:08.092: PID: Error=0.00, Output=0.00
+21:17:08.092: COASTING: PID=0.00 → Coast
+21:17:08.198: PID: Error=0.00, Output=0.00
+21:17:08.198: COASTING: PID=0.00 → Coast
+21:17:08.304: PID: Error=0.00, Output=0.00
+21:17:08.304: COASTING: PID=0.00 → Coast
+21:17:08.410: PID: Error=0.00, Output=0.00
+21:17:08.410: COASTING: PID=0.00 → Coast
+21:17:08.516: PID: Error=0.00, Output=0.00
+21:17:08.517: COASTING: PID=0.00 → Coast
+21:17:08.622: PID: Error=0.00, Output=0.00
+21:17:08.623: COASTING: PID=0.00 → Coast
+21:17:08.729: PID: Error=0.00, Output=0.00
+21:17:08.729: COASTING: PID=0.00 → Coast
+21:17:08.835: PID: Error=0.00, Output=0.00
+21:17:08.835: COASTING: PID=0.00 → Coast
+21:17:08.941: PID: Error=0.00, Output=0.00
+21:17:08.941: COASTING: PID=0.00 → Coast
+21:17:09.046: PID: Error=0.00, Output=0.00
+21:17:09.047: COASTING: PID=0.00 → Coast
+21:17:09.153: PID: Error=0.00, Output=0.00
+21:17:09.153: COASTING: PID=0.00 → Coast
+21:17:09.258: PID: Error=0.00, Output=0.00
+21:17:09.259: COASTING: PID=0.00 → Coast
+21:17:09.365: PID: Error=0.00, Output=0.00
+21:17:09.365: COASTING: PID=0.00 → Coast
+21:17:09.471: PID: Error=0.00, Output=0.00
+21:17:09.471: COASTING: PID=0.00 → Coast
+21:17:09.577: PID: Error=0.00, Output=0.00
+21:17:09.577: COASTING: PID=0.00 → Coast
+21:17:09.683: PID: Error=0.00, Output=0.00
+21:17:09.683: COASTING: PID=0.00 → Coast
+21:17:09.789: PID: Error=0.00, Output=0.00
+21:17:09.790: COASTING: PID=0.00 → Coast
+21:17:09.896: PID: Error=0.00, Output=0.00
+21:17:09.896: COASTING: PID=0.00 → Coast
+21:17:10.002: PID: Error=0.00, Output=0.00
+21:17:10.002: COASTING: PID=0.00 → Coast
+21:17:10.108: PID: Error=0.00, Output=0.00
+21:17:10.108: COASTING: PID=0.00 → Coast
+21:17:10.214: PID: Error=0.00, Output=0.00
+21:17:10.215: COASTING: PID=0.00 → Coast
+21:17:10.321: PID: Error=0.00, Output=0.00
+21:17:10.321: COASTING: PID=0.00 → Coast
+21:17:10.425: PID: Error=0.00, Output=0.00
+21:17:10.426: COASTING: PID=0.00 → Coast
+21:17:10.530: PID: Error=0.00, Output=0.00
+21:17:10.530: COASTING: PID=0.00 → Coast
+21:17:10.636: PID: Error=0.00, Output=0.00
+21:17:10.637: COASTING: PID=0.00 → Coast
+21:17:10.742: PID: Error=0.00, Output=0.00
+21:17:10.743: COASTING: PID=0.00 → Coast
+21:17:10.849: PID: Error=0.00, Output=0.00
+21:17:10.849: COASTING: PID=0.00 → Coast
+21:17:10.955: PID: Error=0.00, Output=0.00
+21:17:10.955: COASTING: PID=0.00 → Coast
+21:17:11.060: PID: Error=0.00, Output=0.00
+21:17:11.061: COASTING: PID=0.00 → Coast
+21:17:11.167: PID: Error=0.00, Output=0.00
+21:17:11.168: COASTING: PID=0.00 → Coast
+21:17:11.273: PID: Error=0.00, Output=0.00
+21:17:11.274: COASTING: PID=0.00 → Coast
+21:17:11.378: PID: Error=0.00, Output=0.00
+21:17:11.379: COASTING: PID=0.00 → Coast
+21:17:11.485: PID: Error=0.00, Output=0.00
+21:17:11.485: COASTING: PID=0.00 → Coast
+21:17:11.490: UNIFIED PID ACC ACTIVATED (Friend's Approach)
+21:17:11.591: WAITING: Target not confirmed moving - Speed = 0
+21:17:11.592: PID: Error=0.00, Output=0.00
+21:17:11.592: COASTING: PID=0.00 → Coast
+21:17:11.696: WAITING: Target not confirmed moving - Speed = 0
+21:17:11.696: PID: Error=0.00, Output=0.00
+21:17:11.696: COASTING: PID=0.00 → Coast
+21:17:11.802: WAITING: Target not confirmed moving - Speed = 0
+21:17:11.803: PID: Error=0.00, Output=0.00
+21:17:11.803: COASTING: PID=0.00 → Coast
+21:17:11.909: WAITING: Target not confirmed moving - Speed = 0
+21:17:11.909: PID: Error=0.00, Output=0.00
+21:17:11.909: COASTING: PID=0.00 → Coast
+21:17:12.014: WAITING: Target not confirmed moving - Speed = 0
+21:17:12.014: PID: Error=0.00, Output=0.00
+21:17:12.014: COASTING: PID=0.00 → Coast
+21:17:12.120: WAITING: Target not confirmed moving - Speed = 0
+21:17:12.120: PID: Error=0.00, Output=0.00
+21:17:12.121: COASTING: PID=0.00 → Coast
+21:17:12.227: WAITING: Target not confirmed moving - Speed = 0
+21:17:12.227: PID: Error=0.00, Output=0.00
+21:17:12.227: COASTING: PID=0.00 → Coast
+21:17:12.332: WAITING: Target not confirmed moving - Speed = 0
+21:17:12.332: PID: Error=0.00, Output=0.00
+21:17:12.332: COASTING: PID=0.00 → Coast
+21:17:12.438: WAITING: Target not confirmed moving - Speed = 0
+21:17:12.439: PID: Error=0.00, Output=0.00
+21:17:12.439: COASTING: PID=0.00 → Coast
+21:17:12.545: WAITING: Target not confirmed moving - Speed = 0
+21:17:12.545: PID: Error=0.00, Output=0.00
+21:17:12.545: COASTING: PID=0.00 → Coast
+21:17:12.649: WAITING: Target not confirmed moving - Speed = 0
+21:17:12.650: PID: Error=0.00, Output=0.00
+21:17:12.650: COASTING: PID=0.00 → Coast
+21:17:12.756: WAITING: Target not confirmed moving - Speed = 0
+21:17:12.756: PID: Error=0.00, Output=0.00
+21:17:12.756: COASTING: PID=0.00 → Coast
+21:17:12.862: WAITING: Target not confirmed moving - Speed = 0
+21:17:12.863: PID: Error=0.00, Output=0.00
+21:17:12.863: COASTING: PID=0.00 → Coast
+21:17:12.967: WAITING: Target not confirmed moving - Speed = 0
+21:17:12.967: PID: Error=0.00, Output=0.00
+21:17:12.967: COASTING: PID=0.00 → Coast
+21:17:13.073: WAITING: Target not confirmed moving - Speed = 0
+21:17:13.074: PID: Error=0.00, Output=0.00
+21:17:13.074: COASTING: PID=0.00 → Coast
+21:17:13.180: WAITING: Target not confirmed moving - Speed = 0
+21:17:13.181: PID: Error=0.00, Output=0.00
+21:17:13.181: COASTING: PID=0.00 → Coast
+21:17:13.285: WAITING: Target not confirmed moving - Speed = 0
+21:17:13.286: PID: Error=0.00, Output=0.00
+21:17:13.286: COASTING: PID=0.00 → Coast
+21:17:13.392: WAITING: Target not confirmed moving - Speed = 0
+21:17:13.392: PID: Error=0.00, Output=0.00
+21:17:13.392: COASTING: PID=0.00 → Coast
+21:17:13.498: WAITING: Target not confirmed moving - Speed = 0
+21:17:13.498: PID: Error=0.00, Output=0.00
+21:17:13.499: COASTING: PID=0.00 → Coast
+21:17:13.603: WAITING: Target not confirmed moving - Speed = 0
+21:17:13.603: PID: Error=0.00, Output=0.00
+21:17:13.603: COASTING: PID=0.00 → Coast
+21:17:13.709: WAITING: Target not confirmed moving - Speed = 0
+21:17:13.710: PID: Error=0.00, Output=0.00
+21:17:13.710: COASTING: PID=0.00 → Coast
+21:17:13.816: WAITING: Target not confirmed moving - Speed = 0
+21:17:13.816: PID: Error=0.00, Output=0.00
+21:17:13.816: COASTING: PID=0.00 → Coast
+21:17:13.921: WAITING: Target not confirmed moving - Speed = 0
+21:17:13.921: PID: Error=0.00, Output=0.00
+21:17:13.921: COASTING: PID=0.00 → Coast
+21:17:14.027: WAITING: Target not confirmed moving - Speed = 0
+21:17:14.027: PID: Error=0.00, Output=0.00
+21:17:14.027: COASTING: PID=0.00 → Coast
+21:17:14.133: WAITING: Target not confirmed moving - Speed = 0
+21:17:14.134: PID: Error=0.00, Output=0.00
+21:17:14.134: COASTING: PID=0.00 → Coast
+21:17:14.238: WAITING: Target not confirmed moving - Speed = 0
+21:17:14.238: PID: Error=0.00, Output=0.00
+21:17:14.238: COASTING: PID=0.00 → Coast
+21:17:14.344: WAITING: Target not confirmed moving - Speed = 0
+21:17:14.345: PID: Error=0.00, Output=0.00
+21:17:14.345: COASTING: PID=0.00 → Coast
+21:17:14.451: WAITING: Target not confirmed moving - Speed = 0
+21:17:14.451: PID: Error=0.00, Output=0.00
+21:17:14.451: COASTING: PID=0.00 → Coast
+21:17:14.556: WAITING: Target not confirmed moving - Speed = 0
+21:17:14.556: PID: Error=0.00, Output=0.00
+21:17:14.556: COASTING: PID=0.00 → Coast
+21:17:14.660: WAITING: Target not confirmed moving - Speed = 0
+21:17:14.661: PID: Error=0.00, Output=0.00
+21:17:14.661: COASTING: PID=0.00 → Coast
+21:17:14.770: WAITING: Target not confirmed moving - Speed = 0
+21:17:14.771: PID: Error=0.00, Output=0.00
+21:17:14.771: COASTING: PID=0.00 → Coast
+21:17:14.877: WAITING: Target not confirmed moving - Speed = 0
+21:17:14.877: PID: Error=0.00, Output=0.00
+21:17:14.877: COASTING: PID=0.00 → Coast
+21:17:14.984: WAITING: Target not confirmed moving - Speed = 0
+21:17:14.985: PID: Error=0.00, Output=0.00
+21:17:14.985: COASTING: PID=0.00 → Coast
+21:17:15.091: WAITING: Target not confirmed moving - Speed = 0
+21:17:15.091: PID: Error=0.00, Output=0.00
+21:17:15.091: COASTING: PID=0.00 → Coast
+21:17:15.197: WAITING: Target not confirmed moving - Speed = 0
+21:17:15.198: PID: Error=0.00, Output=0.00
+21:17:15.198: COASTING: PID=0.00 → Coast
+21:17:15.304: WAITING: Target not confirmed moving - Speed = 0
+21:17:15.304: PID: Error=0.00, Output=0.00
+21:17:15.304: COASTING: PID=0.00 → Coast
+21:17:15.410: WAITING: Target not confirmed moving - Speed = 0
+21:17:15.410: PID: Error=0.00, Output=0.00
+21:17:15.410: COASTING: PID=0.00 → Coast
+21:17:15.516: WAITING: Target not confirmed moving - Speed = 0
+21:17:15.516: PID: Error=0.00, Output=0.00
+21:17:15.516: COASTING: PID=0.00 → Coast
+21:17:15.622: WAITING: Target not confirmed moving - Speed = 0
+21:17:15.622: PID: Error=0.00, Output=0.00
+21:17:15.622: COASTING: PID=0.00 → Coast
+21:17:15.728: WAITING: Target not confirmed moving - Speed = 0
+21:17:15.729: PID: Error=0.00, Output=0.00
+21:17:15.729: COASTING: PID=0.00 → Coast
+21:17:15.835: WAITING: Target not confirmed moving - Speed = 0
+21:17:15.835: PID: Error=0.00, Output=0.00
+21:17:15.835: COASTING: PID=0.00 → Coast
+21:17:15.941: WAITING: Target not confirmed moving - Speed = 0
+21:17:15.941: PID: Error=0.00, Output=0.00
+21:17:15.941: COASTING: PID=0.00 → Coast
+21:17:16.047: WAITING: Target not confirmed moving - Speed = 0
+21:17:16.047: PID: Error=0.00, Output=0.00
+21:17:16.048: COASTING: PID=0.00 → Coast
+21:17:16.153: WAITING: Target not confirmed moving - Speed = 0
+21:17:16.154: PID: Error=0.00, Output=0.00
+21:17:16.154: COASTING: PID=0.00 → Coast
+21:17:16.260: WAITING: Target not confirmed moving - Speed = 0
+21:17:16.260: PID: Error=0.00, Output=0.00
+21:17:16.260: COASTING: PID=0.00 → Coast
+21:17:16.366: WAITING: Target not confirmed moving - Speed = 0
+21:17:16.367: PID: Error=0.00, Output=0.00
+21:17:16.367: COASTING: PID=0.00 → Coast
+21:17:16.473: WAITING: Target not confirmed moving - Speed = 0
+21:17:16.473: PID: Error=0.00, Output=0.00
+21:17:16.473: COASTING: PID=0.00 → Coast
+21:17:16.582: WAITING: Target not confirmed moving - Speed = 0
+21:17:16.582: PID: Error=0.00, Output=0.00
+21:17:16.582: COASTING: PID=0.00 → Coast
+21:17:16.688: WAITING: Target not confirmed moving - Speed = 0
+21:17:16.689: PID: Error=0.00, Output=0.00
+21:17:16.689: COASTING: PID=0.00 → Coast
+21:17:16.795: WAITING: Target not confirmed moving - Speed = 0
+21:17:16.795: PID: Error=0.00, Output=0.00
+21:17:16.795: COASTING: PID=0.00 → Coast
+21:17:16.901: WAITING: Target not confirmed moving - Speed = 0
+21:17:16.902: PID: Error=0.00, Output=0.00
+21:17:16.902: COASTING: PID=0.00 → Coast
+21:17:17.008: WAITING: Target not confirmed moving - Speed = 0
+21:17:17.009: PID: Error=0.00, Output=0.00
+21:17:17.009: COASTING: PID=0.00 → Coast
+21:17:17.114: WAITING: Target not confirmed moving - Speed = 0
+21:17:17.115: PID: Error=0.00, Output=0.00
+21:17:17.115: COASTING: PID=0.00 → Coast
+21:17:17.221: WAITING: Target not confirmed moving - Speed = 0
+21:17:17.221: PID: Error=0.00, Output=0.00
+21:17:17.221: COASTING: PID=0.00 → Coast
+21:17:17.327: WAITING: Target not confirmed moving - Speed = 0
+21:17:17.328: PID: Error=0.00, Output=0.00
+21:17:17.328: COASTING: PID=0.00 → Coast
+21:17:17.434: WAITING: Target not confirmed moving - Speed = 0
+21:17:17.435: PID: Error=0.00, Output=0.00
+21:17:17.435: COASTING: PID=0.00 → Coast
+21:17:17.541: WAITING: Target not confirmed moving - Speed = 0
+21:17:17.541: PID: Error=0.00, Output=0.00
+21:17:17.541: COASTING: PID=0.00 → Coast
+21:17:17.648: WAITING: Target not confirmed moving - Speed = 0
+21:17:17.648: PID: Error=0.00, Output=0.00
+21:17:17.648: COASTING: PID=0.00 → Coast
+21:17:17.754: WAITING: Target not confirmed moving - Speed = 0
+21:17:17.754: PID: Error=0.00, Output=0.00
+21:17:17.754: COASTING: PID=0.00 → Coast
+21:17:17.860: WAITING: Target not confirmed moving - Speed = 0
+21:17:17.861: PID: Error=0.00, Output=0.00
+21:17:17.861: COASTING: PID=0.00 → Coast
+21:17:17.907: TARGET MOVEMENT DETECTED: Vel=2.80m/s, Dist=9.8m
+21:17:17.967: WAITING: Target not confirmed moving - Speed = 0
+21:17:17.967: PID: Error=0.00, Output=0.00
+21:17:17.967: COASTING: PID=0.00 → Coast
+21:17:18.073: WAITING: Target not confirmed moving - Speed = 0
+21:17:18.073: PID: Error=0.00, Output=0.00
+21:17:18.073: COASTING: PID=0.00 → Coast
+21:17:18.180: WAITING: Target not confirmed moving - Speed = 0
+21:17:18.180: PID: Error=0.00, Output=0.00
+21:17:18.180: COASTING: PID=0.00 → Coast
+21:17:18.286: WAITING: Target not confirmed moving - Speed = 0
+21:17:18.287: PID: Error=0.00, Output=0.00
+21:17:18.287: COASTING: PID=0.00 → Coast
+21:17:18.394: WAITING: Target not confirmed moving - Speed = 0
+21:17:18.394: PID: Error=0.00, Output=0.00
+21:17:18.394: COASTING: PID=0.00 → Coast
+21:17:18.500: WAITING: Target not confirmed moving - Speed = 0
+21:17:18.501: PID: Error=0.00, Output=0.00
+21:17:18.501: COASTING: PID=0.00 → Coast
+21:17:18.607: WAITING: Target not confirmed moving - Speed = 0
+21:17:18.607: PID: Error=0.00, Output=0.00
+21:17:18.607: COASTING: PID=0.00 → Coast
+21:17:18.713: WAITING: Target not confirmed moving - Speed = 0
+21:17:18.713: PID: Error=0.00, Output=0.00
+21:17:18.713: COASTING: PID=0.00 → Coast
+21:17:18.819: WAITING: Target not confirmed moving - Speed = 0
+21:17:18.820: PID: Error=0.00, Output=0.00
+21:17:18.820: COASTING: PID=0.00 → Coast
+21:17:18.926: NORMAL FOLLOW: 11.7m - Target speed: 21.7 km/h
+21:17:18.926: PID: Error=21.67, Output=100.00
+21:17:18.926: ACCELERATION: PID=100.00 → Throttle=80.0%
+21:17:18.932: UNIFIED CONTROL: BRAKE→THROTTLE | T:3% B:0% | Speed:0.0/21.7 km/h | PID:100.00
+21:17:19.033: NORMAL FOLLOW: 11.7m - Target speed: 21.7 km/h
+21:17:19.033: PID: Error=21.67, Output=100.00
+21:17:19.033: ACCELERATION: PID=100.00 → Throttle=80.0%
+21:17:19.033: THROTTLE ACTIVE: Forcing brake = 0
+21:17:19.039: UNIFIED CONTROL: BRAKE→THROTTLE | T:6% B:0% | Speed:0.0/21.7 km/h | PID:100.00
+21:17:19.139: NORMAL FOLLOW: 11.7m - Target speed: 21.7 km/h
+21:17:19.139: PID: Error=21.67, Output=100.00
+21:17:19.140: ACCELERATION: PID=100.00 → Throttle=80.0%
+21:17:19.140: THROTTLE ACTIVE: Forcing brake = 0
+21:17:19.145: UNIFIED CONTROL: BRAKE→THROTTLE | T:9% B:0% | Speed:0.0/21.7 km/h | PID:100.00
+21:17:19.246: NORMAL FOLLOW: 11.7m - Target speed: 21.7 km/h
+21:17:19.246: PID: Error=21.67, Output=100.00
+21:17:19.246: ACCELERATION: PID=100.00 → Throttle=80.0%
+21:17:19.246: THROTTLE ACTIVE: Forcing brake = 0
+21:17:19.252: UNIFIED CONTROL: BRAKE→THROTTLE | T:12% B:0% | Speed:0.0/21.7 km/h | PID:100.00
+21:17:19.353: NORMAL FOLLOW: 11.7m - Target speed: 21.7 km/h
+21:17:19.353: PID: Error=21.67, Output=100.00
+21:17:19.353: ACCELERATION: PID=100.00 → Throttle=80.0%
+21:17:19.353: THROTTLE ACTIVE: Forcing brake = 0
+21:17:19.359: UNIFIED CONTROL: BRAKE→THROTTLE | T:15% B:0% | Speed:0.0/21.7 km/h | PID:100.00
+21:17:19.460: NORMAL FOLLOW: 11.7m - Target speed: 21.7 km/h
+21:17:19.460: PID: Error=21.67, Output=100.00
+21:17:19.460: ACCELERATION: PID=100.00 → Throttle=80.0%
+21:17:19.460: THROTTLE ACTIVE: Forcing brake = 0
+21:17:19.466: UNIFIED CONTROL: BRAKE→THROTTLE | T:18% B:0% | Speed:0.0/21.7 km/h | PID:100.00
+21:17:19.568: NORMAL FOLLOW: 11.7m - Target speed: 21.7 km/h
+21:17:19.568: PID: Error=21.67, Output=100.00
+21:17:19.568: ACCELERATION: PID=100.00 → Throttle=80.0%
+21:17:19.568: THROTTLE ACTIVE: Forcing brake = 0
+21:17:19.573: UNIFIED CONTROL: BRAKE→THROTTLE | T:21% B:0% | Speed:0.0/21.7 km/h | PID:100.00
+21:17:19.674: NORMAL FOLLOW: 11.7m - Target speed: 21.7 km/h
+21:17:19.674: PID: Error=21.67, Output=100.00
+21:17:19.674: ACCELERATION: PID=100.00 → Throttle=80.0%
+21:17:19.674: THROTTLE ACTIVE: Forcing brake = 0
+21:17:19.680: UNIFIED CONTROL: BRAKE→THROTTLE | T:24% B:0% | Speed:0.0/21.7 km/h | PID:100.00
+21:17:19.780: NORMAL FOLLOW: 11.7m - Target speed: 21.7 km/h
+21:17:19.781: PID: Error=21.67, Output=100.00
+21:17:19.781: ACCELERATION: PID=100.00 → Throttle=80.0%
+21:17:19.781: THROTTLE ACTIVE: Forcing brake = 0
+21:17:19.786: UNIFIED CONTROL: BRAKE→THROTTLE | T:27% B:0% | Speed:0.0/21.7 km/h | PID:100.00
+21:17:19.887: NORMAL FOLLOW: 11.7m - Target speed: 21.7 km/h
+21:17:19.888: PID: Error=21.67, Output=100.00
+21:17:19.888: ACCELERATION: PID=100.00 → Throttle=80.0%
+21:17:19.888: THROTTLE ACTIVE: Forcing brake = 0
+21:17:19.894: UNIFIED CONTROL: BRAKE→THROTTLE | T:30% B:0% | Speed:0.0/21.7 km/h | PID:100.00
+21:17:19.994: WAITING: Target not confirmed moving - Speed = 0
+21:17:19.995: PID: Error=0.00, Output=-100.00
+21:17:19.995: DECELERATION: PID=-100.00 → Brake=80.0%
+21:17:19.995: THROTTLE ACTIVE: Forcing brake = 0
+21:17:20.001: UNIFIED CONTROL: BRAKE→THROTTLE | T:27% B:0% | Speed:0.0/0.0 km/h | PID:-100.00
+21:17:20.102: WAITING: Target not confirmed moving - Speed = 0
+21:17:20.102: PID: Error=0.00, Output=20.00
+21:17:20.102: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:20.102: THROTTLE ACTIVE: Forcing brake = 0
+21:17:20.106: UNIFIED CONTROL: BRAKE→THROTTLE | T:24% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:20.207: WAITING: Target not confirmed moving - Speed = 0
+21:17:20.207: PID: Error=0.00, Output=20.00
+21:17:20.207: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:20.207: THROTTLE ACTIVE: Forcing brake = 0
+21:17:20.213: UNIFIED CONTROL: BRAKE→THROTTLE | T:21% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:20.313: WAITING: Target not confirmed moving - Speed = 0
+21:17:20.314: PID: Error=0.00, Output=20.00
+21:17:20.314: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:20.314: THROTTLE ACTIVE: Forcing brake = 0
+21:17:20.319: UNIFIED CONTROL: BRAKE→THROTTLE | T:18% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:20.420: WAITING: Target not confirmed moving - Speed = 0
+21:17:20.420: PID: Error=0.00, Output=20.00
+21:17:20.420: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:20.420: THROTTLE ACTIVE: Forcing brake = 0
+21:17:20.424: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:20.525: WAITING: Target not confirmed moving - Speed = 0
+21:17:20.525: PID: Error=0.00, Output=20.00
+21:17:20.525: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:20.525: THROTTLE ACTIVE: Forcing brake = 0
+21:17:20.531: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:20.631: WAITING: Target not confirmed moving - Speed = 0
+21:17:20.632: PID: Error=0.00, Output=20.00
+21:17:20.632: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:20.632: THROTTLE ACTIVE: Forcing brake = 0
+21:17:20.637: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:20.738: WAITING: Target not confirmed moving - Speed = 0
+21:17:20.738: PID: Error=0.00, Output=20.00
+21:17:20.738: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:20.738: THROTTLE ACTIVE: Forcing brake = 0
+21:17:20.742: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:20.843: WAITING: Target not confirmed moving - Speed = 0
+21:17:20.843: PID: Error=0.00, Output=20.00
+21:17:20.843: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:20.843: THROTTLE ACTIVE: Forcing brake = 0
+21:17:20.849: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:20.949: WAITING: Target not confirmed moving - Speed = 0
+21:17:20.950: PID: Error=0.00, Output=20.00
+21:17:20.950: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:20.950: THROTTLE ACTIVE: Forcing brake = 0
+21:17:20.956: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:21.056: WAITING: Target not confirmed moving - Speed = 0
+21:17:21.057: PID: Error=0.00, Output=20.00
+21:17:21.057: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:21.057: THROTTLE ACTIVE: Forcing brake = 0
+21:17:21.063: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:21.164: WAITING: Target not confirmed moving - Speed = 0
+21:17:21.164: PID: Error=0.00, Output=20.00
+21:17:21.165: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:21.165: THROTTLE ACTIVE: Forcing brake = 0
+21:17:21.170: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:21.271: WAITING: Target not confirmed moving - Speed = 0
+21:17:21.271: PID: Error=0.00, Output=20.00
+21:17:21.271: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:21.271: THROTTLE ACTIVE: Forcing brake = 0
+21:17:21.277: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:21.377: WAITING: Target not confirmed moving - Speed = 0
+21:17:21.378: PID: Error=0.00, Output=20.00
+21:17:21.378: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:21.378: THROTTLE ACTIVE: Forcing brake = 0
+21:17:21.383: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:21.484: WAITING: Target not confirmed moving - Speed = 0
+21:17:21.484: PID: Error=0.00, Output=20.00
+21:17:21.485: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:21.485: THROTTLE ACTIVE: Forcing brake = 0
+21:17:21.490: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:21.591: WAITING: Target not confirmed moving - Speed = 0
+21:17:21.591: PID: Error=0.00, Output=20.00
+21:17:21.591: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:21.591: THROTTLE ACTIVE: Forcing brake = 0
+21:17:21.597: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:21.697: WAITING: Target not confirmed moving - Speed = 0
+21:17:21.698: PID: Error=0.00, Output=20.00
+21:17:21.698: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:21.698: THROTTLE ACTIVE: Forcing brake = 0
+21:17:21.703: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:21.804: WAITING: Target not confirmed moving - Speed = 0
+21:17:21.804: PID: Error=0.00, Output=20.00
+21:17:21.804: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:21.804: THROTTLE ACTIVE: Forcing brake = 0
+21:17:21.810: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:21.910: WAITING: Target not confirmed moving - Speed = 0
+21:17:21.911: PID: Error=0.00, Output=20.00
+21:17:21.911: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:21.911: THROTTLE ACTIVE: Forcing brake = 0
+21:17:21.916: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:22.017: WAITING: Target not confirmed moving - Speed = 0
+21:17:22.017: PID: Error=0.00, Output=20.00
+21:17:22.017: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:22.017: THROTTLE ACTIVE: Forcing brake = 0
+21:17:22.023: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:22.124: WAITING: Target not confirmed moving - Speed = 0
+21:17:22.124: PID: Error=0.00, Output=20.00
+21:17:22.124: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:22.125: THROTTLE ACTIVE: Forcing brake = 0
+21:17:22.129: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:22.229: WAITING: Target not confirmed moving - Speed = 0
+21:17:22.230: PID: Error=0.00, Output=20.00
+21:17:22.230: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:22.230: THROTTLE ACTIVE: Forcing brake = 0
+21:17:22.235: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:22.336: WAITING: Target not confirmed moving - Speed = 0
+21:17:22.336: PID: Error=0.00, Output=20.00
+21:17:22.336: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:22.336: THROTTLE ACTIVE: Forcing brake = 0
+21:17:22.342: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:22.443: WAITING: Target not confirmed moving - Speed = 0
+21:17:22.443: PID: Error=0.00, Output=20.00
+21:17:22.443: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:22.443: THROTTLE ACTIVE: Forcing brake = 0
+21:17:22.449: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:22.550: WAITING: Target not confirmed moving - Speed = 0
+21:17:22.550: PID: Error=0.00, Output=20.00
+21:17:22.550: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:22.550: THROTTLE ACTIVE: Forcing brake = 0
+21:17:22.556: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:22.657: WAITING: Target not confirmed moving - Speed = 0
+21:17:22.657: PID: Error=0.00, Output=20.00
+21:17:22.657: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:22.657: THROTTLE ACTIVE: Forcing brake = 0
+21:17:22.662: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:22.763: WAITING: Target not confirmed moving - Speed = 0
+21:17:22.763: PID: Error=0.00, Output=20.00
+21:17:22.763: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:22.763: THROTTLE ACTIVE: Forcing brake = 0
+21:17:22.767: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:22.867: WAITING: Target not confirmed moving - Speed = 0
+21:17:22.868: PID: Error=0.00, Output=20.00
+21:17:22.868: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:22.868: THROTTLE ACTIVE: Forcing brake = 0
+21:17:22.873: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:22.974: WAITING: Target not confirmed moving - Speed = 0
+21:17:22.974: PID: Error=0.00, Output=20.00
+21:17:22.974: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:22.975: THROTTLE ACTIVE: Forcing brake = 0
+21:17:22.979: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:23.080: WAITING: Target not confirmed moving - Speed = 0
+21:17:23.080: PID: Error=0.00, Output=20.00
+21:17:23.080: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:23.080: THROTTLE ACTIVE: Forcing brake = 0
+21:17:23.086: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:23.187: WAITING: Target not confirmed moving - Speed = 0
+21:17:23.187: PID: Error=0.00, Output=20.00
+21:17:23.188: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:23.188: THROTTLE ACTIVE: Forcing brake = 0
+21:17:23.193: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:23.294: WAITING: Target not confirmed moving - Speed = 0
+21:17:23.294: PID: Error=0.00, Output=20.00
+21:17:23.294: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:23.294: THROTTLE ACTIVE: Forcing brake = 0
+21:17:23.301: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:23.402: WAITING: Target not confirmed moving - Speed = 0
+21:17:23.402: PID: Error=0.00, Output=20.00
+21:17:23.403: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:23.403: THROTTLE ACTIVE: Forcing brake = 0
+21:17:23.408: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:23.509: WAITING: Target not confirmed moving - Speed = 0
+21:17:23.509: PID: Error=0.00, Output=20.00
+21:17:23.509: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:23.509: THROTTLE ACTIVE: Forcing brake = 0
+21:17:23.514: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:23.615: WAITING: Target not confirmed moving - Speed = 0
+21:17:23.616: PID: Error=0.00, Output=20.00
+21:17:23.616: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:23.616: THROTTLE ACTIVE: Forcing brake = 0
+21:17:23.622: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:23.722: WAITING: Target not confirmed moving - Speed = 0
+21:17:23.723: PID: Error=0.00, Output=20.00
+21:17:23.723: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:23.723: THROTTLE ACTIVE: Forcing brake = 0
+21:17:23.728: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:23.829: WAITING: Target not confirmed moving - Speed = 0
+21:17:23.829: PID: Error=0.00, Output=20.00
+21:17:23.829: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:23.829: THROTTLE ACTIVE: Forcing brake = 0
+21:17:23.833: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:23.934: WAITING: Target not confirmed moving - Speed = 0
+21:17:23.934: PID: Error=0.00, Output=20.00
+21:17:23.934: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:23.934: THROTTLE ACTIVE: Forcing brake = 0
+21:17:23.940: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:24.040: WAITING: Target not confirmed moving - Speed = 0
+21:17:24.041: PID: Error=0.00, Output=20.00
+21:17:24.041: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:24.041: THROTTLE ACTIVE: Forcing brake = 0
+21:17:24.046: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:24.147: WAITING: Target not confirmed moving - Speed = 0
+21:17:24.147: PID: Error=0.00, Output=20.00
+21:17:24.148: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:24.148: THROTTLE ACTIVE: Forcing brake = 0
+21:17:24.151: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:24.252: WAITING: Target not confirmed moving - Speed = 0
+21:17:24.252: PID: Error=0.00, Output=20.00
+21:17:24.252: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:24.253: THROTTLE ACTIVE: Forcing brake = 0
+21:17:24.258: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:24.359: WAITING: Target not confirmed moving - Speed = 0
+21:17:24.359: PID: Error=0.00, Output=20.00
+21:17:24.359: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:24.359: THROTTLE ACTIVE: Forcing brake = 0
+21:17:24.365: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:24.465: WAITING: Target not confirmed moving - Speed = 0
+21:17:24.466: PID: Error=0.00, Output=20.00
+21:17:24.466: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:24.466: THROTTLE ACTIVE: Forcing brake = 0
+21:17:24.469: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:24.570: WAITING: Target not confirmed moving - Speed = 0
+21:17:24.570: PID: Error=0.00, Output=20.00
+21:17:24.570: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:24.570: THROTTLE ACTIVE: Forcing brake = 0
+21:17:24.576: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:24.677: WAITING: Target not confirmed moving - Speed = 0
+21:17:24.677: PID: Error=0.00, Output=20.00
+21:17:24.678: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:24.678: THROTTLE ACTIVE: Forcing brake = 0
+21:17:24.683: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:24.784: WAITING: Target not confirmed moving - Speed = 0
+21:17:24.784: PID: Error=0.00, Output=20.00
+21:17:24.784: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:24.784: THROTTLE ACTIVE: Forcing brake = 0
+21:17:24.789: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:24.890: WAITING: Target not confirmed moving - Speed = 0
+21:17:24.890: PID: Error=0.00, Output=20.00
+21:17:24.890: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:24.890: THROTTLE ACTIVE: Forcing brake = 0
+21:17:24.895: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:24.996: WAITING: Target not confirmed moving - Speed = 0
+21:17:24.996: PID: Error=0.00, Output=20.00
+21:17:24.996: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:24.996: THROTTLE ACTIVE: Forcing brake = 0
+21:17:25.002: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:25.102: WAITING: Target not confirmed moving - Speed = 0
+21:17:25.103: PID: Error=0.00, Output=20.00
+21:17:25.103: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:25.103: THROTTLE ACTIVE: Forcing brake = 0
+21:17:25.108: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:25.209: WAITING: Target not confirmed moving - Speed = 0
+21:17:25.209: PID: Error=0.00, Output=20.00
+21:17:25.209: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:25.210: THROTTLE ACTIVE: Forcing brake = 0
+21:17:25.215: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:25.315: WAITING: Target not confirmed moving - Speed = 0
+21:17:25.316: PID: Error=0.00, Output=20.00
+21:17:25.316: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:25.316: THROTTLE ACTIVE: Forcing brake = 0
+21:17:25.321: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:25.421: WAITING: Target not confirmed moving - Speed = 0
+21:17:25.422: PID: Error=0.00, Output=20.00
+21:17:25.422: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:25.422: THROTTLE ACTIVE: Forcing brake = 0
+21:17:25.427: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:25.528: WAITING: Target not confirmed moving - Speed = 0
+21:17:25.528: PID: Error=0.00, Output=20.00
+21:17:25.528: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:25.528: THROTTLE ACTIVE: Forcing brake = 0
+21:17:25.534: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:25.635: WAITING: Target not confirmed moving - Speed = 0
+21:17:25.635: PID: Error=0.00, Output=20.00
+21:17:25.635: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:25.635: THROTTLE ACTIVE: Forcing brake = 0
+21:17:25.640: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:25.740: WAITING: Target not confirmed moving - Speed = 0
+21:17:25.740: PID: Error=0.00, Output=20.00
+21:17:25.741: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:25.741: THROTTLE ACTIVE: Forcing brake = 0
+21:17:25.746: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:25.847: WAITING: Target not confirmed moving - Speed = 0
+21:17:25.847: PID: Error=0.00, Output=20.00
+21:17:25.847: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:25.847: THROTTLE ACTIVE: Forcing brake = 0
+21:17:25.853: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:25.953: WAITING: Target not confirmed moving - Speed = 0
+21:17:25.954: PID: Error=0.00, Output=20.00
+21:17:25.954: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:25.954: THROTTLE ACTIVE: Forcing brake = 0
+21:17:25.959: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:26.060: WAITING: Target not confirmed moving - Speed = 0
+21:17:26.060: PID: Error=0.00, Output=20.00
+21:17:26.060: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:26.060: THROTTLE ACTIVE: Forcing brake = 0
+21:17:26.066: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:26.166: WAITING: Target not confirmed moving - Speed = 0
+21:17:26.167: PID: Error=0.00, Output=20.00
+21:17:26.167: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:26.167: THROTTLE ACTIVE: Forcing brake = 0
+21:17:26.173: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:26.273: WAITING: Target not confirmed moving - Speed = 0
+21:17:26.274: PID: Error=0.00, Output=20.00
+21:17:26.274: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:26.274: THROTTLE ACTIVE: Forcing brake = 0
+21:17:26.279: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:26.380: WAITING: Target not confirmed moving - Speed = 0
+21:17:26.380: PID: Error=0.00, Output=20.00
+21:17:26.380: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:26.381: THROTTLE ACTIVE: Forcing brake = 0
+21:17:26.386: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:26.487: WAITING: Target not confirmed moving - Speed = 0
+21:17:26.490: PID: Error=0.00, Output=20.00
+21:17:26.490: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:26.490: THROTTLE ACTIVE: Forcing brake = 0
+21:17:26.496: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:26.596: WAITING: Target not confirmed moving - Speed = 0
+21:17:26.597: PID: Error=0.00, Output=20.00
+21:17:26.597: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:26.597: THROTTLE ACTIVE: Forcing brake = 0
+21:17:26.603: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:26.703: WAITING: Target not confirmed moving - Speed = 0
+21:17:26.703: PID: Error=0.00, Output=20.00
+21:17:26.704: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:26.704: THROTTLE ACTIVE: Forcing brake = 0
+21:17:26.709: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:26.810: WAITING: Target not confirmed moving - Speed = 0
+21:17:26.810: PID: Error=0.00, Output=20.00
+21:17:26.810: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:26.810: THROTTLE ACTIVE: Forcing brake = 0
+21:17:26.816: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:26.916: WAITING: Target not confirmed moving - Speed = 0
+21:17:26.917: PID: Error=0.00, Output=20.00
+21:17:26.917: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:26.917: THROTTLE ACTIVE: Forcing brake = 0
+21:17:26.923: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:27.023: WAITING: Target not confirmed moving - Speed = 0
+21:17:27.024: PID: Error=0.00, Output=20.00
+21:17:27.024: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:27.024: THROTTLE ACTIVE: Forcing brake = 0
+21:17:27.029: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:27.130: WAITING: Target not confirmed moving - Speed = 0
+21:17:27.130: PID: Error=0.00, Output=20.00
+21:17:27.130: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:27.130: THROTTLE ACTIVE: Forcing brake = 0
+21:17:27.135: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:27.236: WAITING: Target not confirmed moving - Speed = 0
+21:17:27.236: PID: Error=0.00, Output=20.00
+21:17:27.236: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:27.236: THROTTLE ACTIVE: Forcing brake = 0
+21:17:27.243: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:27.345: WAITING: Target not confirmed moving - Speed = 0
+21:17:27.345: PID: Error=0.00, Output=20.00
+21:17:27.345: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:27.345: THROTTLE ACTIVE: Forcing brake = 0
+21:17:27.351: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:27.451: WAITING: Target not confirmed moving - Speed = 0
+21:17:27.452: PID: Error=0.00, Output=20.00
+21:17:27.452: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:27.452: THROTTLE ACTIVE: Forcing brake = 0
+21:17:27.457: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:27.558: WAITING: Target not confirmed moving - Speed = 0
+21:17:27.558: PID: Error=0.00, Output=20.00
+21:17:27.558: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:27.558: THROTTLE ACTIVE: Forcing brake = 0
+21:17:27.562: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:27.663: WAITING: Target not confirmed moving - Speed = 0
+21:17:27.663: PID: Error=0.00, Output=20.00
+21:17:27.663: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:27.663: THROTTLE ACTIVE: Forcing brake = 0
+21:17:27.669: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:27.770: WAITING: Target not confirmed moving - Speed = 0
+21:17:27.771: PID: Error=0.00, Output=20.00
+21:17:27.771: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:27.771: THROTTLE ACTIVE: Forcing brake = 0
+21:17:27.776: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:27.877: WAITING: Target not confirmed moving - Speed = 0
+21:17:27.877: PID: Error=0.00, Output=20.00
+21:17:27.877: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:27.877: THROTTLE ACTIVE: Forcing brake = 0
+21:17:27.882: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:27.983: WAITING: Target not confirmed moving - Speed = 0
+21:17:27.983: PID: Error=0.00, Output=20.00
+21:17:27.983: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:27.983: THROTTLE ACTIVE: Forcing brake = 0
+21:17:27.989: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:28.089: WAITING: Target not confirmed moving - Speed = 0
+21:17:28.090: PID: Error=0.00, Output=20.00
+21:17:28.090: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:28.090: THROTTLE ACTIVE: Forcing brake = 0
+21:17:28.095: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:28.196: WAITING: Target not confirmed moving - Speed = 0
+21:17:28.196: PID: Error=0.00, Output=20.00
+21:17:28.196: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:28.196: THROTTLE ACTIVE: Forcing brake = 0
+21:17:28.202: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:28.303: WAITING: Target not confirmed moving - Speed = 0
+21:17:28.303: PID: Error=0.00, Output=20.00
+21:17:28.303: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:28.303: THROTTLE ACTIVE: Forcing brake = 0
+21:17:28.309: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:28.409: WAITING: Target not confirmed moving - Speed = 0
+21:17:28.409: PID: Error=0.00, Output=20.00
+21:17:28.410: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:28.410: THROTTLE ACTIVE: Forcing brake = 0
+21:17:28.414: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:28.514: WAITING: Target not confirmed moving - Speed = 0
+21:17:28.515: PID: Error=0.00, Output=20.00
+21:17:28.515: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:28.515: THROTTLE ACTIVE: Forcing brake = 0
+21:17:28.521: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:28.621: WAITING: Target not confirmed moving - Speed = 0
+21:17:28.622: PID: Error=0.00, Output=20.00
+21:17:28.622: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:28.622: THROTTLE ACTIVE: Forcing brake = 0
+21:17:28.628: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:28.728: WAITING: Target not confirmed moving - Speed = 0
+21:17:28.729: PID: Error=0.00, Output=20.00
+21:17:28.729: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:28.729: THROTTLE ACTIVE: Forcing brake = 0
+21:17:28.732: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:28.833: WAITING: Target not confirmed moving - Speed = 0
+21:17:28.833: PID: Error=0.00, Output=20.00
+21:17:28.833: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:28.834: THROTTLE ACTIVE: Forcing brake = 0
+21:17:28.839: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:28.940: WAITING: Target not confirmed moving - Speed = 0
+21:17:28.940: PID: Error=0.00, Output=20.00
+21:17:28.940: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:28.940: THROTTLE ACTIVE: Forcing brake = 0
+21:17:28.946: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:29.046: WAITING: Target not confirmed moving - Speed = 0
+21:17:29.047: PID: Error=0.00, Output=20.00
+21:17:29.047: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:29.047: THROTTLE ACTIVE: Forcing brake = 0
+21:17:29.052: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:29.153: WAITING: Target not confirmed moving - Speed = 0
+21:17:29.153: PID: Error=0.00, Output=20.00
+21:17:29.153: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:29.153: THROTTLE ACTIVE: Forcing brake = 0
+21:17:29.159: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:29.260: WAITING: Target not confirmed moving - Speed = 0
+21:17:29.260: PID: Error=0.00, Output=20.00
+21:17:29.260: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:29.260: THROTTLE ACTIVE: Forcing brake = 0
+21:17:29.266: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:29.367: WAITING: Target not confirmed moving - Speed = 0
+21:17:29.368: PID: Error=0.00, Output=20.00
+21:17:29.368: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:29.368: THROTTLE ACTIVE: Forcing brake = 0
+21:17:29.373: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:29.474: WAITING: Target not confirmed moving - Speed = 0
+21:17:29.474: PID: Error=0.00, Output=20.00
+21:17:29.474: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:29.474: THROTTLE ACTIVE: Forcing brake = 0
+21:17:29.480: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:29.580: WAITING: Target not confirmed moving - Speed = 0
+21:17:29.581: PID: Error=0.00, Output=20.00
+21:17:29.581: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:29.581: THROTTLE ACTIVE: Forcing brake = 0
+21:17:29.585: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:29.685: WAITING: Target not confirmed moving - Speed = 0
+21:17:29.686: PID: Error=0.00, Output=20.00
+21:17:29.686: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:29.686: THROTTLE ACTIVE: Forcing brake = 0
+21:17:29.691: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:29.792: WAITING: Target not confirmed moving - Speed = 0
+21:17:29.792: PID: Error=0.00, Output=20.00
+21:17:29.793: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:29.793: THROTTLE ACTIVE: Forcing brake = 0
+21:17:29.798: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:29.899: WAITING: Target not confirmed moving - Speed = 0
+21:17:29.899: PID: Error=0.00, Output=20.00
+21:17:29.899: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:29.899: THROTTLE ACTIVE: Forcing brake = 0
+21:17:29.904: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:30.005: WAITING: Target not confirmed moving - Speed = 0
+21:17:30.005: PID: Error=0.00, Output=20.00
+21:17:30.005: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:30.005: THROTTLE ACTIVE: Forcing brake = 0
+21:17:30.011: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:30.112: WAITING: Target not confirmed moving - Speed = 0
+21:17:30.112: PID: Error=0.00, Output=20.00
+21:17:30.112: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:30.112: THROTTLE ACTIVE: Forcing brake = 0
+21:17:30.117: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:30.218: WAITING: Target not confirmed moving - Speed = 0
+21:17:30.218: PID: Error=0.00, Output=20.00
+21:17:30.218: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:30.219: THROTTLE ACTIVE: Forcing brake = 0
+21:17:30.224: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:30.325: WAITING: Target not confirmed moving - Speed = 0
+21:17:30.325: PID: Error=0.00, Output=20.00
+21:17:30.325: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:30.326: THROTTLE ACTIVE: Forcing brake = 0
+21:17:30.331: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:30.432: WAITING: Target not confirmed moving - Speed = 0
+21:17:30.432: PID: Error=0.00, Output=20.00
+21:17:30.432: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:30.432: THROTTLE ACTIVE: Forcing brake = 0
+21:17:30.436: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:30.537: WAITING: Target not confirmed moving - Speed = 0
+21:17:30.537: PID: Error=0.00, Output=20.00
+21:17:30.537: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:30.538: THROTTLE ACTIVE: Forcing brake = 0
+21:17:30.543: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:30.644: WAITING: Target not confirmed moving - Speed = 0
+21:17:30.644: PID: Error=0.00, Output=20.00
+21:17:30.644: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:30.644: THROTTLE ACTIVE: Forcing brake = 0
+21:17:30.650: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:30.750: WAITING: Target not confirmed moving - Speed = 0
+21:17:30.751: PID: Error=0.00, Output=20.00
+21:17:30.751: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:30.751: THROTTLE ACTIVE: Forcing brake = 0
+21:17:30.755: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:30.856: WAITING: Target not confirmed moving - Speed = 0
+21:17:30.856: PID: Error=0.00, Output=20.00
+21:17:30.856: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:30.857: THROTTLE ACTIVE: Forcing brake = 0
+21:17:30.862: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:30.963: WAITING: Target not confirmed moving - Speed = 0
+21:17:30.963: PID: Error=0.00, Output=20.00
+21:17:30.963: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:30.963: THROTTLE ACTIVE: Forcing brake = 0
+21:17:30.969: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:31.069: WAITING: Target not confirmed moving - Speed = 0
+21:17:31.069: PID: Error=0.00, Output=20.00
+21:17:31.069: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:31.069: THROTTLE ACTIVE: Forcing brake = 0
+21:17:31.074: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:31.174: WAITING: Target not confirmed moving - Speed = 0
+21:17:31.175: PID: Error=0.00, Output=20.00
+21:17:31.175: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:31.175: THROTTLE ACTIVE: Forcing brake = 0
+21:17:31.180: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:31.281: WAITING: Target not confirmed moving - Speed = 0
+21:17:31.281: PID: Error=0.00, Output=20.00
+21:17:31.281: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:31.282: THROTTLE ACTIVE: Forcing brake = 0
+21:17:31.287: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:31.389: WAITING: Target not confirmed moving - Speed = 0
+21:17:31.389: PID: Error=0.00, Output=20.00
+21:17:31.389: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:31.389: THROTTLE ACTIVE: Forcing brake = 0
+21:17:31.395: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:31.497: WAITING: Target not confirmed moving - Speed = 0
+21:17:31.497: PID: Error=0.00, Output=20.00
+21:17:31.498: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:31.498: THROTTLE ACTIVE: Forcing brake = 0
+21:17:31.503: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:31.604: WAITING: Target not confirmed moving - Speed = 0
+21:17:31.604: PID: Error=0.00, Output=20.00
+21:17:31.604: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:31.604: THROTTLE ACTIVE: Forcing brake = 0
+21:17:31.608: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:31.708: WAITING: Target not confirmed moving - Speed = 0
+21:17:31.709: PID: Error=0.00, Output=20.00
+21:17:31.709: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:31.709: THROTTLE ACTIVE: Forcing brake = 0
+21:17:31.714: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:31.815: WAITING: Target not confirmed moving - Speed = 0
+21:17:31.815: PID: Error=0.00, Output=20.00
+21:17:31.815: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:31.815: THROTTLE ACTIVE: Forcing brake = 0
+21:17:31.820: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:31.921: WAITING: Target not confirmed moving - Speed = 0
+21:17:31.921: PID: Error=0.00, Output=20.00
+21:17:31.921: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:31.921: THROTTLE ACTIVE: Forcing brake = 0
+21:17:31.925: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:32.026: WAITING: Target not confirmed moving - Speed = 0
+21:17:32.026: PID: Error=0.00, Output=20.00
+21:17:32.026: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:32.026: THROTTLE ACTIVE: Forcing brake = 0
+21:17:32.031: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:32.132: WAITING: Target not confirmed moving - Speed = 0
+21:17:32.132: PID: Error=0.00, Output=20.00
+21:17:32.132: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:32.132: THROTTLE ACTIVE: Forcing brake = 0
+21:17:32.137: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:32.238: WAITING: Target not confirmed moving - Speed = 0
+21:17:32.238: PID: Error=0.00, Output=20.00
+21:17:32.238: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:32.239: THROTTLE ACTIVE: Forcing brake = 0
+21:17:32.243: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:32.343: WAITING: Target not confirmed moving - Speed = 0
+21:17:32.344: PID: Error=0.00, Output=20.00
+21:17:32.344: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:32.344: THROTTLE ACTIVE: Forcing brake = 0
+21:17:32.351: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:32.452: WAITING: Target not confirmed moving - Speed = 0
+21:17:32.452: PID: Error=0.00, Output=20.00
+21:17:32.453: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:32.453: THROTTLE ACTIVE: Forcing brake = 0
+21:17:32.458: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:32.559: WAITING: Target not confirmed moving - Speed = 0
+21:17:32.559: PID: Error=0.00, Output=20.00
+21:17:32.559: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:32.559: THROTTLE ACTIVE: Forcing brake = 0
+21:17:32.564: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:32.664: WAITING: Target not confirmed moving - Speed = 0
+21:17:32.665: PID: Error=0.00, Output=20.00
+21:17:32.665: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:32.665: THROTTLE ACTIVE: Forcing brake = 0
+21:17:32.671: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:32.772: WAITING: Target not confirmed moving - Speed = 0
+21:17:32.772: PID: Error=0.00, Output=20.00
+21:17:32.772: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:32.772: THROTTLE ACTIVE: Forcing brake = 0
+21:17:32.777: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:32.877: WAITING: Target not confirmed moving - Speed = 0
+21:17:32.878: PID: Error=0.00, Output=20.00
+21:17:32.878: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:32.878: THROTTLE ACTIVE: Forcing brake = 0
+21:17:32.883: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:32.984: WAITING: Target not confirmed moving - Speed = 0
+21:17:32.984: PID: Error=0.00, Output=20.00
+21:17:32.984: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:32.984: THROTTLE ACTIVE: Forcing brake = 0
+21:17:32.990: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:33.091: WAITING: Target not confirmed moving - Speed = 0
+21:17:33.091: PID: Error=0.00, Output=20.00
+21:17:33.091: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:33.092: THROTTLE ACTIVE: Forcing brake = 0
+21:17:33.097: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:33.197: WAITING: Target not confirmed moving - Speed = 0
+21:17:33.198: PID: Error=0.00, Output=20.00
+21:17:33.198: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:33.198: THROTTLE ACTIVE: Forcing brake = 0
+21:17:33.203: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:33.304: WAITING: Target not confirmed moving - Speed = 0
+21:17:33.304: PID: Error=0.00, Output=20.00
+21:17:33.304: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:33.304: THROTTLE ACTIVE: Forcing brake = 0
+21:17:33.310: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:33.411: WAITING: Target not confirmed moving - Speed = 0
+21:17:33.411: PID: Error=0.00, Output=20.00
+21:17:33.411: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:33.411: THROTTLE ACTIVE: Forcing brake = 0
+21:17:33.417: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:33.517: WAITING: Target not confirmed moving - Speed = 0
+21:17:33.518: PID: Error=0.00, Output=20.00
+21:17:33.518: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:33.518: THROTTLE ACTIVE: Forcing brake = 0
+21:17:33.524: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:33.624: WAITING: Target not confirmed moving - Speed = 0
+21:17:33.625: PID: Error=0.00, Output=20.00
+21:17:33.625: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:33.625: THROTTLE ACTIVE: Forcing brake = 0
+21:17:33.631: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:33.732: WAITING: Target not confirmed moving - Speed = 0
+21:17:33.732: PID: Error=0.00, Output=20.00
+21:17:33.732: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:33.732: THROTTLE ACTIVE: Forcing brake = 0
+21:17:33.738: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:33.780: TARGET MOVEMENT DETECTED: Vel=4.50m/s, Dist=9.3m
+21:17:33.839: WAITING: Target not confirmed moving - Speed = 0
+21:17:33.839: PID: Error=0.00, Output=20.00
+21:17:33.839: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:33.839: THROTTLE ACTIVE: Forcing brake = 0
+21:17:33.844: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:33.945: WAITING: Target not confirmed moving - Speed = 0
+21:17:33.945: PID: Error=0.00, Output=20.00
+21:17:33.945: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:33.945: THROTTLE ACTIVE: Forcing brake = 0
+21:17:33.950: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:34.051: WAITING: Target not confirmed moving - Speed = 0
+21:17:34.051: PID: Error=0.00, Output=20.00
+21:17:34.051: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:34.052: THROTTLE ACTIVE: Forcing brake = 0
+21:17:34.057: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:34.158: WAITING: Target not confirmed moving - Speed = 0
+21:17:34.158: PID: Error=0.00, Output=20.00
+21:17:34.158: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:34.158: THROTTLE ACTIVE: Forcing brake = 0
+21:17:34.162: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:34.263: WAITING: Target not confirmed moving - Speed = 0
+21:17:34.263: PID: Error=0.00, Output=20.00
+21:17:34.263: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:34.263: THROTTLE ACTIVE: Forcing brake = 0
+21:17:34.268: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:34.369: WAITING: Target not confirmed moving - Speed = 0
+21:17:34.369: PID: Error=0.00, Output=20.00
+21:17:34.369: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:34.370: THROTTLE ACTIVE: Forcing brake = 0
+21:17:34.375: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:34.475: WAITING: Target not confirmed moving - Speed = 0
+21:17:34.476: PID: Error=0.00, Output=20.00
+21:17:34.476: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:34.476: THROTTLE ACTIVE: Forcing brake = 0
+21:17:34.481: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:34.582: WAITING: Target not confirmed moving - Speed = 0
+21:17:34.582: PID: Error=0.00, Output=20.00
+21:17:34.582: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:34.582: THROTTLE ACTIVE: Forcing brake = 0
+21:17:34.588: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:34.688: WAITING: Target not confirmed moving - Speed = 0
+21:17:34.689: PID: Error=0.00, Output=20.00
+21:17:34.689: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:34.689: THROTTLE ACTIVE: Forcing brake = 0
+21:17:34.696: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:34.796: CLOSE FOLLOW: 5.5m - Target speed: 4.0 km/h
+21:17:34.797: PID: Error=4.02, Output=100.00
+21:17:34.797: ACCELERATION: PID=100.00 → Throttle=80.0%
+21:17:34.797: THROTTLE ACTIVE: Forcing brake = 0
+21:17:34.802: UNIFIED CONTROL: BRAKE→THROTTLE | T:19% B:0% | Speed:0.0/4.0 km/h | PID:100.00
+21:17:34.903: CLOSE FOLLOW: 5.2m - Target speed: 3.5 km/h
+21:17:34.904: PID: Error=3.50, Output=25.52
+21:17:34.904: ACCELERATION: PID=25.52 → Throttle=20.4%
+21:17:34.904: THROTTLE ACTIVE: Forcing brake = 0
+21:17:34.909: UNIFIED CONTROL: BRAKE→THROTTLE | T:20% B:0% | Speed:0.0/3.5 km/h | PID:25.52
+21:17:35.010: CLOSE FOLLOW: 5.1m - Target speed: 3.3 km/h
+21:17:35.010: PID: Error=3.30, Output=33.66
+21:17:35.010: ACCELERATION: PID=33.66 → Throttle=26.9%
+21:17:35.010: THROTTLE ACTIVE: Forcing brake = 0
+21:17:35.016: UNIFIED CONTROL: BRAKE→THROTTLE | T:23% B:0% | Speed:0.0/3.3 km/h | PID:33.66
+21:17:35.116: CLOSE FOLLOW: 4.7m - Target speed: 2.8 km/h
+21:17:35.117: PID: Error=2.79, Output=21.39
+21:17:35.117: ACCELERATION: PID=21.39 → Throttle=17.1%
+21:17:35.117: THROTTLE ACTIVE: Forcing brake = 0
+21:17:35.122: UNIFIED CONTROL: BRAKE→THROTTLE | T:20% B:0% | Speed:0.0/2.8 km/h | PID:21.39
+21:17:35.223: CLOSE FOLLOW: 4.1m - Target speed: 1.8 km/h
+21:17:35.223: PID: Error=1.76, Output=-0.27
+21:17:35.223: COASTING: PID=-0.27 → Coast
+21:17:35.223: THROTTLE ACTIVE: Forcing brake = 0
+21:17:35.228: UNIFIED CONTROL: BRAKE→THROTTLE | T:17% B:0% | Speed:0.0/1.8 km/h | PID:-0.27
+21:17:35.328: CLOSE FOLLOW: 3.8m - Target speed: 1.3 km/h
+21:17:35.329: PID: Error=1.30, Output=14.00
+21:17:35.329: ACCELERATION: PID=14.00 → Throttle=11.2%
+21:17:35.329: THROTTLE ACTIVE: Forcing brake = 0
+21:17:35.334: UNIFIED CONTROL: BRAKE→THROTTLE | T:14% B:0% | Speed:0.0/1.3 km/h | PID:14.00
+21:17:35.434: CLOSE FOLLOW: 3.6m - Target speed: 0.9 km/h
+21:17:35.435: PID: Error=0.89, Output=12.91
+21:17:35.435: ACCELERATION: PID=12.91 → Throttle=10.3%
+21:17:35.435: THROTTLE ACTIVE: Forcing brake = 0
+21:17:35.440: UNIFIED CONTROL: BRAKE→THROTTLE | T:11% B:0% | Speed:0.0/0.9 km/h | PID:12.91
+21:17:35.541: CLOSE FOLLOW: 3.3m - Target speed: 0.5 km/h
+21:17:35.541: PID: Error=0.48, Output=10.59
+21:17:35.541: ACCELERATION: PID=10.59 → Throttle=8.5%
+21:17:35.541: THROTTLE ACTIVE: Forcing brake = 0
+21:17:35.547: UNIFIED CONTROL: BRAKE→THROTTLE | T:8% B:0% | Speed:0.0/0.5 km/h | PID:10.59
+21:17:35.648: CLOSE FOLLOW: 3.0m - Target speed: 0.0 km/h
+21:17:35.648: PID: Error=0.02, Output=6.29
+21:17:35.648: ACCELERATION: PID=6.29 → Throttle=5.0%
+21:17:35.648: THROTTLE ACTIVE: Forcing brake = 0
+21:17:35.652: UNIFIED CONTROL: BRAKE→THROTTLE | T:5% B:0% | Speed:0.0/0.0 km/h | PID:6.29
+21:17:35.753: EMERGENCY STOP: 2.8m ≤ 3m - Target speed: 0 km/h
+21:17:35.753: PID: Error=0.00, Output=19.49
+21:17:35.753: ACCELERATION: PID=19.49 → Throttle=15.6%
+21:17:35.754: THROTTLE ACTIVE: Forcing brake = 0
+21:17:35.760: UNIFIED CONTROL: BRAKE→THROTTLE | T:8% B:0% | Speed:0.0/0.0 km/h | PID:19.49
+21:17:35.860: EMERGENCY STOP: 2.2m ≤ 3m - Target speed: 0 km/h
+21:17:35.861: PID: Error=0.00, Output=20.00
+21:17:35.861: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:35.861: THROTTLE ACTIVE: Forcing brake = 0
+21:17:35.866: UNIFIED CONTROL: BRAKE→THROTTLE | T:11% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:35.967: EMERGENCY STOP: 2.0m ≤ 3m - Target speed: 0 km/h
+21:17:35.967: PID: Error=0.00, Output=20.00
+21:17:35.967: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:35.967: THROTTLE ACTIVE: Forcing brake = 0
+21:17:35.972: UNIFIED CONTROL: BRAKE→THROTTLE | T:14% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:36.073: EMERGENCY STOP: 1.8m ≤ 3m - Target speed: 0 km/h
+21:17:36.073: PID: Error=0.00, Output=20.00
+21:17:36.073: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:36.073: THROTTLE ACTIVE: Forcing brake = 0
+21:17:36.079: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:36.180: EMERGENCY STOP: 1.5m ≤ 3m - Target speed: 0 km/h
+21:17:36.180: PID: Error=0.00, Output=20.00
+21:17:36.180: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:36.180: THROTTLE ACTIVE: Forcing brake = 0
+21:17:36.186: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:36.286: EMERGENCY STOP: 1.3m ≤ 3m - Target speed: 0 km/h
+21:17:36.287: PID: Error=0.00, Output=20.00
+21:17:36.287: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:36.287: THROTTLE ACTIVE: Forcing brake = 0
+21:17:36.292: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:36.393: EMERGENCY STOP: 0.8m ≤ 3m - Target speed: 0 km/h
+21:17:36.393: PID: Error=0.00, Output=20.00
+21:17:36.393: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:36.394: THROTTLE ACTIVE: Forcing brake = 0
+21:17:36.399: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:36.500: EMERGENCY STOP: 0.5m ≤ 3m - Target speed: 0 km/h
+21:17:36.500: PID: Error=0.00, Output=20.00
+21:17:36.500: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:36.500: THROTTLE ACTIVE: Forcing brake = 0
+21:17:36.504: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:36.605: EMERGENCY STOP: 0.5m ≤ 3m - Target speed: 0 km/h
+21:17:36.605: PID: Error=0.00, Output=20.00
+21:17:36.605: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:36.605: THROTTLE ACTIVE: Forcing brake = 0
+21:17:36.611: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:36.712: EMERGENCY STOP: 0.5m ≤ 3m - Target speed: 0 km/h
+21:17:36.712: PID: Error=0.00, Output=20.00
+21:17:36.712: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:36.712: THROTTLE ACTIVE: Forcing brake = 0
+21:17:36.718: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:36.818: EMERGENCY STOP: 0.5m ≤ 3m - Target speed: 0 km/h
+21:17:36.819: PID: Error=0.00, Output=20.00
+21:17:36.819: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:36.819: THROTTLE ACTIVE: Forcing brake = 0
+21:17:36.823: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:36.924: EMERGENCY STOP: 0.5m ≤ 3m - Target speed: 0 km/h
+21:17:36.924: PID: Error=0.00, Output=20.00
+21:17:36.924: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:36.924: THROTTLE ACTIVE: Forcing brake = 0
+21:17:36.929: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:37.030: EMERGENCY STOP: 0.5m ≤ 3m - Target speed: 0 km/h
+21:17:37.031: PID: Error=0.00, Output=20.00
+21:17:37.031: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:37.031: THROTTLE ACTIVE: Forcing brake = 0
+21:17:37.036: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:37.137: EMERGENCY STOP: 0.5m ≤ 3m - Target speed: 0 km/h
+21:17:37.137: PID: Error=0.00, Output=20.00
+21:17:37.137: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:37.137: THROTTLE ACTIVE: Forcing brake = 0
+21:17:37.141: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:37.242: EMERGENCY STOP: 0.5m ≤ 3m - Target speed: 0 km/h
+21:17:37.242: PID: Error=0.00, Output=20.00
+21:17:37.242: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:37.242: THROTTLE ACTIVE: Forcing brake = 0
+21:17:37.248: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:37.349: EMERGENCY STOP: 0.5m ≤ 3m - Target speed: 0 km/h
+21:17:37.350: PID: Error=0.00, Output=20.00
+21:17:37.350: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:37.350: THROTTLE ACTIVE: Forcing brake = 0
+21:17:37.355: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:37.456: EMERGENCY STOP: 0.5m ≤ 3m - Target speed: 0 km/h
+21:17:37.456: PID: Error=0.00, Output=20.00
+21:17:37.457: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:37.457: THROTTLE ACTIVE: Forcing brake = 0
+21:17:37.461: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:37.562: EMERGENCY STOP: 0.5m ≤ 3m - Target speed: 0 km/h
+21:17:37.562: PID: Error=0.00, Output=20.00
+21:17:37.562: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:37.563: THROTTLE ACTIVE: Forcing brake = 0
+21:17:37.568: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:37.669: EMERGENCY STOP: 0.5m ≤ 3m - Target speed: 0 km/h
+21:17:37.669: PID: Error=0.00, Output=20.00
+21:17:37.669: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:37.669: THROTTLE ACTIVE: Forcing brake = 0
+21:17:37.674: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:37.774: EMERGENCY STOP: 0.5m ≤ 3m - Target speed: 0 km/h
+21:17:37.775: PID: Error=0.00, Output=20.00
+21:17:37.775: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:37.775: THROTTLE ACTIVE: Forcing brake = 0
+21:17:37.781: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:37.881: EMERGENCY STOP: 0.5m ≤ 3m - Target speed: 0 km/h
+21:17:37.882: PID: Error=0.00, Output=20.00
+21:17:37.882: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:37.882: THROTTLE ACTIVE: Forcing brake = 0
+21:17:37.887: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:37.988: EMERGENCY STOP: 0.5m ≤ 3m - Target speed: 0 km/h
+21:17:37.988: PID: Error=0.00, Output=20.00
+21:17:37.988: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:37.989: THROTTLE ACTIVE: Forcing brake = 0
+21:17:37.993: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:38.093: WAITING: Target not confirmed moving - Speed = 0
+21:17:38.094: PID: Error=0.00, Output=20.00
+21:17:38.094: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:38.094: THROTTLE ACTIVE: Forcing brake = 0
+21:17:38.098: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:38.199: WAITING: Target not confirmed moving - Speed = 0
+21:17:38.199: PID: Error=0.00, Output=20.00
+21:17:38.199: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:38.200: THROTTLE ACTIVE: Forcing brake = 0
+21:17:38.205: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:38.306: WAITING: Target not confirmed moving - Speed = 0
+21:17:38.306: PID: Error=0.00, Output=20.00
+21:17:38.306: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:38.306: THROTTLE ACTIVE: Forcing brake = 0
+21:17:38.311: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:38.412: WAITING: Target not confirmed moving - Speed = 0
+21:17:38.412: PID: Error=0.00, Output=20.00
+21:17:38.412: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:38.412: THROTTLE ACTIVE: Forcing brake = 0
+21:17:38.418: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:38.518: WAITING: Target not confirmed moving - Speed = 0
+21:17:38.519: PID: Error=0.00, Output=20.00
+21:17:38.519: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:38.519: THROTTLE ACTIVE: Forcing brake = 0
+21:17:38.525: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:38.625: WAITING: Target not confirmed moving - Speed = 0
+21:17:38.625: PID: Error=0.00, Output=20.00
+21:17:38.626: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:38.626: THROTTLE ACTIVE: Forcing brake = 0
+21:17:38.630: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:38.731: WAITING: Target not confirmed moving - Speed = 0
+21:17:38.731: PID: Error=0.00, Output=20.00
+21:17:38.731: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:38.731: THROTTLE ACTIVE: Forcing brake = 0
+21:17:38.736: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:38.837: WAITING: Target not confirmed moving - Speed = 0
+21:17:38.837: PID: Error=0.00, Output=20.00
+21:17:38.837: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:38.838: THROTTLE ACTIVE: Forcing brake = 0
+21:17:38.843: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:38.944: WAITING: Target not confirmed moving - Speed = 0
+21:17:38.944: PID: Error=0.00, Output=20.00
+21:17:38.944: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:38.944: THROTTLE ACTIVE: Forcing brake = 0
+21:17:38.949: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:39.049: WAITING: Target not confirmed moving - Speed = 0
+21:17:39.050: PID: Error=0.00, Output=20.00
+21:17:39.050: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:39.050: THROTTLE ACTIVE: Forcing brake = 0
+21:17:39.055: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:39.156: WAITING: Target not confirmed moving - Speed = 0
+21:17:39.156: PID: Error=0.00, Output=20.00
+21:17:39.156: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:39.156: THROTTLE ACTIVE: Forcing brake = 0
+21:17:39.160: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:39.261: WAITING: Target not confirmed moving - Speed = 0
+21:17:39.261: PID: Error=0.00, Output=20.00
+21:17:39.261: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:39.261: THROTTLE ACTIVE: Forcing brake = 0
+21:17:39.265: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:39.366: WAITING: Target not confirmed moving - Speed = 0
+21:17:39.366: PID: Error=0.00, Output=20.00
+21:17:39.366: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:39.366: THROTTLE ACTIVE: Forcing brake = 0
+21:17:39.372: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:39.472: WAITING: Target not confirmed moving - Speed = 0
+21:17:39.473: PID: Error=0.00, Output=20.00
+21:17:39.473: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:39.473: THROTTLE ACTIVE: Forcing brake = 0
+21:17:39.478: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:39.579: WAITING: Target not confirmed moving - Speed = 0
+21:17:39.579: PID: Error=0.00, Output=20.00
+21:17:39.579: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:39.579: THROTTLE ACTIVE: Forcing brake = 0
+21:17:39.583: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:39.683: WAITING: Target not confirmed moving - Speed = 0
+21:17:39.684: PID: Error=0.00, Output=20.00
+21:17:39.684: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:39.684: THROTTLE ACTIVE: Forcing brake = 0
+21:17:39.689: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:39.790: WAITING: Target not confirmed moving - Speed = 0
+21:17:39.790: PID: Error=0.00, Output=20.00
+21:17:39.790: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:39.790: THROTTLE ACTIVE: Forcing brake = 0
+21:17:39.796: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:39.896: WAITING: Target not confirmed moving - Speed = 0
+21:17:39.897: PID: Error=0.00, Output=20.00
+21:17:39.897: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:39.897: THROTTLE ACTIVE: Forcing brake = 0
+21:17:39.901: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:40.001: WAITING: Target not confirmed moving - Speed = 0
+21:17:40.002: PID: Error=0.00, Output=20.00
+21:17:40.002: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:40.002: THROTTLE ACTIVE: Forcing brake = 0
+21:17:40.007: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:40.108: WAITING: Target not confirmed moving - Speed = 0
+21:17:40.108: PID: Error=0.00, Output=20.00
+21:17:40.108: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:40.108: THROTTLE ACTIVE: Forcing brake = 0
+21:17:40.114: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:40.214: WAITING: Target not confirmed moving - Speed = 0
+21:17:40.215: PID: Error=0.00, Output=20.00
+21:17:40.215: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:40.215: THROTTLE ACTIVE: Forcing brake = 0
+21:17:40.220: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:40.320: WAITING: Target not confirmed moving - Speed = 0
+21:17:40.321: PID: Error=0.00, Output=20.00
+21:17:40.321: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:40.321: THROTTLE ACTIVE: Forcing brake = 0
+21:17:40.326: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:40.427: WAITING: Target not confirmed moving - Speed = 0
+21:17:40.427: PID: Error=0.00, Output=20.00
+21:17:40.427: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:40.427: THROTTLE ACTIVE: Forcing brake = 0
+21:17:40.432: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:40.533: WAITING: Target not confirmed moving - Speed = 0
+21:17:40.533: PID: Error=0.00, Output=20.00
+21:17:40.533: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:40.533: THROTTLE ACTIVE: Forcing brake = 0
+21:17:40.539: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:40.639: WAITING: Target not confirmed moving - Speed = 0
+21:17:40.640: PID: Error=0.00, Output=20.00
+21:17:40.640: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:40.640: THROTTLE ACTIVE: Forcing brake = 0
+21:17:40.645: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:40.746: WAITING: Target not confirmed moving - Speed = 0
+21:17:40.746: PID: Error=0.00, Output=20.00
+21:17:40.746: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:40.746: THROTTLE ACTIVE: Forcing brake = 0
+21:17:40.752: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:40.852: WAITING: Target not confirmed moving - Speed = 0
+21:17:40.852: PID: Error=0.00, Output=20.00
+21:17:40.853: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:40.853: THROTTLE ACTIVE: Forcing brake = 0
+21:17:40.858: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:40.959: WAITING: Target not confirmed moving - Speed = 0
+21:17:40.959: PID: Error=0.00, Output=20.00
+21:17:40.959: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:40.959: THROTTLE ACTIVE: Forcing brake = 0
+21:17:40.964: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:41.065: WAITING: Target not confirmed moving - Speed = 0
+21:17:41.065: PID: Error=0.00, Output=20.00
+21:17:41.065: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:41.065: THROTTLE ACTIVE: Forcing brake = 0
+21:17:41.069: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:41.170: WAITING: Target not confirmed moving - Speed = 0
+21:17:41.170: PID: Error=0.00, Output=20.00
+21:17:41.170: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:41.170: THROTTLE ACTIVE: Forcing brake = 0
+21:17:41.176: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:41.276: WAITING: Target not confirmed moving - Speed = 0
+21:17:41.277: PID: Error=0.00, Output=20.00
+21:17:41.277: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:41.277: THROTTLE ACTIVE: Forcing brake = 0
+21:17:41.282: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:41.383: WAITING: Target not confirmed moving - Speed = 0
+21:17:41.383: PID: Error=0.00, Output=20.00
+21:17:41.383: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:41.383: THROTTLE ACTIVE: Forcing brake = 0
+21:17:41.387: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:41.488: WAITING: Target not confirmed moving - Speed = 0
+21:17:41.488: PID: Error=0.00, Output=20.00
+21:17:41.488: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:41.488: THROTTLE ACTIVE: Forcing brake = 0
+21:17:41.494: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:41.594: WAITING: Target not confirmed moving - Speed = 0
+21:17:41.595: PID: Error=0.00, Output=20.00
+21:17:41.595: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:41.595: THROTTLE ACTIVE: Forcing brake = 0
+21:17:41.600: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:41.701: WAITING: Target not confirmed moving - Speed = 0
+21:17:41.701: PID: Error=0.00, Output=20.00
+21:17:41.701: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:41.701: THROTTLE ACTIVE: Forcing brake = 0
+21:17:41.705: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:41.806: WAITING: Target not confirmed moving - Speed = 0
+21:17:41.806: PID: Error=0.00, Output=20.00
+21:17:41.806: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:41.806: THROTTLE ACTIVE: Forcing brake = 0
+21:17:41.812: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:41.912: WAITING: Target not confirmed moving - Speed = 0
+21:17:41.913: PID: Error=0.00, Output=20.00
+21:17:41.913: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:41.913: THROTTLE ACTIVE: Forcing brake = 0
+21:17:41.918: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:42.019: WAITING: Target not confirmed moving - Speed = 0
+21:17:42.019: PID: Error=0.00, Output=20.00
+21:17:42.019: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:42.019: THROTTLE ACTIVE: Forcing brake = 0
+21:17:42.023: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:42.124: WAITING: Target not confirmed moving - Speed = 0
+21:17:42.124: PID: Error=0.00, Output=20.00
+21:17:42.124: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:42.124: THROTTLE ACTIVE: Forcing brake = 0
+21:17:42.130: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:42.230: WAITING: Target not confirmed moving - Speed = 0
+21:17:42.231: PID: Error=0.00, Output=20.00
+21:17:42.231: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:42.231: THROTTLE ACTIVE: Forcing brake = 0
+21:17:42.237: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:42.337: WAITING: Target not confirmed moving - Speed = 0
+21:17:42.338: PID: Error=0.00, Output=20.00
+21:17:42.338: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:42.338: THROTTLE ACTIVE: Forcing brake = 0
+21:17:42.343: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:42.444: WAITING: Target not confirmed moving - Speed = 0
+21:17:42.444: PID: Error=0.00, Output=20.00
+21:17:42.444: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:42.444: THROTTLE ACTIVE: Forcing brake = 0
+21:17:42.449: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:42.550: WAITING: Target not confirmed moving - Speed = 0
+21:17:42.550: PID: Error=0.00, Output=20.00
+21:17:42.550: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:42.550: THROTTLE ACTIVE: Forcing brake = 0
+21:17:42.556: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:42.657: WAITING: Target not confirmed moving - Speed = 0
+21:17:42.657: PID: Error=0.00, Output=20.00
+21:17:42.657: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:42.657: THROTTLE ACTIVE: Forcing brake = 0
+21:17:42.662: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:42.763: WAITING: Target not confirmed moving - Speed = 0
+21:17:42.764: PID: Error=0.00, Output=20.00
+21:17:42.764: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:42.764: THROTTLE ACTIVE: Forcing brake = 0
+21:17:42.769: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:42.870: WAITING: Target not confirmed moving - Speed = 0
+21:17:42.870: PID: Error=0.00, Output=20.00
+21:17:42.871: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:42.871: THROTTLE ACTIVE: Forcing brake = 0
+21:17:42.875: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:42.976: WAITING: Target not confirmed moving - Speed = 0
+21:17:42.976: PID: Error=0.00, Output=20.00
+21:17:42.976: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:42.976: THROTTLE ACTIVE: Forcing brake = 0
+21:17:42.982: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:43.082: WAITING: Target not confirmed moving - Speed = 0
+21:17:43.083: PID: Error=0.00, Output=20.00
+21:17:43.083: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:43.083: THROTTLE ACTIVE: Forcing brake = 0
+21:17:43.088: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:43.189: WAITING: Target not confirmed moving - Speed = 0
+21:17:43.189: PID: Error=0.00, Output=20.00
+21:17:43.189: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:43.189: THROTTLE ACTIVE: Forcing brake = 0
+21:17:43.193: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:43.294: WAITING: Target not confirmed moving - Speed = 0
+21:17:43.294: PID: Error=0.00, Output=20.00
+21:17:43.294: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:43.294: THROTTLE ACTIVE: Forcing brake = 0
+21:17:43.298: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:43.399: WAITING: Target not confirmed moving - Speed = 0
+21:17:43.399: PID: Error=0.00, Output=20.00
+21:17:43.399: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:43.399: THROTTLE ACTIVE: Forcing brake = 0
+21:17:43.405: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:43.505: WAITING: Target not confirmed moving - Speed = 0
+21:17:43.506: PID: Error=0.00, Output=20.00
+21:17:43.506: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:43.506: THROTTLE ACTIVE: Forcing brake = 0
+21:17:43.510: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:43.611: WAITING: Target not confirmed moving - Speed = 0
+21:17:43.611: PID: Error=0.00, Output=20.00
+21:17:43.611: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:43.611: THROTTLE ACTIVE: Forcing brake = 0
+21:17:43.617: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:43.717: WAITING: Target not confirmed moving - Speed = 0
+21:17:43.718: PID: Error=0.00, Output=20.00
+21:17:43.718: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:43.718: THROTTLE ACTIVE: Forcing brake = 0
+21:17:43.724: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:43.824: WAITING: Target not confirmed moving - Speed = 0
+21:17:43.825: PID: Error=0.00, Output=20.00
+21:17:43.825: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:43.825: THROTTLE ACTIVE: Forcing brake = 0
+21:17:43.830: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:43.931: WAITING: Target not confirmed moving - Speed = 0
+21:17:43.931: PID: Error=0.00, Output=20.00
+21:17:43.931: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:43.931: THROTTLE ACTIVE: Forcing brake = 0
+21:17:43.937: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:44.037: WAITING: Target not confirmed moving - Speed = 0
+21:17:44.038: PID: Error=0.00, Output=20.00
+21:17:44.038: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:44.038: THROTTLE ACTIVE: Forcing brake = 0
+21:17:44.043: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:44.144: WAITING: Target not confirmed moving - Speed = 0
+21:17:44.144: PID: Error=0.00, Output=20.00
+21:17:44.144: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:44.144: THROTTLE ACTIVE: Forcing brake = 0
+21:17:44.150: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:44.251: WAITING: Target not confirmed moving - Speed = 0
+21:17:44.251: PID: Error=0.00, Output=20.00
+21:17:44.251: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:44.251: THROTTLE ACTIVE: Forcing brake = 0
+21:17:44.257: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:44.357: WAITING: Target not confirmed moving - Speed = 0
+21:17:44.358: PID: Error=0.00, Output=20.00
+21:17:44.358: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:44.358: THROTTLE ACTIVE: Forcing brake = 0
+21:17:44.362: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:44.463: WAITING: Target not confirmed moving - Speed = 0
+21:17:44.463: PID: Error=0.00, Output=20.00
+21:17:44.463: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:44.463: THROTTLE ACTIVE: Forcing brake = 0
+21:17:44.469: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:44.569: WAITING: Target not confirmed moving - Speed = 0
+21:17:44.570: PID: Error=0.00, Output=20.00
+21:17:44.570: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:44.570: THROTTLE ACTIVE: Forcing brake = 0
+21:17:44.575: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:44.676: WAITING: Target not confirmed moving - Speed = 0
+21:17:44.676: PID: Error=0.00, Output=20.00
+21:17:44.676: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:44.676: THROTTLE ACTIVE: Forcing brake = 0
+21:17:44.680: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:44.781: WAITING: Target not confirmed moving - Speed = 0
+21:17:44.781: PID: Error=0.00, Output=20.00
+21:17:44.781: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:44.781: THROTTLE ACTIVE: Forcing brake = 0
+21:17:44.787: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:44.887: WAITING: Target not confirmed moving - Speed = 0
+21:17:44.888: PID: Error=0.00, Output=20.00
+21:17:44.888: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:44.888: THROTTLE ACTIVE: Forcing brake = 0
+21:17:44.893: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:44.994: WAITING: Target not confirmed moving - Speed = 0
+21:17:44.994: PID: Error=0.00, Output=20.00
+21:17:44.994: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:44.994: THROTTLE ACTIVE: Forcing brake = 0
+21:17:44.998: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:45.099: WAITING: Target not confirmed moving - Speed = 0
+21:17:45.099: PID: Error=0.00, Output=20.00
+21:17:45.099: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:45.099: THROTTLE ACTIVE: Forcing brake = 0
+21:17:45.103: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:45.204: WAITING: Target not confirmed moving - Speed = 0
+21:17:45.204: PID: Error=0.00, Output=20.00
+21:17:45.204: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:45.204: THROTTLE ACTIVE: Forcing brake = 0
+21:17:45.210: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:45.310: WAITING: Target not confirmed moving - Speed = 0
+21:17:45.311: PID: Error=0.00, Output=20.00
+21:17:45.311: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:45.311: THROTTLE ACTIVE: Forcing brake = 0
+21:17:45.315: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:45.416: WAITING: Target not confirmed moving - Speed = 0
+21:17:45.416: PID: Error=0.00, Output=20.00
+21:17:45.416: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:45.416: THROTTLE ACTIVE: Forcing brake = 0
+21:17:45.422: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:45.523: WAITING: Target not confirmed moving - Speed = 0
+21:17:45.523: PID: Error=0.00, Output=20.00
+21:17:45.523: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:45.523: THROTTLE ACTIVE: Forcing brake = 0
+21:17:45.529: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:45.630: WAITING: Target not confirmed moving - Speed = 0
+21:17:45.631: PID: Error=0.00, Output=20.00
+21:17:45.631: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:45.631: THROTTLE ACTIVE: Forcing brake = 0
+21:17:45.635: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:45.736: WAITING: Target not confirmed moving - Speed = 0
+21:17:45.736: PID: Error=0.00, Output=20.00
+21:17:45.736: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:45.736: THROTTLE ACTIVE: Forcing brake = 0
+21:17:45.742: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:45.844: WAITING: Target not confirmed moving - Speed = 0
+21:17:45.844: PID: Error=0.00, Output=20.00
+21:17:45.847: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:45.847: THROTTLE ACTIVE: Forcing brake = 0
+21:17:45.853: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:45.953: WAITING: Target not confirmed moving - Speed = 0
+21:17:45.954: PID: Error=0.00, Output=20.00
+21:17:45.954: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:45.954: THROTTLE ACTIVE: Forcing brake = 0
+21:17:45.959: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:46.060: WAITING: Target not confirmed moving - Speed = 0
+21:17:46.060: PID: Error=0.00, Output=20.00
+21:17:46.060: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:46.060: THROTTLE ACTIVE: Forcing brake = 0
+21:17:46.066: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:46.166: WAITING: Target not confirmed moving - Speed = 0
+21:17:46.166: PID: Error=0.00, Output=20.00
+21:17:46.167: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:46.167: THROTTLE ACTIVE: Forcing brake = 0
+21:17:46.172: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:46.273: WAITING: Target not confirmed moving - Speed = 0
+21:17:46.273: PID: Error=0.00, Output=20.00
+21:17:46.273: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:46.273: THROTTLE ACTIVE: Forcing brake = 0
+21:17:46.279: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:46.379: WAITING: Target not confirmed moving - Speed = 0
+21:17:46.379: PID: Error=0.00, Output=20.00
+21:17:46.379: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:46.380: THROTTLE ACTIVE: Forcing brake = 0
+21:17:46.385: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:46.486: WAITING: Target not confirmed moving - Speed = 0
+21:17:46.486: PID: Error=0.00, Output=20.00
+21:17:46.486: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:46.486: THROTTLE ACTIVE: Forcing brake = 0
+21:17:46.492: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:46.592: WAITING: Target not confirmed moving - Speed = 0
+21:17:46.593: PID: Error=0.00, Output=20.00
+21:17:46.593: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:46.593: THROTTLE ACTIVE: Forcing brake = 0
+21:17:46.598: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:46.699: WAITING: Target not confirmed moving - Speed = 0
+21:17:46.699: PID: Error=0.00, Output=20.00
+21:17:46.699: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:46.699: THROTTLE ACTIVE: Forcing brake = 0
+21:17:46.705: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:46.805: WAITING: Target not confirmed moving - Speed = 0
+21:17:46.806: PID: Error=0.00, Output=20.00
+21:17:46.806: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:46.806: THROTTLE ACTIVE: Forcing brake = 0
+21:17:46.812: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:46.912: WAITING: Target not confirmed moving - Speed = 0
+21:17:46.912: PID: Error=0.00, Output=20.00
+21:17:46.913: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:46.913: THROTTLE ACTIVE: Forcing brake = 0
+21:17:46.918: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:47.019: WAITING: Target not confirmed moving - Speed = 0
+21:17:47.019: PID: Error=0.00, Output=20.00
+21:17:47.019: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:47.019: THROTTLE ACTIVE: Forcing brake = 0
+21:17:47.025: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:47.125: WAITING: Target not confirmed moving - Speed = 0
+21:17:47.126: PID: Error=0.00, Output=20.00
+21:17:47.126: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:47.126: THROTTLE ACTIVE: Forcing brake = 0
+21:17:47.132: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:47.232: WAITING: Target not confirmed moving - Speed = 0
+21:17:47.232: PID: Error=0.00, Output=20.00
+21:17:47.233: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:47.233: THROTTLE ACTIVE: Forcing brake = 0
+21:17:47.237: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:47.338: WAITING: Target not confirmed moving - Speed = 0
+21:17:47.338: PID: Error=0.00, Output=20.00
+21:17:47.338: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:47.338: THROTTLE ACTIVE: Forcing brake = 0
+21:17:47.344: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:47.444: WAITING: Target not confirmed moving - Speed = 0
+21:17:47.445: PID: Error=0.00, Output=20.00
+21:17:47.445: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:47.445: THROTTLE ACTIVE: Forcing brake = 0
+21:17:47.450: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:47.551: WAITING: Target not confirmed moving - Speed = 0
+21:17:47.552: PID: Error=0.00, Output=20.00
+21:17:47.552: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:47.552: THROTTLE ACTIVE: Forcing brake = 0
+21:17:47.559: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:47.660: WAITING: Target not confirmed moving - Speed = 0
+21:17:47.660: PID: Error=0.00, Output=20.00
+21:17:47.660: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:47.660: THROTTLE ACTIVE: Forcing brake = 0
+21:17:47.665: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:47.766: WAITING: Target not confirmed moving - Speed = 0
+21:17:47.767: PID: Error=0.00, Output=20.00
+21:17:47.767: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:47.767: THROTTLE ACTIVE: Forcing brake = 0
+21:17:47.772: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:47.872: WAITING: Target not confirmed moving - Speed = 0
+21:17:47.873: PID: Error=0.00, Output=20.00
+21:17:47.873: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:47.873: THROTTLE ACTIVE: Forcing brake = 0
+21:17:47.878: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:47.979: WAITING: Target not confirmed moving - Speed = 0
+21:17:47.979: PID: Error=0.00, Output=20.00
+21:17:47.979: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:47.979: THROTTLE ACTIVE: Forcing brake = 0
+21:17:47.985: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:48.085: WAITING: Target not confirmed moving - Speed = 0
+21:17:48.086: PID: Error=0.00, Output=20.00
+21:17:48.086: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:48.086: THROTTLE ACTIVE: Forcing brake = 0
+21:17:48.090: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:48.191: WAITING: Target not confirmed moving - Speed = 0
+21:17:48.191: PID: Error=0.00, Output=20.00
+21:17:48.191: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:48.192: THROTTLE ACTIVE: Forcing brake = 0
+21:17:48.197: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:48.298: WAITING: Target not confirmed moving - Speed = 0
+21:17:48.298: PID: Error=0.00, Output=20.00
+21:17:48.298: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:48.298: THROTTLE ACTIVE: Forcing brake = 0
+21:17:48.303: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:48.404: WAITING: Target not confirmed moving - Speed = 0
+21:17:48.405: PID: Error=0.00, Output=20.00
+21:17:48.405: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:48.405: THROTTLE ACTIVE: Forcing brake = 0
+21:17:48.409: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:48.509: WAITING: Target not confirmed moving - Speed = 0
+21:17:48.509: PID: Error=0.00, Output=20.00
+21:17:48.510: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:48.510: THROTTLE ACTIVE: Forcing brake = 0
+21:17:48.515: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:48.616: WAITING: Target not confirmed moving - Speed = 0
+21:17:48.616: PID: Error=0.00, Output=20.00
+21:17:48.616: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:48.616: THROTTLE ACTIVE: Forcing brake = 0
+21:17:48.622: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:48.723: WAITING: Target not confirmed moving - Speed = 0
+21:17:48.723: PID: Error=0.00, Output=20.00
+21:17:48.723: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:48.723: THROTTLE ACTIVE: Forcing brake = 0
+21:17:48.727: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:48.827: WAITING: Target not confirmed moving - Speed = 0
+21:17:48.828: PID: Error=0.00, Output=20.00
+21:17:48.828: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:48.828: THROTTLE ACTIVE: Forcing brake = 0
+21:17:48.833: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:48.934: WAITING: Target not confirmed moving - Speed = 0
+21:17:48.934: PID: Error=0.00, Output=20.00
+21:17:48.934: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:48.934: THROTTLE ACTIVE: Forcing brake = 0
+21:17:48.940: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:49.041: WAITING: Target not confirmed moving - Speed = 0
+21:17:49.041: PID: Error=0.00, Output=20.00
+21:17:49.041: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:49.041: THROTTLE ACTIVE: Forcing brake = 0
+21:17:49.046: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:49.146: WAITING: Target not confirmed moving - Speed = 0
+21:17:49.146: PID: Error=0.00, Output=20.00
+21:17:49.146: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:49.147: THROTTLE ACTIVE: Forcing brake = 0
+21:17:49.152: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:49.253: WAITING: Target not confirmed moving - Speed = 0
+21:17:49.253: PID: Error=0.00, Output=20.00
+21:17:49.253: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:49.253: THROTTLE ACTIVE: Forcing brake = 0
+21:17:49.259: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:49.359: WAITING: Target not confirmed moving - Speed = 0
+21:17:49.359: PID: Error=0.00, Output=20.00
+21:17:49.359: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:49.359: THROTTLE ACTIVE: Forcing brake = 0
+21:17:49.365: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:49.466: WAITING: Target not confirmed moving - Speed = 0
+21:17:49.466: PID: Error=0.00, Output=20.00
+21:17:49.466: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:49.466: THROTTLE ACTIVE: Forcing brake = 0
+21:17:49.472: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:49.573: WAITING: Target not confirmed moving - Speed = 0
+21:17:49.573: PID: Error=0.00, Output=20.00
+21:17:49.573: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:49.573: THROTTLE ACTIVE: Forcing brake = 0
+21:17:49.578: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:49.679: WAITING: Target not confirmed moving - Speed = 0
+21:17:49.679: PID: Error=0.00, Output=20.00
+21:17:49.679: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:49.679: THROTTLE ACTIVE: Forcing brake = 0
+21:17:49.684: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:49.785: WAITING: Target not confirmed moving - Speed = 0
+21:17:49.785: PID: Error=0.00, Output=20.00
+21:17:49.786: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:49.786: THROTTLE ACTIVE: Forcing brake = 0
+21:17:49.791: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:49.892: WAITING: Target not confirmed moving - Speed = 0
+21:17:49.892: PID: Error=0.00, Output=20.00
+21:17:49.892: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:49.892: THROTTLE ACTIVE: Forcing brake = 0
+21:17:49.896: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:49.997: WAITING: Target not confirmed moving - Speed = 0
+21:17:49.997: PID: Error=0.00, Output=20.00
+21:17:49.998: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:49.998: THROTTLE ACTIVE: Forcing brake = 0
+21:17:50.003: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:50.104: WAITING: Target not confirmed moving - Speed = 0
+21:17:50.105: PID: Error=0.00, Output=20.00
+21:17:50.105: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:50.105: THROTTLE ACTIVE: Forcing brake = 0
+21:17:50.110: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:50.211: WAITING: Target not confirmed moving - Speed = 0
+21:17:50.211: PID: Error=0.00, Output=20.00
+21:17:50.211: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:50.211: THROTTLE ACTIVE: Forcing brake = 0
+21:17:50.215: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:50.315: WAITING: Target not confirmed moving - Speed = 0
+21:17:50.316: PID: Error=0.00, Output=20.00
+21:17:50.316: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:50.316: THROTTLE ACTIVE: Forcing brake = 0
+21:17:50.321: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:50.422: WAITING: Target not confirmed moving - Speed = 0
+21:17:50.422: PID: Error=0.00, Output=20.00
+21:17:50.422: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:50.423: THROTTLE ACTIVE: Forcing brake = 0
+21:17:50.428: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:50.529: WAITING: Target not confirmed moving - Speed = 0
+21:17:50.529: PID: Error=0.00, Output=20.00
+21:17:50.529: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:50.529: THROTTLE ACTIVE: Forcing brake = 0
+21:17:50.533: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:50.634: WAITING: Target not confirmed moving - Speed = 0
+21:17:50.634: PID: Error=0.00, Output=20.00
+21:17:50.634: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:50.634: THROTTLE ACTIVE: Forcing brake = 0
+21:17:50.640: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:50.740: WAITING: Target not confirmed moving - Speed = 0
+21:17:50.741: PID: Error=0.00, Output=20.00
+21:17:50.741: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:50.741: THROTTLE ACTIVE: Forcing brake = 0
+21:17:50.746: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:50.847: WAITING: Target not confirmed moving - Speed = 0
+21:17:50.847: PID: Error=0.00, Output=20.00
+21:17:50.850: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:50.850: THROTTLE ACTIVE: Forcing brake = 0
+21:17:50.855: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:50.956: WAITING: Target not confirmed moving - Speed = 0
+21:17:50.956: PID: Error=0.00, Output=20.00
+21:17:50.956: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:50.956: THROTTLE ACTIVE: Forcing brake = 0
+21:17:50.961: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:51.061: WAITING: Target not confirmed moving - Speed = 0
+21:17:51.062: PID: Error=0.00, Output=20.00
+21:17:51.062: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:51.062: THROTTLE ACTIVE: Forcing brake = 0
+21:17:51.066: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:51.167: WAITING: Target not confirmed moving - Speed = 0
+21:17:51.167: PID: Error=0.00, Output=20.00
+21:17:51.167: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:51.167: THROTTLE ACTIVE: Forcing brake = 0
+21:17:51.173: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:51.273: WAITING: Target not confirmed moving - Speed = 0
+21:17:51.273: PID: Error=0.00, Output=20.00
+21:17:51.274: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:51.274: THROTTLE ACTIVE: Forcing brake = 0
+21:17:51.279: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:51.380: WAITING: Target not confirmed moving - Speed = 0
+21:17:51.380: PID: Error=0.00, Output=20.00
+21:17:51.380: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:51.380: THROTTLE ACTIVE: Forcing brake = 0
+21:17:51.384: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:51.485: WAITING: Target not confirmed moving - Speed = 0
+21:17:51.485: PID: Error=0.00, Output=20.00
+21:17:51.485: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:51.485: THROTTLE ACTIVE: Forcing brake = 0
+21:17:51.491: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:51.591: WAITING: Target not confirmed moving - Speed = 0
+21:17:51.592: PID: Error=0.00, Output=20.00
+21:17:51.592: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:51.592: THROTTLE ACTIVE: Forcing brake = 0
+21:17:51.597: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:51.699: WAITING: Target not confirmed moving - Speed = 0
+21:17:51.699: PID: Error=0.00, Output=20.00
+21:17:51.700: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:51.700: THROTTLE ACTIVE: Forcing brake = 0
+21:17:51.704: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:51.805: WAITING: Target not confirmed moving - Speed = 0
+21:17:51.805: PID: Error=0.00, Output=20.00
+21:17:51.806: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:51.806: THROTTLE ACTIVE: Forcing brake = 0
+21:17:51.811: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:51.912: WAITING: Target not confirmed moving - Speed = 0
+21:17:51.912: PID: Error=0.00, Output=20.00
+21:17:51.913: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:51.913: THROTTLE ACTIVE: Forcing brake = 0
+21:17:51.918: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:52.018: WAITING: Target not confirmed moving - Speed = 0
+21:17:52.018: PID: Error=0.00, Output=20.00
+21:17:52.018: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:52.018: THROTTLE ACTIVE: Forcing brake = 0
+21:17:52.024: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:52.125: WAITING: Target not confirmed moving - Speed = 0
+21:17:52.125: PID: Error=0.00, Output=20.00
+21:17:52.125: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:52.125: THROTTLE ACTIVE: Forcing brake = 0
+21:17:52.131: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:52.231: WAITING: Target not confirmed moving - Speed = 0
+21:17:52.232: PID: Error=0.00, Output=20.00
+21:17:52.232: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:52.232: THROTTLE ACTIVE: Forcing brake = 0
+21:17:52.236: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:52.337: WAITING: Target not confirmed moving - Speed = 0
+21:17:52.337: PID: Error=0.00, Output=20.00
+21:17:52.337: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:52.337: THROTTLE ACTIVE: Forcing brake = 0
+21:17:52.343: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:52.443: WAITING: Target not confirmed moving - Speed = 0
+21:17:52.444: PID: Error=0.00, Output=20.00
+21:17:52.444: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:52.444: THROTTLE ACTIVE: Forcing brake = 0
+21:17:52.449: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:52.550: WAITING: Target not confirmed moving - Speed = 0
+21:17:52.550: PID: Error=0.00, Output=20.00
+21:17:52.550: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:52.550: THROTTLE ACTIVE: Forcing brake = 0
+21:17:52.554: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:52.655: WAITING: Target not confirmed moving - Speed = 0
+21:17:52.656: PID: Error=0.00, Output=20.00
+21:17:52.656: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:52.656: THROTTLE ACTIVE: Forcing brake = 0
+21:17:52.661: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:52.762: WAITING: Target not confirmed moving - Speed = 0
+21:17:52.762: PID: Error=0.00, Output=20.00
+21:17:52.762: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:52.762: THROTTLE ACTIVE: Forcing brake = 0
+21:17:52.768: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:52.869: WAITING: Target not confirmed moving - Speed = 0
+21:17:52.869: PID: Error=0.00, Output=20.00
+21:17:52.869: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:52.869: THROTTLE ACTIVE: Forcing brake = 0
+21:17:52.873: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:52.974: WAITING: Target not confirmed moving - Speed = 0
+21:17:52.974: PID: Error=0.00, Output=20.00
+21:17:52.974: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:52.974: THROTTLE ACTIVE: Forcing brake = 0
+21:17:52.980: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:53.080: WAITING: Target not confirmed moving - Speed = 0
+21:17:53.081: PID: Error=0.00, Output=20.00
+21:17:53.081: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:53.081: THROTTLE ACTIVE: Forcing brake = 0
+21:17:53.087: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:53.187: WAITING: Target not confirmed moving - Speed = 0
+21:17:53.187: PID: Error=0.00, Output=20.00
+21:17:53.187: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:53.188: THROTTLE ACTIVE: Forcing brake = 0
+21:17:53.192: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:53.293: WAITING: Target not confirmed moving - Speed = 0
+21:17:53.293: PID: Error=0.00, Output=20.00
+21:17:53.294: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:53.294: THROTTLE ACTIVE: Forcing brake = 0
+21:17:53.299: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:53.400: WAITING: Target not confirmed moving - Speed = 0
+21:17:53.400: PID: Error=0.00, Output=20.00
+21:17:53.400: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:53.400: THROTTLE ACTIVE: Forcing brake = 0
+21:17:53.405: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:53.506: WAITING: Target not confirmed moving - Speed = 0
+21:17:53.506: PID: Error=0.00, Output=20.00
+21:17:53.506: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:53.506: THROTTLE ACTIVE: Forcing brake = 0
+21:17:53.512: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:53.613: WAITING: Target not confirmed moving - Speed = 0
+21:17:53.613: PID: Error=0.00, Output=20.00
+21:17:53.613: ACCELERATION: PID=20.00 → Throttle=16.0%
+21:17:53.613: THROTTLE ACTIVE: Forcing brake = 0
+21:17:53.619: UNIFIED CONTROL: BRAKE→THROTTLE | T:16% B:0% | Speed:0.0/0.0 km/h | PID:20.00
+21:17:53.691: Stopping Unified PID ACC System
+*** END TIME: 2025-09-28 21:17:53.757236 ***

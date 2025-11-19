@@ -1,0 +1,732 @@
+import os
+import struct
+import threading
+import time
+from collections import deque
+from dataclasses import dataclass
+from typing import Optional, Tuple
+
+import cv2
+import numpy as np
+import torch
+from canlib import canlib
+from canlib.canlib import ChannelData
+
+from can_communication import enqueue_cmd
+
+# Set environment variables
+os.environ["QT_QPA_PLATFORM"] = "xcb"
+os.environ["OPENCV_VIDEOIO_PRIORITY_MSMF"] = "0"
+
+
+@dataclass
+class DetectedObject:
+    """Object detection result"""
+
+    class_name: str
+    confidence: float
+    bbox: Tuple[int, int, int, int]  # x, y, w, h
+    center: Tuple[float, float]
+    depth: float
+    distance: float
+    timestamp: float
+    is_relevant: bool  # Relevant for AEB (cars, pedestrians, etc.)
+
+
+@dataclass
+class RadarTarget:
+    """Radar detected object"""
+
+    x_distance: float
+    y_distance: float
+    vx: float
+    vy: float
+    tracking_id: int
+    timestamp: float
+    ttc: float = float("inf")
+
+
+@dataclass
+class FusedTarget:
+    """Enhanced fused target with object classification"""
+
+    object_type: str
+    distance: float
+    lateral_offset: float
+    velocity: float
+    confidence: float
+    threat_level: int
+    ttc: float
+    bbox: Optional[Tuple[int, int, int, int]]
+    timestamp: float
+
+
+class EnhancedSensorFusionAEB:
+    def __init__(self, radar_channel=0, use_yolo=True):
+        # Initialize device
+        self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+        print(f"Using device: {self.device}")
+
+        # Load models
+        self._load_models(use_yolo)
+
+        # Initialize camera
+        self.cap = cv2.VideoCapture(0)
+        self.cap.set(cv2.CAP_PROP_FRAME_WIDTH, 1280)
+        self.cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 720)
+        self.cap.set(cv2.CAP_PROP_FPS, 30)
+
+        # Initialize radar
+        self.radar_channel = self._setup_radar_channel(radar_channel)
+
+        # Data storage
+        self.radar_targets = deque(maxlen=50)
+        self.detected_objects = deque(maxlen=20)
+        self.fused_targets = deque(maxlen=20)
+
+        # AEB parameters
+        self.AEB_DISTANCE_THRESHOLD = 6.0
+        self.AEB_TTC_THRESHOLD = 2.0
+        self.VEHICLE_WIDTH = 1.8
+
+        # Object classes relevant for AEB (COCO format)
+        self.RELEVANT_CLASSES = {
+            "car",
+            "truck",
+            "bus",
+            "motorcycle",
+            "bicycle",
+            "person",
+            "traffic light",
+            "stop sign",  # For competition
+        }
+
+        # Threading
+        self.running = True
+        self.radar_thread = None
+        self.vision_thread = None
+        self.fusion_thread = None
+
+        # Braking state
+        self.brake_active = False
+        self.brake_timestamp = 0
+
+        # Current frame for visualization
+        self.current_frame = None
+        self.current_depth = None
+
+    def _load_models(self, use_yolo):
+        """Load depth and object detection models"""
+        print("Loading models...")
+
+        # Load MiDaS
+        self.midas = torch.hub.load("intel-isl/MiDaS", "MiDaS_small", trust_repo=True)
+        self.midas.to(self.device)
+        self.midas.eval()
+
+        self.transforms = torch.hub.load(
+            "intel-isl/MiDaS", "transforms", trust_repo=True
+        )
+        self.transform = self.transforms.small_transform
+
+        # Load object detection model
+        if use_yolo:
+            try:
+                # YOLOv5 (lightweight and fast)
+                self.detector = torch.hub.load(
+                    "ultralytics/yolov5", "yolov5s", pretrained=True
+                )
+                self.detector.to(self.device)
+                self.detector.eval()
+                print("YOLOv5s loaded successfully")
+                self.use_detector = True
+            except Exception as e:
+                print(f"Failed to load YOLOv5: {e}")
+                print("Falling back to basic depth detection")
+                self.use_detector = False
+        else:
+            self.use_detector = False
+            print("Using basic depth detection only")
+
+    def _setup_radar_channel(self, channel):
+        """Setup CAN channel for radar"""
+        try:
+            ch = canlib.openChannel(channel, canlib.canOPEN_ACCEPT_VIRTUAL)
+            print(f"Using radar channel: {ChannelData(channel).channel_name}")
+            ch.setBusOutputControl(canlib.canDRIVER_NORMAL)
+            ch.setBusParams(canlib.canBITRATE_500K)
+            ch.busOn()
+            return ch
+        except Exception as e:
+            print(f"Radar initialization failed: {e}")
+            return None
+
+    def _parse_radar_data(self, data):
+        """Parse CAN radar data"""
+        if len(data) != 8:
+            return None
+
+        raw_data = struct.unpack("<Q", data)[0]
+        x_distance_raw = raw_data & 0x1FFF
+        y_distance_raw = (raw_data >> 13) & 0xFFF
+        vx_raw = (raw_data >> 25) & 0x7FF
+        vy_raw = (raw_data >> 36) & 0x7FF
+        tracking_id = (raw_data >> 47) & 0x1F
+
+        x_distance = x_distance_raw * 0.032 + (-60.8)
+        y_distance = y_distance_raw * 0.064 + (-131.072)
+        vx = vx_raw * 0.1 + (-102.4)
+        vy = vy_raw * 0.1 + (-102.4)
+
+        ttc = float("inf")
+        if vx < -0.1:
+            ttc = abs(x_distance / vx)
+
+        return RadarTarget(
+            x_distance=x_distance,
+            y_distance=y_distance,
+            vx=vx,
+            vy=vy,
+            tracking_id=tracking_id,
+            timestamp=time.time(),
+            ttc=ttc,
+        )
+
+    def _detect_objects_yolo(self, frame, depth_map):
+        """Detect objects using YOLO + depth"""
+        detected_objects = []
+
+        # Run YOLO detection
+        results = self.detector(frame)
+        detections = results.pandas().xyxy[0]  # Get pandas DataFrame
+
+        for _, detection in detections.iterrows():
+            class_name = detection["name"]
+            confidence = detection["confidence"]
+
+            # Only process relevant objects with sufficient confidence
+            if class_name in self.RELEVANT_CLASSES and confidence > 0.5:
+                x1, y1, x2, y2 = (
+                    int(detection["xmin"]),
+                    int(detection["ymin"]),
+                    int(detection["xmax"]),
+                    int(detection["ymax"]),
+                )
+
+                # Calculate object center and depth
+                center_x = (x1 + x2) // 2
+                center_y = (y1 + y2) // 2
+
+                # Get depth from depth map
+                roi_depth = depth_map[y1:y2, x1:x2]
+                if roi_depth.size > 0:
+                    # Use median depth to avoid outliers
+                    avg_depth = np.median(roi_depth)
+                    distance = self._depth_to_distance(avg_depth)
+
+                    # Filter out very far objects (likely noise)
+                    if distance < 50.0:
+                        detected_obj = DetectedObject(
+                            class_name=class_name,
+                            confidence=confidence,
+                            bbox=(x1, y1, x2 - x1, y2 - y1),
+                            center=(center_x, center_y),
+                            depth=avg_depth,
+                            distance=distance,
+                            timestamp=time.time(),
+                            is_relevant=True,
+                        )
+                        detected_objects.append(detected_obj)
+
+        return detected_objects
+
+    def _detect_objects_basic(self, frame, depth_map):
+        """Basic obstacle detection using depth only (fallback)"""
+        detected_objects = []
+        h, w = depth_map.shape
+
+        # Focus on forward driving area
+        roi_y_start = int(h * 0.4)
+        roi_y_end = h
+        roi_x_start = int(w * 0.25)
+        roi_x_end = int(w * 0.75)
+
+        roi_depth = depth_map[roi_y_start:roi_y_end, roi_x_start:roi_x_end]
+
+        # Find close objects
+        depth_threshold = np.percentile(roi_depth, 85)
+        mask = (roi_depth > depth_threshold).astype(np.uint8) * 255
+        contours, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+
+        for contour in contours:
+            area = cv2.contourArea(contour)
+            if area > 500:  # Minimum size threshold
+                x, y, w_box, h_box = cv2.boundingRect(contour)
+                x += roi_x_start
+                y += roi_y_start
+
+                center_x = x + w_box // 2
+                center_y = y + h_box // 2
+
+                obj_depth = depth_map[y : y + h_box, x : x + w_box]
+                avg_depth = np.median(obj_depth)
+                distance = self._depth_to_distance(avg_depth)
+
+                if distance < 30.0:  # Reasonable range
+                    detected_obj = DetectedObject(
+                        class_name="obstacle",
+                        confidence=min(area / 2000.0, 0.8),
+                        bbox=(x, y, w_box, h_box),
+                        center=(center_x, center_y),
+                        depth=avg_depth,
+                        distance=distance,
+                        timestamp=time.time(),
+                        is_relevant=True,
+                    )
+                    detected_objects.append(detected_obj)
+
+        return detected_objects
+
+    def _depth_to_distance(self, depth_value):
+        """Convert MiDaS depth to real-world distance"""
+        # Improved calibration function
+        normalized_depth = depth_value / 255.0
+        # Better approximation based on MiDaS characteristics
+        distance = 30.0 / (normalized_depth * 2.0 + 0.1)
+        return max(0.5, min(distance, 100.0))
+
+    def _radar_loop(self):
+        """Radar acquisition thread"""
+        if not self.radar_channel:
+            return
+
+        while self.running:
+            try:
+                frame = self.radar_channel.read(timeout=50)
+                if 0x710 <= frame.id <= 0x71F:
+                    target = self._parse_radar_data(frame.data)
+                    if target and target.x_distance > 0:
+                        self.radar_targets.append(target)
+            except canlib.canNoMsg:
+                continue
+            except Exception as e:
+                print(f"Radar error: {e}")
+                time.sleep(0.1)
+
+    def _vision_loop(self):
+        """Enhanced vision processing thread"""
+        while self.running:
+            ret, frame = self.cap.read()
+            if not ret:
+                continue
+
+            self.current_frame = frame.copy()
+
+            # Generate depth map
+            image_rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
+            image_batch = self.transform(image_rgb).to(self.device)
+
+            with torch.no_grad():
+                prediction = self.midas(image_batch)
+                prediction = torch.nn.functional.interpolate(
+                    prediction.unsqueeze(1),
+                    size=image_rgb.shape[:2],
+                    mode="bicubic",
+                    align_corners=False,
+                ).squeeze()
+
+                depth_map = prediction.cpu().numpy()
+                self.current_depth = depth_map
+
+            # Object detection
+            if self.use_detector:
+                detected_objects = self._detect_objects_yolo(frame, depth_map)
+            else:
+                detected_objects = self._detect_objects_basic(frame, depth_map)
+
+            self.detected_objects.extend(detected_objects)
+
+            time.sleep(0.033)  # ~30 FPS
+
+    def _associate_targets(self):
+        """Advanced sensor fusion with object classification"""
+        current_time = time.time()
+        fused_targets = []
+
+        # Get recent data
+        recent_radar = [
+            t for t in self.radar_targets if current_time - t.timestamp < 0.2
+        ]
+        recent_objects = [
+            o for o in self.detected_objects if current_time - o.timestamp < 0.5
+        ]
+
+        # Associate radar targets with detected objects
+        for radar_target in recent_radar:
+            if (
+                radar_target.x_distance > 0
+                and abs(radar_target.y_distance) < self.VEHICLE_WIDTH
+            ):
+                # Find best matching object
+                best_match = None
+                best_score = float("inf")
+
+                for obj in recent_objects:
+                    # Distance-based association
+                    distance_diff = abs(radar_target.x_distance - obj.distance)
+
+                    # Lateral position check (if radar provides lateral info)
+                    lateral_penalty = 0
+                    if abs(radar_target.y_distance) > 0.5:  # Significant lateral offset
+                        lateral_penalty = 2.0
+
+                    total_score = distance_diff + lateral_penalty
+
+                    if total_score < best_score and distance_diff < 3.0:
+                        best_score = total_score
+                        best_match = obj
+
+                # Create fused target
+                if best_match:
+                    # High-confidence fusion
+                    confidence = min(0.9, 0.6 + 0.3 * best_match.confidence)
+                    distance = radar_target.x_distance * 0.7 + best_match.distance * 0.3
+                    object_type = best_match.class_name
+                    bbox = best_match.bbox
+
+                    # Enhanced threat assessment based on object type
+                    threat_multiplier = self._get_threat_multiplier(object_type)
+                else:
+                    # Radar-only detection
+                    confidence = 0.6
+                    distance = radar_target.x_distance
+                    object_type = "radar_target"
+                    bbox = None
+                    threat_multiplier = 1.0
+
+                # Calculate threat level with object type consideration
+                base_threat = self._calculate_threat_level(
+                    distance, radar_target.vx, radar_target.ttc
+                )
+                threat_level = min(3, int(base_threat * threat_multiplier))
+
+                fused_target = FusedTarget(
+                    object_type=object_type,
+                    distance=distance,
+                    lateral_offset=radar_target.y_distance,
+                    velocity=radar_target.vx,
+                    confidence=confidence,
+                    threat_level=threat_level,
+                    ttc=radar_target.ttc,
+                    bbox=bbox,
+                    timestamp=current_time,
+                )
+
+                fused_targets.append(fused_target)
+
+        # Add vision-only detections for close, high-priority objects
+        for obj in recent_objects:
+            # Check if already fused
+            already_fused = any(
+                abs(f.distance - obj.distance) < 2.0 for f in fused_targets
+            )
+
+            if (
+                not already_fused
+                and obj.distance < 15.0
+                and obj.class_name in ["person", "car", "truck", "bus"]
+            ):  # High priority objects
+                threat_multiplier = self._get_threat_multiplier(obj.class_name)
+                base_threat = self._calculate_threat_level(
+                    obj.distance, 0, float("inf")
+                )
+                threat_level = min(3, int(base_threat * threat_multiplier))
+
+                fused_target = FusedTarget(
+                    object_type=obj.class_name,
+                    distance=obj.distance,
+                    lateral_offset=0,
+                    velocity=0,
+                    # Lower confidence (vision only)
+                    confidence=obj.confidence * 0.5,
+                    threat_level=threat_level,
+                    ttc=float("inf"),
+                    bbox=obj.bbox,
+                    timestamp=current_time,
+                )
+
+                fused_targets.append(fused_target)
+
+        return fused_targets
+
+    def _get_threat_multiplier(self, object_type):
+        """Get threat multiplier based on object type"""
+        multipliers = {
+            "person": 1.5,  # Pedestrians are high priority
+            "car": 1.2,  # Other vehicles
+            "truck": 1.3,  # Large vehicles
+            "bus": 1.3,
+            "motorcycle": 1.1,
+            "bicycle": 1.1,
+            "obstacle": 1.0,  # Unknown objects
+            "radar_target": 1.0,
+        }
+        return multipliers.get(object_type, 1.0)
+
+    def _calculate_threat_level(self, distance, velocity, ttc):
+        """Enhanced threat level calculation"""
+        if distance > 15.0:
+            distance_threat = 0
+        elif distance > 10.0:
+            distance_threat = 1
+        elif distance > self.AEB_DISTANCE_THRESHOLD:
+            distance_threat = 2
+        else:
+            distance_threat = 3
+
+        if ttc > 5.0:
+            ttc_threat = 0
+        elif ttc > 3.0:
+            ttc_threat = 1
+        elif ttc > self.AEB_TTC_THRESHOLD:
+            ttc_threat = 2
+        else:
+            ttc_threat = 3
+
+        if velocity > -1.0:
+            vel_threat = 0
+        elif velocity > -5.0:
+            vel_threat = 1
+        elif velocity > -10.0:
+            vel_threat = 2
+        else:
+            vel_threat = 3
+
+        return max(distance_threat, ttc_threat, vel_threat)
+
+    def _fusion_loop(self):
+        """Main fusion and AEB loop"""
+        while self.running:
+            fused_targets = self._associate_targets()
+            self.fused_targets.extend(fused_targets)
+            self._evaluate_aeb(fused_targets)
+            time.sleep(0.05)  # 20 Hz
+
+    def _evaluate_aeb(self, targets):
+        """Enhanced AEB evaluation with object classification"""
+        current_time = time.time()
+
+        # Filter for high-threat targets
+        critical_targets = [
+            t for t in targets if t.threat_level >= 2 and t.confidence > 0.4
+        ]
+
+        if critical_targets:
+            # Sort by combined threat score
+            critical_targets.sort(
+                key=lambda x: (x.threat_level, -x.distance, -x.confidence)
+            )
+            highest_threat = critical_targets[0]
+
+            # Enhanced AEB decision with object type consideration
+            should_brake = (
+                highest_threat.distance <= self.AEB_DISTANCE_THRESHOLD
+                and highest_threat.confidence > 0.5
+                and (
+                    highest_threat.ttc <= self.AEB_TTC_THRESHOLD
+                    or highest_threat.distance <= 4.0
+                    or (
+                        highest_threat.object_type == "person"
+                        and highest_threat.distance <= 8.0
+                    )
+                )
+            )
+
+            if should_brake and not self.brake_active:
+                self._activate_aeb(highest_threat)
+
+            elif not should_brake and self.brake_active:
+                if (
+                    current_time - self.brake_timestamp > 2.0
+                    and highest_threat.distance > self.AEB_DISTANCE_THRESHOLD + 2.0
+                ):
+                    self._deactivate_aeb()
+        else:
+            if self.brake_active and current_time - self.brake_timestamp > 1.0:
+                self._deactivate_aeb()
+
+    def _activate_aeb(self, target):
+        """Enhanced AEB activation with object info"""
+        self.brake_active = True
+        self.brake_timestamp = time.time()
+
+        print("\n🚨 AEB ACTIVATED! 🚨")
+        print(f"Object type: {target.object_type}")
+        print(f"Distance: {target.distance:.2f}m")
+        print(f"Velocity: {target.velocity:.2f}m/s")
+        print(f"TTC: {target.ttc:.2f}s")
+        print(f"Confidence: {target.confidence:.2f}")
+        print(f"Threat level: {target.threat_level}/3")
+
+        self._send_brake_command(True)
+
+    def _deactivate_aeb(self):
+        """Deactivate AEB"""
+        self.brake_active = False
+        print("✅ AEB deactivated - path clear")
+        self._send_brake_command(False)
+
+    def _send_brake_command(self, activate):
+        if activate:
+            brake_data = [0x00, 0x00, 0x20, 0x00, 0x33, 0x00, 0x00, 0x00]
+        else:
+            brake_data = [0x00, 0x00, 0x00, 0x00, 0x33, 0x00, 0x00, 0x00]
+
+        enqueue_cmd(brake_data)
+
+    def get_visualization_frame(self):
+        """Get current frame with detections overlaid"""
+        if self.current_frame is None:
+            return None
+
+        vis_frame = self.current_frame.copy()
+        current_time = time.time()
+
+        # Draw recent fused targets
+        recent_targets = [
+            t for t in self.fused_targets if current_time - t.timestamp < 1.0
+        ]
+
+        for target in recent_targets:
+            if target.bbox:
+                x, y, w, h = target.bbox
+
+                # Color based on threat level
+                colors = [
+                    (0, 255, 0),
+                    (0, 255, 255),
+                    (0, 165, 255),
+                    (0, 0, 255),
+                ]  # Green to Red
+                color = colors[min(target.threat_level, 3)]
+
+                # Draw bounding box
+                cv2.rectangle(vis_frame, (x, y), (x + w, y + h), color, 2)
+
+                # Draw label
+                label = f"{target.object_type} {target.distance:.1f}m"
+                if target.velocity != 0:
+                    label += f" {target.velocity:.1f}m/s"
+
+                cv2.putText(
+                    vis_frame,
+                    label,
+                    (x, y - 10),
+                    cv2.FONT_HERSHEY_SIMPLEX,
+                    0.6,
+                    color,
+                    2,
+                )
+
+        # Draw AEB status
+        status_color = (0, 0, 255) if self.brake_active else (0, 255, 0)
+        status_text = "BRAKING" if self.brake_active else "MONITORING"
+        cv2.putText(
+            vis_frame,
+            f"AEB: {status_text}",
+            (10, 30),
+            cv2.FONT_HERSHEY_SIMPLEX,
+            1,
+            status_color,
+            2,
+        )
+
+        return vis_frame
+
+    def start(self):
+        """Start the enhanced system"""
+        print("Starting Enhanced Sensor Fusion AEB...")
+        print(f"Object Detection: {'YOLOv5' if self.use_detector else 'Basic Depth'}")
+
+        # Start threads
+        self.radar_thread = threading.Thread(target=self._radar_loop)
+        self.vision_thread = threading.Thread(target=self._vision_loop)
+        self.fusion_thread = threading.Thread(target=self._fusion_loop)
+
+        self.radar_thread.start()
+        self.vision_thread.start()
+        self.fusion_thread.start()
+
+        print("All systems active. Press 'q' to quit.")
+
+        try:
+            # Main loop with visualization
+            while self.running:
+                vis_frame = self.get_visualization_frame()
+                if vis_frame is not None:
+                    cv2.imshow("Enhanced AEB System", vis_frame)
+
+                key = cv2.waitKey(1) & 0xFF
+                if key == ord("q"):
+                    break
+
+                self._print_status()
+
+        except KeyboardInterrupt:
+            print("\nShutting down...")
+
+        self.stop()
+
+    def _print_status(self):
+        """Print enhanced status"""
+        radar_count = len(
+            [t for t in self.radar_targets if time.time() - t.timestamp < 1.0]
+        )
+        object_count = len(
+            [o for o in self.detected_objects if time.time() - o.timestamp < 1.0]
+        )
+        fused_count = len(
+            [f for f in self.fused_targets if time.time() - f.timestamp < 1.0]
+        )
+
+        print(
+            f"\rRadar: {radar_count:2d} | Objects: {object_count:2d} | "
+            f"Fused: {fused_count:2d} | Brake: {'🔴' if self.brake_active else '🟢'}",
+            end="",
+            flush=True,
+        )
+
+    def stop(self):
+        """Cleanup and stop"""
+        self.running = False
+
+        if self.radar_thread:
+            self.radar_thread.join()
+        if self.vision_thread:
+            self.vision_thread.join()
+        if self.fusion_thread:
+            self.fusion_thread.join()
+
+        if self.cap:
+            self.cap.release()
+        if self.radar_channel:
+            self.radar_channel.busOff()
+            self.radar_channel.close()
+
+        cv2.destroyAllWindows()
+
+        if torch.cuda.is_available():
+            torch.cuda.empty_cache()
+
+        print("Enhanced AEB system shutdown complete")
+
+
+# Usage
+if __name__ == "__main__":
+    # With YOLO object detection (recommended)
+    aeb_system = EnhancedSensorFusionAEB(radar_channel=1, use_yolo=True)
+
+    # OR without YOLO (basic depth detection only)
+    # aeb_system = EnhancedSensorFusionAEB(radar_channel=0, use_yolo=False)
+
+    aeb_system.start()

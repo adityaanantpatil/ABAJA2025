@@ -1,0 +1,13 @@
+*** AUTONOMOUS DRIVING LOG ***
+*** START TIME: 2025-09-28 16:33:59.066551 ***
+--------------------------------------------------
+16:33:59.066: Starting Autonomous Driving System
+16:33:59.175: Camera initialized successfully
+16:33:59.196: Radar initialized on channel 1
+16:33:59.197: Radar monitoring started
+16:33:59.197: Control loop started
+16:33:59.198: Camera display started
+16:33:59.198: All systems started successfully
+16:34:00.574: Emergency stop requested by user
+16:34:00.574: Stopping Autonomous Driving System
+*** END TIME: 2025-09-28 16:34:00.684418 ***

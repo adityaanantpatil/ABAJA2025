@@ -1,0 +1,15 @@
+***RADAR STATIC OBJECT DETECTION LOG***
+***START DATE AND TIME 09/26/2025 18:44:57.712***
+***HEX***
+***500 KBPS***
+***Kvaser USBcan Light 2xHS***
+***FOCUS: STATIC OBJECTS ONLY***
+***[START LOGGING SESSION]***
+Time	Dir	ID	DLC	Data			Parsed_Info
+--------------------------------------------------------------------------------
+18:44:57.713 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+***[END LOGGING SESSION]***
+***END DATE AND TIME 09/26/2025 18:44:57.713***
+***TOTAL FRAMES: 0***
+***STATIC OBJECTS: 0***
+***DYNAMIC OBJECTS: 0***

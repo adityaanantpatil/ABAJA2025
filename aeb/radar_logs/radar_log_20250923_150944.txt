@@ -1,0 +1,58 @@
+***RADAR DATA LOG***
+***START DATE AND TIME 09/23/2025 15:09:44.672***
+***HEX***
+***500 KBPS***
+***Kvaser USBcan Light 2xHS***
+***[START LOGGING SESSION]***
+Time	Dir	ID	DLC	Data			Parsed_Info
+--------------------------------------------------------------------------------
+15:09:44.672 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+15:09:44.672	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 0.0s
+15:09:46.708	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 2.0s
+15:09:47.737 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+15:09:48.756	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 4.1s
+15:09:50.809	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 6.1s
+15:09:50.809 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+15:09:52.852	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 8.2s
+15:09:53.877 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+15:09:54.900	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 10.2s
+15:09:56.948	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 12.3s
+15:09:56.949 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+15:09:58.996	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 14.3s
+15:10:00.021 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+15:10:01.044	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 16.4s
+15:10:03.092	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 18.4s
+15:10:03.093 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+15:10:05.144	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 20.5s
+15:10:06.165 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+15:10:07.188	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 22.5s
+15:10:09.236	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 24.6s
+15:10:09.237 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+15:10:11.284	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 26.6s
+15:10:12.309 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+15:10:13.332	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 28.7s
+15:10:15.380	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 30.7s
+15:10:15.381 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+15:10:17.428	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 32.8s
+15:10:18.457 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+15:10:19.477	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 34.8s
+15:10:21.524	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 36.9s
+15:10:21.525 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+15:10:23.572	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 38.9s
+15:10:24.597 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+15:10:25.620	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 40.9s
+15:10:27.673	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 43.0s
+15:10:27.673 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+15:10:29.716	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 45.0s
+15:10:30.740 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+15:10:31.764	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 47.1s
+15:10:33.812	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 49.1s
+15:10:33.813 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+15:10:35.860	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 51.2s
+15:10:36.885 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+15:10:37.908	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 53.2s
+15:10:39.956	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 55.3s
+15:10:39.957 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+***[END LOGGING SESSION]***
+***END DATE AND TIME 09/23/2025 15:10:40.269***
+***TOTAL FRAMES: 0***

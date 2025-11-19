@@ -1,0 +1,12 @@
+***RADAR DATA LOG***
+***START DATE AND TIME 09/23/2025 14:57:40.207***
+***HEX***
+***500 KBPS***
+***Kvaser USBcan Light 2xHS***
+***[START LOGGING SESSION]***
+Time	Dir	ID	DLC	Data			Parsed_Info
+--------------------------------------------------------------------------------
+14:57:40.207 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+***[END LOGGING SESSION]***
+***END DATE AND TIME 09/23/2025 15:04:21.773***
+***TOTAL FRAMES: 0***

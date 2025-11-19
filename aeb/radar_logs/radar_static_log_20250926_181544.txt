@@ -1,0 +1,229 @@
+***RADAR STATIC OBJECT DATA LOG***
+***START DATE AND TIME 09/26/2025 18:15:44.793***
+***HEX***
+***500 KBPS***
+***Kvaser USBcan Light 2xHS***
+***[START LOGGING SESSION]***
+Time	Dir	ID	DLC	Data			Parsed_Info
+--------------------------------------------------------------------------------
+18:15:44.793 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+18:15:44.793	INFO	---	---	No radar frames detected in last 2s. Total frames: 0, FPS: 0.0, Speed: 0.0 km/h, Elapsed: 0.0s
+18:15:44.836	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:44.836	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:44.836	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:44.837	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:44.837	Rx	0x590	8	B9 49 01 01 E8 3F 00 00 	Static_Obj_0: X=18.85m Y=0.64m VX=0.00m/s VY=-0.20m/s
+18:15:44.837	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:44.837	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:44.837	Rx	0x710	8	B9 49 01 01 E8 BF 0C 00 	Untracked frame ID: 0x710
+18:15:44.916	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:44.916	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:44.917	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:44.917	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:44.917	Rx	0x590	8	B9 69 01 01 F8 3F 00 00 	Static_Obj_0: X=18.85m Y=0.70m VX=0.00m/s VY=-0.10m/s
+18:15:44.917	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:44.918	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:44.918	Rx	0x710	8	B9 69 01 01 F8 BF 0C 00 	Untracked frame ID: 0x710
+18:15:44.996	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:44.997	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:44.997	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:44.997	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:44.997	Rx	0x590	8	B9 69 01 01 F8 3F 00 00 	Static_Obj_0: X=18.85m Y=0.70m VX=0.00m/s VY=-0.10m/s
+18:15:44.997	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:44.998	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:44.998	Rx	0x710	8	B9 69 01 01 F8 BF 0C 00 	Untracked frame ID: 0x710
+18:15:45.076	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:45.076	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:45.077	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:45.077	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:45.077	Rx	0x590	8	B9 E9 01 01 18 40 00 00 	Static_Obj_0: X=18.85m Y=0.96m VX=0.00m/s VY=0.10m/s
+18:15:45.077	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:45.077	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:45.078	Rx	0x710	8	B9 E9 01 01 18 C0 0C 00 	Untracked frame ID: 0x710
+18:15:45.156	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:45.157	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:45.157	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:45.157	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:45.157	Rx	0x590	8	B9 E9 01 01 18 40 00 00 	Static_Obj_0: X=18.85m Y=0.96m VX=0.00m/s VY=0.10m/s
+18:15:45.158	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:45.158	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:45.158	Rx	0x710	8	B9 E9 01 01 18 C0 0C 00 	Untracked frame ID: 0x710
+18:15:45.236	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:45.236	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:45.237	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:45.237	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:45.237	Rx	0x590	8	B9 E9 01 01 18 40 00 00 	Static_Obj_0: X=18.85m Y=0.96m VX=0.00m/s VY=0.10m/s
+18:15:45.238	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:45.238	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:45.238	Rx	0x710	8	B9 E9 01 01 18 C0 0C 00 	Untracked frame ID: 0x710
+18:15:45.316	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:45.317	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:45.317	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:45.317	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:45.317	Rx	0x590	8	B9 89 02 FF 37 40 00 00 	Static_Obj_0: X=18.85m Y=1.28m VX=-0.10m/s VY=0.30m/s
+18:15:45.318	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:45.318	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:45.318	Rx	0x710	8	B9 89 02 FF 37 C0 0C 00 	Untracked frame ID: 0x710
+18:15:45.396	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:45.397	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:45.397	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:45.397	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:45.397	Rx	0x590	8	B9 C9 02 FF 57 40 00 00 	Static_Obj_0: X=18.85m Y=1.41m VX=-0.10m/s VY=0.50m/s
+18:15:45.398	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:45.398	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:45.398	Rx	0x710	8	B9 C9 02 FF 57 C0 0C 00 	Untracked frame ID: 0x710
+18:15:45.476	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:45.477	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:45.477	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:45.477	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:45.477	Rx	0x590	8	B8 09 03 FF 57 40 00 00 	Static_Obj_0: X=18.82m Y=1.54m VX=-0.10m/s VY=0.50m/s
+18:15:45.478	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:45.478	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:45.478	Rx	0x710	8	B8 09 03 FF 57 C0 0C 00 	Untracked frame ID: 0x710
+18:15:45.556	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:45.557	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:45.557	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:45.557	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:45.557	Rx	0x590	8	B8 29 03 FF 67 40 00 00 	Static_Obj_0: X=18.82m Y=1.60m VX=-0.10m/s VY=0.60m/s
+18:15:45.558	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:45.558	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:45.558	Rx	0x710	8	B8 29 03 FF 67 C0 0C 00 	Untracked frame ID: 0x710
+18:15:45.636	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:45.637	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:45.637	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:45.637	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:45.637	Rx	0x590	8	B8 89 03 FF 77 40 00 00 	Static_Obj_0: X=18.82m Y=1.79m VX=-0.10m/s VY=0.70m/s
+18:15:45.638	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:45.638	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:45.638	Rx	0x710	8	B8 89 03 FF 77 C0 0C 00 	Untracked frame ID: 0x710
+18:15:45.716	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:45.717	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:45.717	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:45.717	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:45.717	Rx	0x590	8	B8 89 03 FF 67 40 00 00 	Static_Obj_0: X=18.82m Y=1.79m VX=-0.10m/s VY=0.60m/s
+18:15:45.718	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:45.718	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:45.718	Rx	0x710	8	B8 89 03 FF 67 C0 0C 00 	Untracked frame ID: 0x710
+18:15:45.796	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:45.797	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:45.797	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:45.797	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:45.797	Rx	0x590	8	B8 A9 03 FF 67 40 00 00 	Static_Obj_0: X=18.82m Y=1.86m VX=-0.10m/s VY=0.60m/s
+18:15:45.798	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:45.798	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:45.798	Rx	0x710	8	B8 A9 03 FF 67 C0 0C 00 	Untracked frame ID: 0x710
+18:15:45.876	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:45.877	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:45.877	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:45.877	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:45.877	Rx	0x590	8	B8 C9 03 FF 67 40 00 00 	Static_Obj_0: X=18.82m Y=1.92m VX=-0.10m/s VY=0.60m/s
+18:15:45.878	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:45.878	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:45.878	Rx	0x710	8	B8 C9 03 FF 67 C0 0C 00 	Untracked frame ID: 0x710
+18:15:45.956	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:45.957	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:45.957	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:45.957	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:45.957	Rx	0x590	8	B8 C9 03 FF 67 40 00 00 	Static_Obj_0: X=18.82m Y=1.92m VX=-0.10m/s VY=0.60m/s
+18:15:45.958	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:45.958	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:45.958	Rx	0x710	8	B8 C9 03 FF 67 C0 0C 00 	Untracked frame ID: 0x710
+18:15:46.036	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:46.037	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:46.037	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:46.037	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:46.037	Rx	0x590	8	B8 E9 03 FF 67 40 00 00 	Static_Obj_0: X=18.82m Y=1.98m VX=-0.10m/s VY=0.60m/s
+18:15:46.038	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:46.038	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:46.038	Rx	0x710	8	B8 E9 03 FF 67 C0 0C 00 	Untracked frame ID: 0x710
+18:15:46.116	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:46.117	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:46.117	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:46.117	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:46.117	Rx	0x590	8	B7 29 04 FF 77 40 00 00 	Static_Obj_0: X=18.78m Y=2.11m VX=-0.10m/s VY=0.70m/s
+18:15:46.118	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:46.118	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:46.118	Rx	0x710	8	B7 29 04 FF 77 C0 0C 00 	Untracked frame ID: 0x710
+18:15:46.196	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:46.197	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:46.197	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:46.197	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:46.197	Rx	0x590	8	B7 29 04 FF 77 40 00 00 	Static_Obj_0: X=18.78m Y=2.11m VX=-0.10m/s VY=0.70m/s
+18:15:46.198	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:46.198	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:46.198	Rx	0x710	8	B7 29 04 FF 77 C0 0C 00 	Untracked frame ID: 0x710
+18:15:46.276	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:46.277	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:46.277	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:46.277	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:46.277	Rx	0x590	8	B7 89 04 FD 87 40 00 00 	Static_Obj_0: X=18.78m Y=2.30m VX=-0.20m/s VY=0.80m/s
+18:15:46.278	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:46.278	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:46.278	Rx	0x710	8	B7 89 04 FD 87 C0 0C 00 	Untracked frame ID: 0x710
+18:15:46.356	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:46.357	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:46.357	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:46.357	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:46.357	Rx	0x590	8	B7 89 04 FF 77 40 00 00 	Static_Obj_0: X=18.78m Y=2.30m VX=-0.10m/s VY=0.70m/s
+18:15:46.358	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:46.358	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:46.358	Rx	0x710	8	B7 89 04 FF 77 C0 0C 00 	Untracked frame ID: 0x710
+18:15:46.436	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:46.437	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:46.437	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:46.437	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:46.437	Rx	0x590	8	B6 A9 04 FF 77 40 00 00 	Static_Obj_0: X=18.75m Y=2.37m VX=-0.10m/s VY=0.70m/s
+18:15:46.438	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:46.438	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:46.438	Rx	0x710	8	B6 A9 04 FF 77 C0 0C 00 	Untracked frame ID: 0x710
+18:15:46.516	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:46.517	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:46.517	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:46.517	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:46.517	Rx	0x590	8	B6 C9 04 FF 77 40 00 00 	Static_Obj_0: X=18.75m Y=2.43m VX=-0.10m/s VY=0.70m/s
+18:15:46.518	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:46.518	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:46.518	Rx	0x710	8	B6 C9 04 FF 77 C0 0C 00 	Untracked frame ID: 0x710
+18:15:46.596	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:46.597	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:46.597	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:46.597	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:46.598	Rx	0x590	8	B6 C9 04 FF 67 40 00 00 	Static_Obj_0: X=18.75m Y=2.43m VX=-0.10m/s VY=0.60m/s
+18:15:46.598	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:46.598	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:46.598	Rx	0x710	8	B6 C9 04 FF 67 C0 0C 00 	Untracked frame ID: 0x710
+18:15:46.676	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:46.677	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:46.677	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:46.677	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:46.677	Rx	0x590	8	B7 89 04 FF 57 40 00 00 	Static_Obj_0: X=18.78m Y=2.30m VX=-0.10m/s VY=0.50m/s
+18:15:46.678	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:46.678	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:46.678	Rx	0x710	8	B7 89 04 FF 57 C0 0C 00 	Untracked frame ID: 0x710
+18:15:46.756	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:46.757	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:46.757	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:46.757	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:46.757	Rx	0x590	8	B7 A9 04 FF 57 40 00 00 	Static_Obj_0: X=18.78m Y=2.37m VX=-0.10m/s VY=0.50m/s
+18:15:46.758	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:46.758	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:46.758	Rx	0x710	8	B7 A9 04 FF 57 C0 0C 00 	Untracked frame ID: 0x710
+18:15:46.836	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:46.837	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:46.837	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:46.837	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:46.837	Rx	0x590	8	B7 C9 04 FF 57 40 00 00 	Static_Obj_0: X=18.78m Y=2.43m VX=-0.10m/s VY=0.50m/s
+18:15:46.838	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:46.838	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:46.838	Rx	0x710	8	B7 C9 04 FF 57 C0 0C 00 	Untracked frame ID: 0x710
+18:15:46.916	Rx	0x500	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x500
+18:15:46.917	Rx	0x6F0	8	FF FF 00 00 00 00 00 00 	Untracked frame ID: 0x6F0
+18:15:46.917	Rx	0x6F1	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x6F1
+18:15:46.917	Rx	0x581	8	01 00 00 00 00 00 00 00 	Static_Object_Control: 1 objects detected
+18:15:46.917	Rx	0x590	8	B6 C9 04 FF 57 40 00 00 	Static_Obj_0: X=18.75m Y=2.43m VX=-0.10m/s VY=0.50m/s
+18:15:46.918	Rx	0x501	8	00 00 00 00 00 00 00 00 	Untracked frame ID: 0x501
+18:15:46.918	Rx	0x701	8	01 00 00 00 00 00 00 00 	Untracked frame ID: 0x701
+18:15:46.918	Rx	0x710	8	B6 C9 04 FF 57 C0 0C 00 	Untracked frame ID: 0x710
+***[END LOGGING SESSION]***
+***END DATE AND TIME 09/26/2025 18:15:46.923***
+***TOTAL FRAMES: 216***

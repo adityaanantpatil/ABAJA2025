@@ -1,0 +1,839 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Vehicle Dashboard</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body { 
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; 
+      margin: 0; 
+      height: 100vh; 
+      display: flex; 
+      background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+      color: #e0e6ed;
+      overflow: hidden;
+    }
+
+    #left { 
+      width: 70%; 
+      padding: 20px; 
+      background: rgba(15, 15, 35, 0.95);
+      backdrop-filter: blur(10px);
+      border-right: 1px solid rgba(255, 255, 255, 0.1);
+      overflow-y: auto;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(255, 255, 255, 0.3) transparent;
+    }
+
+    #left::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    #left::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    #left::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.3);
+      border-radius: 3px;
+    }
+
+    #right { 
+      width: 30%; 
+      padding: 20px; 
+      background: rgba(10, 10, 20, 0.98);
+      backdrop-filter: blur(15px);
+      display: flex; 
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    #video { 
+      width: 100%; 
+      border-radius: 16px; 
+      background: #000; 
+      display: block;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+      border: 2px solid rgba(255, 255, 255, 0.1);
+      transition: all 0.3s ease;
+    }
+
+    #video:hover {
+      box-shadow: 0 12px 40px rgba(0, 255, 170, 0.2);
+      border-color: rgba(0, 255, 170, 0.3);
+    }
+
+    .section { 
+      margin-top: 24px; 
+      padding: 24px; 
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    .section:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.2);
+      transform: translateY(-2px);
+    }
+
+    .controls { 
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .controls:last-child {
+      margin-bottom: 0;
+    }
+
+    .control-group {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .control-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    label { 
+      font-size: 14px; 
+      font-weight: 600;
+      color: #e0e6ed;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+      white-space: nowrap;
+      min-width: 100px;
+    }
+
+    .value-display {
+      background: rgba(0, 255, 170, 0.1);
+      color: #00ffaa;
+      padding: 4px 12px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 14px;
+      min-width: 40px;
+      text-align: center;
+      border: 1px solid rgba(0, 255, 170, 0.3);
+    }
+
+    input[type=range] { 
+      flex: 1;
+      height: 8px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.1);
+      outline: none;
+      -webkit-appearance: none;
+      margin: 0 12px;
+    }
+
+    .status-bar {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .status-item {
+      background: rgba(0, 0, 0, 0.4);
+      padding: 16px;
+      border-radius: 12px;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transition: all 0.3s ease;
+    }
+
+    .status-item:hover {
+      background: rgba(0, 255, 170, 0.1);
+      border-color: rgba(0, 255, 170, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .status-label {
+      font-size: 12px;
+      color: #b8c5d1;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    .status-value {
+      font-size: 18px;
+      font-weight: 700;
+      color: #00ffaa;
+      text-shadow: 0 1px 3px rgba(0, 255, 170, 0.3);
+    }
+
+    @media (max-width: 1200px) {
+      .status-bar {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .status-bar {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    input[type=range]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: linear-gradient(45deg, #00ffaa, #0099ff);
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(0, 255, 170, 0.4);
+      transition: all 0.2s ease;
+    }
+
+    input[type=range]::-webkit-slider-thumb:hover {
+      transform: scale(1.1);
+      box-shadow: 0 4px 16px rgba(0, 255, 170, 0.6);
+    }
+
+    input[type=range]::-moz-range-thumb {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: linear-gradient(45deg, #00ffaa, #0099ff);
+      cursor: pointer;
+      border: none;
+      box-shadow: 0 2px 8px rgba(0, 255, 170, 0.4);
+    }
+
+    button { 
+      padding: 12px 20px; 
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff; 
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 12px; 
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 14px;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      backdrop-filter: blur(10px);
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+
+    button::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+      transition: left 0.6s;
+    }
+
+    button:hover::before {
+      left: 100%;
+    }
+
+    button:hover { 
+      background: rgba(0, 255, 170, 0.2);
+      border-color: rgba(0, 255, 170, 0.4);
+      color: #00ffaa;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(0, 255, 170, 0.3);
+    }
+
+    button:active {
+      transform: translateY(0);
+      box-shadow: 0 4px 12px rgba(0, 255, 170, 0.2);
+    }
+
+    button.toggle { 
+      background: linear-gradient(45deg, #00ffaa, #0099ff);
+      border-color: rgba(0, 255, 170, 0.6);
+      color: #000;
+      font-weight: 700;
+    }
+
+    .model-btn { 
+      min-width: 120px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .model-btn:hover {
+      background: linear-gradient(45deg, rgba(255, 100, 100, 0.3), rgba(255, 200, 100, 0.3));
+      border-color: rgba(255, 150, 100, 0.5);
+      color: #ffaa00;
+    }
+
+    #terminal { 
+      background: rgba(0, 0, 0, 0.8);
+      color: #00ff41; 
+      padding: 20px; 
+      height: 45vh; 
+      overflow-y: auto;
+      font-family: 'JetBrains Mono', 'Fira Code', monospace; 
+      font-size: 13px; 
+      border-radius: 12px;
+      border: 1px solid rgba(0, 255, 65, 0.3);
+      box-shadow: 0 4px 20px rgba(0, 255, 65, 0.1);
+      scrollbar-width: thin;
+      scrollbar-color: rgba(0, 255, 65, 0.5) transparent;
+      line-height: 1.4;
+      backdrop-filter: blur(5px);
+    }
+
+    #terminal::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    #terminal::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    #terminal::-webkit-scrollbar-thumb {
+      background: rgba(0, 255, 65, 0.5);
+      border-radius: 3px;
+    }
+
+    #history { 
+      background: rgba(0, 0, 0, 0.6);
+      padding: 20px; 
+      height: 40vh; 
+      overflow-y: auto;
+      border-radius: 12px; 
+      font-size: 13px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(5px);
+      scrollbar-width: thin;
+      scrollbar-color: rgba(255, 255, 255, 0.3) transparent;
+    }
+
+    #history::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    #history::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    #history::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.3);
+      border-radius: 3px;
+    }
+
+    .row { 
+      display: flex; 
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .small { 
+      font-size: 12px; 
+      color: #b8c5d1;
+    }
+
+    .radar-list { 
+      max-height: 150px; 
+      overflow-y: auto;
+      font-family: 'JetBrains Mono', monospace; 
+      font-size: 13px;
+      background: rgba(0, 0, 0, 0.4);
+      padding: 16px;
+      border-radius: 8px;
+      border: 1px solid rgba(0, 150, 255, 0.3);
+      color: #00aaff;
+      line-height: 1.6;
+    }
+
+    h3, h4 {
+      margin: 0 0 16px 0;
+      color: #fff;
+      font-weight: 700;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    }
+
+    h3 {
+      font-size: 18px;
+      background: linear-gradient(45deg, #00ffaa, #0099ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    h4 {
+      font-size: 14px;
+      color: #e0e6ed;
+    }
+
+    .history-item {
+      padding: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
+      margin-bottom: 8px;
+      background: rgba(255, 255, 255, 0.03);
+      transition: all 0.2s ease;
+    }
+
+    .history-item:hover {
+      background: rgba(255, 255, 255, 0.08);
+      transform: translateX(4px);
+    }
+
+    .history-timestamp {
+      font-weight: 600;
+      color: #00ffaa;
+      font-size: 12px;
+    }
+
+    .history-data {
+      font-family: 'JetBrains Mono', monospace;
+      color: #00ff88;
+      margin-top: 4px;
+      font-size: 11px;
+    }
+
+    .keyboard-hint {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      background: rgba(0, 0, 0, 0.8);
+      color: #00ffaa;
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 11px;
+      font-family: monospace;
+      border: 1px solid rgba(0, 255, 170, 0.3);
+      backdrop-filter: blur(10px);
+      z-index: 1000;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.7; }
+    }
+
+    .status-indicator {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #00ff41;
+      animation: pulse 2s infinite;
+      margin-right: 8px;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 1200px) {
+      .controls {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      
+      #left {
+        width: 65%;
+      }
+      
+      #right {
+        width: 35%;
+      }
+    }
+
+    @media (max-width: 768px) {
+      body {
+        flex-direction: column;
+      }
+      
+      #left, #right {
+        width: 100%;
+      }
+      
+      #left {
+        height: 60vh;
+      }
+      
+      #right {
+        height: 40vh;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="left">
+    <div class="section">
+      <img id="video" src="/video_feed" alt="camera feed" />
+    </div>
+
+    <div class="section">
+      <h4><span class="status-indicator"></span>Vehicle Status</h4>
+      <div class="status-bar">
+        <div class="status-item">
+          <div class="status-label">Speed</div>
+          <div class="status-value" id="speed_display">0.0 km/h</div>
+        </div>
+        <div class="status-item">
+          <div class="status-label">Steering</div>
+          <div class="status-value" id="steering_display">0.0°</div>
+        </div>
+        <div class="status-item">
+          <div class="status-label">Throttle</div>
+          <div class="status-value" id="throttle_display">0%</div>
+        </div>
+        <div class="status-item">
+          <div class="status-label">Brake</div>
+          <div class="status-value" id="brake_display">0%</div>
+        </div>
+        <div class="status-item">
+          <div class="status-label">Pressure</div>
+          <div class="status-value" id="pressure_display">0.0 PSI</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="controls">
+        <div class="control-group">
+          <label><span class="status-indicator"></span>Throttle Control</label>
+          <div class="control-row">
+            <input id="throttle" type="range" min="0" max="100" value="0" />
+            <span class="value-display" id="throttle_val">0</span>
+          </div>
+          <div class="control-row">
+            <button id="throttle_up">W +10</button>
+            <button id="throttle_down">S -10</button>
+          </div>
+        </div>
+        
+        <div class="control-group">
+          <label><span class="status-indicator"></span>Brake Control</label>
+          <div class="control-row">
+            <input id="brake" type="range" min="0" max="100" value="0" />
+            <span class="value-display" id="brake_val">0</span>
+          </div>
+          <div class="control-row">
+            <button id="brake_on">B (Full)</button>
+            <button id="brake_release">Release</button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="controls">
+        <div class="control-group" style="grid-column: 1 / -1;">
+          <label><span class="status-indicator"></span>Steering Control</label>
+          <div class="control-row">
+            <input id="steering" type="range" min="0" max="100" value="50" />
+            <span class="value-display" id="steer_val">50</span>
+          </div>
+          <div class="control-row">
+            <button id="steer_left">◀ -10</button>
+            <button id="center_steer">Center (R)</button>
+            <button id="steer_right">10 ▶</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h4><span class="status-indicator"></span>Autonomous Systems</h4>
+      <div class="row">
+        <button class="model-btn" data-model="LKA">🛣️ Start LKA</button>
+        <button class="model-btn" data-model="AEB">🚨 Start AEB</button>
+        <button class="model-btn" data-model="ACC">🎯 Start ACC</button>
+        <button class="model-btn" data-model="TLSD">🚦 Start TLSD</button>
+      </div>
+
+      <div>
+        <h4><span class="status-indicator"></span>Radar Detection (Recent)</h4>
+        <div id="radar" class="radar-list small">(Loading radar data...)</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="right">
+    <div>
+      <h3><span class="status-indicator"></span>System Terminal</h3>
+      <div id="terminal"></div>
+    </div>
+
+    <div>
+      <h3><span class="status-indicator"></span>Command History (Last 20)</h3>
+      <div id="history"></div>
+    </div>
+  </div>
+
+  <div class="keyboard-hint">
+    CONTROLS: W/S=Throttle | A/D=Steering | B=Brake | R=Center | SPACE=Emergency Stop
+  </div>
+
+<script>
+  // Helpers
+  function post(url, body) {
+    return fetch(url, {
+      method: "POST",
+      headers: {'Content-Type':'application/json'},
+      body: JSON.stringify(body || {})
+    }).then(r => r.json());
+  }
+
+  // Elements
+  const throttle = document.getElementById('throttle');
+  const brake = document.getElementById('brake');
+  const steering = document.getElementById('steering');
+  const throttle_val = document.getElementById('throttle_val');
+  const brake_val = document.getElementById('brake_val');
+  const steer_val = document.getElementById('steer_val');
+
+  function sendCmdPartial() {
+    post('/api/command', {
+      throttle: parseInt(throttle.value),
+      brake: parseInt(brake.value),
+      steering: parseInt(steering.value)
+    });
+  }
+
+  // Enhanced slider interactions with smooth updates
+  function updateSliderValue(slider, display, value) {
+    slider.value = value;
+    display.innerText = value;
+    display.style.transform = 'scale(1.1)';
+    setTimeout(() => display.style.transform = 'scale(1)', 200);
+  }
+
+  throttle.addEventListener('input', () => {
+    throttle_val.innerText = throttle.value;
+    sendCmdPartial();
+  });
+  brake.addEventListener('input', () => {
+    brake_val.innerText = brake.value;
+    sendCmdPartial();
+  });
+  steering.addEventListener('input', () => {
+    steer_val.innerText = steering.value;
+    sendCmdPartial();
+  });
+
+  // Enhanced button feedback
+  function addButtonFeedback(button) {
+    button.addEventListener('click', () => {
+      button.style.transform = 'scale(0.95)';
+      setTimeout(() => button.style.transform = '', 100);
+    });
+  }
+
+  // Buttons
+  document.getElementById('throttle_up').addEventListener('click', () => {
+    const newVal = Math.min(100, parseInt(throttle.value) + 10);
+    updateSliderValue(throttle, throttle_val, newVal);
+    sendCmdPartial();
+  });
+  document.getElementById('throttle_down').addEventListener('click', () => {
+    const newVal = Math.max(0, parseInt(throttle.value) - 10);
+    updateSliderValue(throttle, throttle_val, newVal);
+    sendCmdPartial();
+  });
+
+  document.getElementById('brake_on').addEventListener('click', () => {
+    post('/api/brake_on',{}).then(()=> { 
+      updateSliderValue(brake, brake_val, 100);
+      updateUI(); 
+    });
+  });
+  document.getElementById('brake_release').addEventListener('click', () => {
+    post('/api/brake_release',{}).then(()=> { 
+      updateSliderValue(brake, brake_val, 0);
+      updateUI(); 
+    });
+  });
+
+  document.getElementById('steer_left').addEventListener('click', () => {
+    post('/api/adjust_steer',{delta:10}).then(r=>{ 
+      if(r.success) {
+        updateSliderValue(steering, steer_val, r.steering);
+      }
+    });
+  });
+  document.getElementById('steer_right').addEventListener('click', () => {
+    post('/api/adjust_steer',{delta:-10}).then(r=>{ 
+      if(r.success) {
+        updateSliderValue(steering, steer_val, r.steering);
+      }
+    });
+  });
+  document.getElementById('center_steer').addEventListener('click', () => {
+    post('/api/center_steering',{}).then(()=> { 
+      updateSliderValue(steering, steer_val, 50);
+    });
+  });
+
+  // Add feedback to all buttons
+  document.querySelectorAll('button').forEach(addButtonFeedback);
+
+  // Model buttons with enhanced feedback
+  document.querySelectorAll('button[data-model]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const model = btn.getAttribute('data-model');
+      btn.style.background = 'linear-gradient(45deg, #ff6b6b, #feca57)';
+      btn.innerText = '⏳ Starting...';
+      
+      post('/api/start_model', {model}).then(res => {
+        appendTerminal(`[UI] start ${model} -> ${res.msg || JSON.stringify(res)}`);
+        btn.style.background = '';
+        btn.innerHTML = btn.innerHTML.replace('⏳ Starting...', btn.getAttribute('data-original') || btn.innerText.replace('⏳ Starting...', ''));
+      });
+    });
+  });
+
+  // Store original button text
+  document.querySelectorAll('button[data-model]').forEach(btn => {
+    btn.setAttribute('data-original', btn.innerText);
+  });
+
+  // Enhanced UI updates with better formatting
+function updateUI(){
+    // Existing logs and history updates
+    fetch('/api/logs').then(r=>r.json()).then(d=>{
+      const terminal = document.getElementById('terminal');
+      terminal.innerText = d.logs.join("\n");
+      terminal.scrollTop = terminal.scrollHeight;
+    }).catch(e => console.warn('Logs fetch failed:', e));
+    
+    fetch('/api/history').then(r=>r.json()).then(d=>{
+      const h = document.getElementById('history');
+      h.innerHTML = d.history.map(item => {
+        const t = item.ts_readable || '';
+        return `<div class="history-item">
+          <div class="history-timestamp">${t}</div>
+          <div>T:${item.throttle} B:${item.brake} S:${item.steering}</div>
+          <div class="history-data">${item.bytes_hex}</div>
+        </div>`;
+      }).join("");
+    }).catch(e => console.warn('History fetch failed:', e));
+    
+    fetch('/api/radar').then(r=>r.json()).then(d=>{
+      const rdiv = document.getElementById('radar');
+      if(!d.targets || d.targets.length === 0) { 
+        rdiv.innerHTML = '<em>No radar targets detected</em>'; 
+        return; 
+      }
+      rdiv.innerHTML = d.targets.slice(0,10).map(t => {
+        return `🎯 ID:${t.tracking_id} | X:${t.x_distance?.toFixed(2)}m | VX:${t.vx?.toFixed(2)}m/s`;
+      }).join("<br>");
+    }).catch(e => {
+      document.getElementById('radar').innerHTML = '<em>Radar connection lost</em>';
+    });
+
+    // NEW: Status bar updates
+    fetch('/api/status').then(r=>r.json()).then(d=>{
+      document.getElementById('speed_display').innerText = `${d.speed_kmh} km/h`;
+      document.getElementById('steering_display').innerText = `${d.steering_angle}°`;
+      document.getElementById('throttle_display').innerText = `${d.throttle_percent}%`;
+      document.getElementById('brake_display').innerText = `${d.brake_percent}%`;
+      document.getElementById('pressure_display').innerText = `${d.brake_pressure_psi} PSI`;
+    }).catch(e => console.warn('Status fetch failed:', e));
+  }
+
+  function appendTerminal(txt){
+    fetch('/api/logs').then(r=>r.json()).then(d=>{
+      const terminal = document.getElementById('terminal');
+      terminal.innerText = d.logs.join("\n");
+      terminal.scrollTop = terminal.scrollHeight;
+    }).catch(e => console.warn('Terminal update failed:', e));
+  }
+
+  setInterval(updateUI, 700);
+  updateUI();
+
+  // Enhanced keyboard controls with visual feedback
+  let keyboardHintTimeout;
+  
+  function showKeyboardFeedback(key) {
+    const hint = document.querySelector('.keyboard-hint');
+    hint.style.background = 'rgba(0, 255, 170, 0.3)';
+    hint.style.borderColor = 'rgba(0, 255, 170, 0.8)';
+    hint.style.transform = 'scale(1.05)';
+    
+    clearTimeout(keyboardHintTimeout);
+    keyboardHintTimeout = setTimeout(() => {
+      hint.style.background = 'rgba(0, 0, 0, 0.8)';
+      hint.style.borderColor = 'rgba(0, 255, 170, 0.3)';
+      hint.style.transform = 'scale(1)';
+    }, 300);
+  }
+
+  window.addEventListener('keydown', (ev) => {
+    if (ev.repeat) return;
+    
+    showKeyboardFeedback(ev.code);
+    
+    switch(ev.code){
+      case "KeyW":
+        const newThrottle = Math.min(100, parseInt(throttle.value)+10);
+        updateSliderValue(throttle, throttle_val, newThrottle);
+        sendCmdPartial(); 
+        break;
+      case "KeyS":
+        const newThrottleDown = Math.max(0, parseInt(throttle.value)-10);
+        updateSliderValue(throttle, throttle_val, newThrottleDown);
+        sendCmdPartial(); 
+        break;
+      case "KeyD":
+        post('/api/adjust_steer',{delta:10}).then(r=>{ 
+          if(r.success) updateSliderValue(steering, steer_val, r.steering);
+        }); 
+        break;
+      case "KeyA":
+        post('/api/adjust_steer',{delta:-10}).then(r=>{ 
+          if(r.success) updateSliderValue(steering, steer_val, r.steering);
+        }); 
+        break;
+      case "KeyB":
+        post('/api/brake_on',{}); 
+        updateSliderValue(brake, brake_val, 100);
+        break;
+      case "KeyN":
+        post('/api/brake_on',{}); 
+        updateSliderValue(brake, brake_val, 0);
+        break;
+      case "KeyR":
+        post('/api/center_steering',{}); 
+        updateSliderValue(steering, steer_val, 50);
+        break;
+      case "Space":
+        ev.preventDefault();
+        post('/api/brake_on',{}); 
+        updateSliderValue(throttle, throttle_val, 0);
+        updateSliderValue(brake, brake_val, 100);
+        break;
+      case "ArrowRight":
+        post('/api/adjust_steer',{delta:10}).then(r=>{ 
+          if(r.success) updateSliderValue(steering, steer_val, r.steering);
+        }); 
+        break;
+      case "ArrowLeft":
+        post('/api/adjust_steer',{delta:-10}).then(r=>{ 
+          if(r.success) updateSliderValue(steering, steer_val, r.steering);
+        }); 
+        break;
+    }
+  });
+
+  // Initialize UI with welcome message
+  setTimeout(() => {
+    appendTerminal('[SYSTEM] Vehicle Dashboard initialized successfully');
+  }, 1000);
+
+</script>
+</body>
+</html>

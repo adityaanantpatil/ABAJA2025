@@ -1,0 +1,1630 @@
+*** TARGET-BASED ADAPTIVE CRUISE CONTROL LOG ***
+*** START TIME: 2025-09-28 19:17:21.435469 ***
+------------------------------------------------------------
+19:17:21.435: Starting Target-Based Adaptive Cruise Control System
+19:17:21.546: Camera initialized successfully
+19:17:21.570: Radar initialized on channel 1
+19:17:21.572: GNSS initialized on /dev/ttyTHS1
+19:17:21.573: GNSS monitoring started
+19:17:21.573: Enhanced radar monitoring started
+19:17:21.574: Target-based ACC control loop started
+19:17:21.575: Camera display started
+19:17:21.576: All systems started successfully
+19:17:25.530: TARGET-BASED ACC ACTIVATED - Waiting for target movement
+19:17:25.575: WAITING: Target not confirmed moving - Speed = 0
+19:17:25.681: WAITING: Target not confirmed moving - Speed = 0
+19:17:25.787: WAITING: Target not confirmed moving - Speed = 0
+19:17:25.893: WAITING: Target not confirmed moving - Speed = 0
+19:17:25.999: WAITING: Target not confirmed moving - Speed = 0
+19:17:26.104: WAITING: Target not confirmed moving - Speed = 0
+19:17:26.210: WAITING: Target not confirmed moving - Speed = 0
+19:17:26.317: WAITING: Target not confirmed moving - Speed = 0
+19:17:26.423: WAITING: Target not confirmed moving - Speed = 0
+19:17:26.529: WAITING: Target not confirmed moving - Speed = 0
+19:17:26.635: WAITING: Target not confirmed moving - Speed = 0
+19:17:26.741: WAITING: Target not confirmed moving - Speed = 0
+19:17:26.847: WAITING: Target not confirmed moving - Speed = 0
+19:17:26.952: WAITING: Target not confirmed moving - Speed = 0
+19:17:27.059: WAITING: Target not confirmed moving - Speed = 0
+19:17:27.165: WAITING: Target not confirmed moving - Speed = 0
+19:17:27.270: WAITING: Target not confirmed moving - Speed = 0
+19:17:27.374: WAITING: Target not confirmed moving - Speed = 0
+19:17:27.480: WAITING: Target not confirmed moving - Speed = 0
+19:17:27.586: WAITING: Target not confirmed moving - Speed = 0
+19:17:27.692: WAITING: Target not confirmed moving - Speed = 0
+19:17:27.798: WAITING: Target not confirmed moving - Speed = 0
+19:17:27.905: WAITING: Target not confirmed moving - Speed = 0
+19:17:28.011: WAITING: Target not confirmed moving - Speed = 0
+19:17:28.117: WAITING: Target not confirmed moving - Speed = 0
+19:17:28.223: WAITING: Target not confirmed moving - Speed = 0
+19:17:28.329: WAITING: Target not confirmed moving - Speed = 0
+19:17:28.435: WAITING: Target not confirmed moving - Speed = 0
+19:17:28.540: WAITING: Target not confirmed moving - Speed = 0
+19:17:28.646: WAITING: Target not confirmed moving - Speed = 0
+19:17:28.753: WAITING: Target not confirmed moving - Speed = 0
+19:17:28.858: WAITING: Target not confirmed moving - Speed = 0
+19:17:28.964: WAITING: Target not confirmed moving - Speed = 0
+19:17:29.070: WAITING: Target not confirmed moving - Speed = 0
+19:17:29.175: WAITING: Target not confirmed moving - Speed = 0
+19:17:29.282: WAITING: Target not confirmed moving - Speed = 0
+19:17:29.388: WAITING: Target not confirmed moving - Speed = 0
+19:17:29.493: WAITING: Target not confirmed moving - Speed = 0
+19:17:29.600: WAITING: Target not confirmed moving - Speed = 0
+19:17:29.705: WAITING: Target not confirmed moving - Speed = 0
+19:17:29.811: WAITING: Target not confirmed moving - Speed = 0
+19:17:29.917: WAITING: Target not confirmed moving - Speed = 0
+19:17:30.024: WAITING: Target not confirmed moving - Speed = 0
+19:17:30.128: WAITING: Target not confirmed moving - Speed = 0
+19:17:30.234: WAITING: Target not confirmed moving - Speed = 0
+19:17:30.340: WAITING: Target not confirmed moving - Speed = 0
+19:17:30.446: WAITING: Target not confirmed moving - Speed = 0
+19:17:30.553: WAITING: Target not confirmed moving - Speed = 0
+19:17:30.659: WAITING: Target not confirmed moving - Speed = 0
+19:17:30.764: WAITING: Target not confirmed moving - Speed = 0
+19:17:30.871: WAITING: Target not confirmed moving - Speed = 0
+19:17:30.977: WAITING: Target not confirmed moving - Speed = 0
+19:17:31.082: WAITING: Target not confirmed moving - Speed = 0
+19:17:31.188: WAITING: Target not confirmed moving - Speed = 0
+19:17:31.295: WAITING: Target not confirmed moving - Speed = 0
+19:17:31.399: WAITING: Target not confirmed moving - Speed = 0
+19:17:31.505: WAITING: Target not confirmed moving - Speed = 0
+19:17:31.611: WAITING: Target not confirmed moving - Speed = 0
+19:17:31.684: TARGET MOVEMENT DETECTED: Vel=1.10m/s, Dist=8.1m
+19:17:31.717: WAITING: Target not confirmed moving - Speed = 0
+19:17:31.821: WAITING: Target not confirmed moving - Speed = 0
+19:17:31.927: WAITING: Target not confirmed moving - Speed = 0
+19:17:32.033: WAITING: Target not confirmed moving - Speed = 0
+19:17:32.140: WAITING: Target not confirmed moving - Speed = 0
+19:17:32.246: WAITING: Target not confirmed moving - Speed = 0
+19:17:32.352: WAITING: Target not confirmed moving - Speed = 0
+19:17:32.458: WAITING: Target not confirmed moving - Speed = 0
+19:17:32.565: WAITING: Target not confirmed moving - Speed = 0
+19:17:32.670: WAITING: Target not confirmed moving - Speed = 0
+19:17:32.776: FOLLOWING: 8.7m - Target speed: 5.9 km/h
+19:17:32.782: Control: Throttle: 4% | Speed: 0.0/5.9 km/h | Distance: 8.7m | Moving: True
+19:17:32.883: FOLLOWING: 8.7m - Target speed: 5.9 km/h
+19:17:32.887: Control: Throttle: 8% | Speed: 0.0/5.9 km/h | Distance: 8.7m | Moving: True
+19:17:32.988: FOLLOWING: 8.7m - Target speed: 5.9 km/h
+19:17:32.994: Control: Throttle: 12% | Speed: 0.0/5.9 km/h | Distance: 8.7m | Moving: True
+19:17:33.095: FOLLOWING: 8.7m - Target speed: 5.9 km/h
+19:17:33.100: Control: Throttle: 16% | Speed: 0.0/5.9 km/h | Distance: 8.7m | Moving: True
+19:17:33.201: FOLLOWING: 8.7m - Target speed: 5.9 km/h
+19:17:33.206: Control: Throttle: 20% | Speed: 0.0/5.9 km/h | Distance: 8.7m | Moving: True
+19:17:33.306: FOLLOWING: 8.7m - Target speed: 5.9 km/h
+19:17:33.312: Control: Throttle: 24% | Speed: 0.0/5.9 km/h | Distance: 8.7m | Moving: True
+19:17:33.413: FOLLOWING: 8.7m - Target speed: 5.9 km/h
+19:17:33.419: Control: Throttle: 28% | Speed: 0.0/5.9 km/h | Distance: 8.7m | Moving: True
+19:17:33.520: FOLLOWING: 8.7m - Target speed: 5.9 km/h
+19:17:33.523: Control: Throttle: 32% | Speed: 0.0/5.9 km/h | Distance: 8.7m | Moving: True
+19:17:33.624: FOLLOWING: 8.7m - Target speed: 5.9 km/h
+19:17:33.630: Control: Throttle: 36% | Speed: 0.0/5.9 km/h | Distance: 8.7m | Moving: True
+19:17:33.730: FOLLOWING: 11.7m - Target speed: 10.3 km/h
+19:17:33.736: Control: Throttle: 40% | Speed: 0.0/10.3 km/h | Distance: 11.7m | Moving: True
+19:17:33.836: FOLLOWING: 11.9m - Target speed: 10.6 km/h
+19:17:33.840: Control: Throttle: 44% | Speed: 0.0/10.6 km/h | Distance: 11.9m | Moving: True
+19:17:33.941: FOLLOWING: 12.4m - Target speed: 11.2 km/h
+19:17:33.947: Control: Throttle: 48% | Speed: 0.0/11.2 km/h | Distance: 12.4m | Moving: True
+19:17:34.048: FOLLOWING: 12.6m - Target speed: 11.6 km/h
+19:17:34.054: Control: Throttle: 52% | Speed: 0.0/11.6 km/h | Distance: 12.6m | Moving: True
+19:17:34.154: FOLLOWING: 12.8m - Target speed: 11.9 km/h
+19:17:34.158: Control: Throttle: 56% | Speed: 0.0/11.9 km/h | Distance: 12.8m | Moving: True
+19:17:34.259: FOLLOWING: 13.3m - Target speed: 12.5 km/h
+19:17:34.265: Control: Throttle: 60% | Speed: 0.0/12.5 km/h | Distance: 13.3m | Moving: True
+19:17:34.366: FOLLOWING: 13.5m - Target speed: 12.8 km/h
+19:17:34.372: Control: Throttle: 64% | Speed: 0.0/12.8 km/h | Distance: 13.5m | Moving: True
+19:17:34.472: FOLLOWING: 13.7m - Target speed: 13.1 km/h
+19:17:34.476: Control: Throttle: 68% | Speed: 0.0/13.1 km/h | Distance: 13.7m | Moving: True
+19:17:34.577: FOLLOWING: 14.0m - Target speed: 13.6 km/h
+19:17:34.583: Control: Throttle: 72% | Speed: 0.0/13.6 km/h | Distance: 14.0m | Moving: True
+19:17:34.684: FOLLOWING: 14.2m - Target speed: 13.9 km/h
+19:17:34.690: Control: Throttle: 76% | Speed: 0.0/13.9 km/h | Distance: 14.2m | Moving: True
+19:17:34.790: FOLLOWING: 14.4m - Target speed: 14.1 km/h
+19:17:34.795: Control: Throttle: 80% | Speed: 0.0/14.1 km/h | Distance: 14.4m | Moving: True
+19:17:34.896: FOLLOWING: 14.8m - Target speed: 14.7 km/h
+19:17:34.902: Control: Throttle: 84% | Speed: 0.0/14.7 km/h | Distance: 14.8m | Moving: True
+19:17:35.002: FOLLOWING: 14.9m - Target speed: 14.8 km/h
+19:17:35.008: Control: Throttle: 88% | Speed: 0.0/14.8 km/h | Distance: 14.9m | Moving: True
+19:17:35.109: FOLLOWING: 15.1m - Target speed: 15.1 km/h
+19:17:35.114: Control: Throttle: 92% | Speed: 0.0/15.1 km/h | Distance: 15.1m | Moving: True
+19:17:35.215: FOLLOWING: 15.3m - Target speed: 15.3 km/h
+19:17:35.221: Control: Throttle: 96% | Speed: 0.0/15.3 km/h | Distance: 15.3m | Moving: True
+19:17:35.321: FOLLOWING: 15.4m - Target speed: 15.4 km/h
+19:17:35.327: Control: Throttle: 100% | Speed: 0.0/15.4 km/h | Distance: 15.4m | Moving: True
+19:17:35.428: FOLLOWING: 15.5m - Target speed: 15.5 km/h
+19:17:35.433: Control: Throttle: 100% | Speed: 0.0/15.5 km/h | Distance: 15.5m | Moving: True
+19:17:35.534: FOLLOWING: 15.7m - Target speed: 15.7 km/h
+19:17:35.539: Control: Throttle: 100% | Speed: 0.0/15.7 km/h | Distance: 15.7m | Moving: True
+19:17:35.640: FOLLOWING: 15.7m - Target speed: 15.7 km/h
+19:17:35.645: Control: Throttle: 100% | Speed: 0.0/15.7 km/h | Distance: 15.7m | Moving: True
+19:17:35.746: FOLLOWING: 15.7m - Target speed: 15.7 km/h
+19:17:35.752: Control: Throttle: 100% | Speed: 0.0/15.7 km/h | Distance: 15.7m | Moving: True
+19:17:35.853: FOLLOWING: 15.9m - Target speed: 15.9 km/h
+19:17:35.858: Control: Throttle: 100% | Speed: 0.0/15.9 km/h | Distance: 15.9m | Moving: True
+19:17:35.959: FOLLOWING: 15.9m - Target speed: 15.9 km/h
+19:17:35.963: Control: Throttle: 100% | Speed: 0.0/15.9 km/h | Distance: 15.9m | Moving: True
+19:17:36.064: FOLLOWING: 16.0m - Target speed: 16.0 km/h
+19:17:36.069: Control: Throttle: 100% | Speed: 0.0/16.0 km/h | Distance: 16.0m | Moving: True
+19:17:36.170: FOLLOWING: 16.1m - Target speed: 16.1 km/h
+19:17:36.175: Control: Throttle: 100% | Speed: 0.0/16.1 km/h | Distance: 16.1m | Moving: True
+19:17:36.276: FOLLOWING: 15.9m - Target speed: 15.9 km/h
+19:17:36.281: Control: Throttle: 100% | Speed: 0.0/15.9 km/h | Distance: 15.9m | Moving: True
+19:17:36.381: FOLLOWING: 15.8m - Target speed: 15.8 km/h
+19:17:36.387: Control: Throttle: 100% | Speed: 0.0/15.8 km/h | Distance: 15.8m | Moving: True
+19:17:36.488: FOLLOWING: 15.8m - Target speed: 15.8 km/h
+19:17:36.493: Control: Throttle: 100% | Speed: 0.0/15.8 km/h | Distance: 15.8m | Moving: True
+19:17:36.594: FOLLOWING: 15.7m - Target speed: 15.7 km/h
+19:17:36.598: Control: Throttle: 100% | Speed: 0.0/15.7 km/h | Distance: 15.7m | Moving: True
+19:17:36.699: FOLLOWING: 15.6m - Target speed: 15.6 km/h
+19:17:36.705: Control: Throttle: 100% | Speed: 0.0/15.6 km/h | Distance: 15.6m | Moving: True
+19:17:36.805: FOLLOWING: 15.5m - Target speed: 15.5 km/h
+19:17:36.811: Control: Throttle: 100% | Speed: 0.0/15.5 km/h | Distance: 15.5m | Moving: True
+19:17:36.912: FOLLOWING: 15.3m - Target speed: 15.3 km/h
+19:17:36.916: Control: Throttle: 100% | Speed: 0.0/15.3 km/h | Distance: 15.3m | Moving: True
+19:17:37.017: FOLLOWING: 15.2m - Target speed: 15.2 km/h
+19:17:37.023: Control: Throttle: 100% | Speed: 0.0/15.2 km/h | Distance: 15.2m | Moving: True
+19:17:37.123: FOLLOWING: 15.1m - Target speed: 15.1 km/h
+19:17:37.129: Control: Throttle: 100% | Speed: 0.0/15.1 km/h | Distance: 15.1m | Moving: True
+19:17:37.230: FOLLOWING: 14.9m - Target speed: 14.9 km/h
+19:17:37.234: Control: Throttle: 100% | Speed: 0.0/14.9 km/h | Distance: 14.9m | Moving: True
+19:17:37.335: FOLLOWING: 14.8m - Target speed: 14.7 km/h
+19:17:37.339: Control: Throttle: 100% | Speed: 0.0/14.7 km/h | Distance: 14.8m | Moving: True
+19:17:37.440: FOLLOWING: 14.7m - Target speed: 14.5 km/h
+19:17:37.446: Control: Throttle: 100% | Speed: 0.0/14.5 km/h | Distance: 14.7m | Moving: True
+19:17:37.547: FOLLOWING: 14.0m - Target speed: 13.6 km/h
+19:17:37.551: Control: Throttle: 100% | Speed: 0.0/13.6 km/h | Distance: 14.0m | Moving: True
+19:17:37.652: FOLLOWING: 13.9m - Target speed: 13.4 km/h
+19:17:37.658: Control: Throttle: 100% | Speed: 0.0/13.4 km/h | Distance: 13.9m | Moving: True
+19:17:37.759: FOLLOWING: 13.7m - Target speed: 13.2 km/h
+19:17:37.764: Control: Throttle: 100% | Speed: 0.0/13.2 km/h | Distance: 13.7m | Moving: True
+19:17:37.865: FOLLOWING: 13.6m - Target speed: 12.9 km/h
+19:17:37.870: Control: Throttle: 100% | Speed: 0.0/12.9 km/h | Distance: 13.6m | Moving: True
+19:17:37.970: FOLLOWING: 13.4m - Target speed: 12.7 km/h
+19:17:37.976: Control: Throttle: 100% | Speed: 0.0/12.7 km/h | Distance: 13.4m | Moving: True
+19:17:38.077: FOLLOWING: 13.2m - Target speed: 12.5 km/h
+19:17:38.083: Control: Throttle: 100% | Speed: 0.0/12.5 km/h | Distance: 13.0m | Moving: True
+19:17:38.183: FOLLOWING: 12.8m - Target speed: 11.9 km/h
+19:17:38.187: Control: Throttle: 100% | Speed: 0.0/11.9 km/h | Distance: 12.8m | Moving: True
+19:17:38.288: FOLLOWING: 12.7m - Target speed: 11.7 km/h
+19:17:38.294: Control: Throttle: 100% | Speed: 0.0/11.7 km/h | Distance: 12.7m | Moving: True
+19:17:38.394: FOLLOWING: 12.5m - Target speed: 11.4 km/h
+19:17:38.400: Control: Throttle: 100% | Speed: 0.0/11.4 km/h | Distance: 12.5m | Moving: True
+19:17:38.501: FOLLOWING: 12.3m - Target speed: 11.2 km/h
+19:17:38.506: Control: Throttle: 100% | Speed: 0.0/11.2 km/h | Distance: 12.3m | Moving: True
+19:17:38.606: FOLLOWING: 12.2m - Target speed: 11.0 km/h
+19:17:38.612: Control: Throttle: 100% | Speed: 0.0/11.0 km/h | Distance: 12.2m | Moving: True
+19:17:38.713: FOLLOWING: 11.9m - Target speed: 10.5 km/h
+19:17:38.718: Control: Throttle: 100% | Speed: 0.0/10.5 km/h | Distance: 11.9m | Moving: True
+19:17:38.819: FOLLOWING: 11.7m - Target speed: 10.3 km/h
+19:17:38.824: Control: Throttle: 100% | Speed: 0.0/10.3 km/h | Distance: 11.7m | Moving: True
+19:17:38.924: FOLLOWING: 11.6m - Target speed: 10.1 km/h
+19:17:38.931: Control: Throttle: 100% | Speed: 0.0/10.1 km/h | Distance: 11.6m | Moving: True
+19:17:39.031: FOLLOWING: 11.4m - Target speed: 9.9 km/h
+19:17:39.037: Control: Throttle: 100% | Speed: 0.0/9.9 km/h | Distance: 11.4m | Moving: True
+19:17:39.138: FOLLOWING: 11.3m - Target speed: 9.7 km/h
+19:17:39.142: Control: Throttle: 100% | Speed: 0.0/9.7 km/h | Distance: 11.3m | Moving: True
+19:17:39.242: FOLLOWING: 11.1m - Target speed: 9.4 km/h
+19:17:39.250: Control: Throttle: 100% | Speed: 0.0/9.4 km/h | Distance: 11.1m | Moving: True
+19:17:39.351: FOLLOWING: 10.9m - Target speed: 9.1 km/h
+19:17:39.356: Control: Throttle: 100% | Speed: 0.0/9.1 km/h | Distance: 10.9m | Moving: True
+19:17:39.458: FOLLOWING: 10.8m - Target speed: 8.9 km/h
+19:17:39.465: Control: Throttle: 100% | Speed: 0.0/8.9 km/h | Distance: 10.8m | Moving: True
+19:17:39.566: FOLLOWING: 10.8m - Target speed: 9.0 km/h
+19:17:39.572: Control: Throttle: 100% | Speed: 0.0/9.0 km/h | Distance: 10.8m | Moving: True
+19:17:39.672: FOLLOWING: 10.7m - Target speed: 8.8 km/h
+19:17:39.678: Control: Throttle: 100% | Speed: 0.0/8.8 km/h | Distance: 10.7m | Moving: True
+19:17:39.778: FOLLOWING: 10.6m - Target speed: 8.7 km/h
+19:17:39.784: Control: Throttle: 100% | Speed: 0.0/8.7 km/h | Distance: 10.6m | Moving: True
+19:17:39.885: FOLLOWING: 10.3m - Target speed: 8.3 km/h
+19:17:39.891: Control: Throttle: 100% | Speed: 0.0/8.3 km/h | Distance: 10.3m | Moving: True
+19:17:39.991: FOLLOWING: 10.2m - Target speed: 8.1 km/h
+19:17:39.997: Control: Throttle: 100% | Speed: 0.0/8.1 km/h | Distance: 10.2m | Moving: True
+19:17:40.098: FOLLOWING: 10.0m - Target speed: 7.9 km/h
+19:17:40.104: Control: Throttle: 100% | Speed: 0.0/7.9 km/h | Distance: 10.0m | Moving: True
+19:17:40.205: FOLLOWING: 9.9m - Target speed: 7.7 km/h
+19:17:40.209: Control: Throttle: 100% | Speed: 0.0/7.7 km/h | Distance: 9.9m | Moving: True
+19:17:40.310: FOLLOWING: 9.8m - Target speed: 7.5 km/h
+19:17:40.316: Control: Throttle: 100% | Speed: 0.0/7.5 km/h | Distance: 9.8m | Moving: True
+19:17:40.417: FOLLOWING: 9.6m - Target speed: 7.3 km/h
+19:17:40.423: Control: Throttle: 100% | Speed: 0.0/7.3 km/h | Distance: 9.5m | Moving: True
+19:17:40.523: FOLLOWING: 9.3m - Target speed: 6.9 km/h
+19:17:40.528: Control: Throttle: 100% | Speed: 0.0/6.9 km/h | Distance: 9.3m | Moving: True
+19:17:40.629: FOLLOWING: 9.2m - Target speed: 6.7 km/h
+19:17:40.635: Control: Throttle: 100% | Speed: 0.0/6.7 km/h | Distance: 9.2m | Moving: True
+19:17:40.735: FOLLOWING: 9.0m - Target speed: 6.5 km/h
+19:17:40.741: Control: Throttle: 100% | Speed: 0.0/6.5 km/h | Distance: 9.0m | Moving: True
+19:17:40.842: FOLLOWING: 8.9m - Target speed: 6.2 km/h
+19:17:40.846: Control: Throttle: 100% | Speed: 0.0/6.2 km/h | Distance: 8.9m | Moving: True
+19:17:40.947: FOLLOWING: 8.7m - Target speed: 6.0 km/h
+19:17:40.953: Control: Throttle: 100% | Speed: 0.0/6.0 km/h | Distance: 8.7m | Moving: True
+19:17:41.053: FOLLOWING: 8.6m - Target speed: 5.8 km/h
+19:17:41.059: Control: Brake: 6% | Speed: 12.9/5.8 km/h | Distance: 8.6m | Moving: True
+19:17:41.160: FOLLOWING: 8.4m - Target speed: 5.6 km/h
+19:17:41.164: Control: Brake: 12% | Speed: 12.9/5.6 km/h | Distance: 8.4m | Moving: True
+19:17:41.265: FOLLOWING: 8.2m - Target speed: 5.3 km/h
+19:17:41.269: Control: Brake: 18% | Speed: 12.9/5.3 km/h | Distance: 8.2m | Moving: True
+19:17:41.370: FOLLOWING: 8.1m - Target speed: 5.1 km/h
+19:17:41.375: Control: Brake: 24% | Speed: 12.9/5.1 km/h | Distance: 8.1m | Moving: True
+19:17:41.476: FOLLOWING: 8.1m - Target speed: 5.1 km/h
+19:17:41.480: Control: Brake: 30% | Speed: 12.9/5.1 km/h | Distance: 8.1m | Moving: True
+19:17:41.581: EMERGENCY BRAKE: 7.9m < 4m - Target speed: 0 km/h
+19:17:41.587: Control: Brake: 36% | Speed: 12.9/0.0 km/h | Distance: 7.9m | Moving: True
+19:17:41.687: EMERGENCY BRAKE: 7.7m < 4m - Target speed: 0 km/h
+19:17:41.693: Control: Brake: 42% | Speed: 12.9/0.0 km/h | Distance: 7.7m | Moving: True
+19:17:41.794: EMERGENCY BRAKE: 7.5m < 4m - Target speed: 0 km/h
+19:17:41.798: Control: Brake: 48% | Speed: 12.9/0.0 km/h | Distance: 7.5m | Moving: True
+19:17:41.899: EMERGENCY BRAKE: 7.3m < 4m - Target speed: 0 km/h
+19:17:41.905: Control: Brake: 54% | Speed: 12.9/0.0 km/h | Distance: 7.3m | Moving: True
+19:17:42.005: EMERGENCY BRAKE: 7.0m < 4m - Target speed: 0 km/h
+19:17:42.011: Control: Brake: 60% | Speed: 12.9/0.0 km/h | Distance: 7.0m | Moving: True
+19:17:42.112: EMERGENCY BRAKE: 6.8m < 4m - Target speed: 0 km/h
+19:17:42.116: Control: Brake: 66% | Speed: 12.9/0.0 km/h | Distance: 6.8m | Moving: True
+19:17:42.216: EMERGENCY BRAKE: 6.6m < 4m - Target speed: 0 km/h
+19:17:42.222: Control: Brake: 72% | Speed: 18.6/0.0 km/h | Distance: 6.6m | Moving: True
+19:17:42.323: EMERGENCY BRAKE: 6.4m < 4m - Target speed: 0 km/h
+19:17:42.329: Control: Brake: 78% | Speed: 18.6/0.0 km/h | Distance: 6.4m | Moving: True
+19:17:42.430: EMERGENCY BRAKE: 6.2m < 4m - Target speed: 0 km/h
+19:17:42.434: Control: Brake: 84% | Speed: 18.6/0.0 km/h | Distance: 6.2m | Moving: True
+19:17:42.534: EMERGENCY BRAKE: 6.0m < 4m - Target speed: 0 km/h
+19:17:42.539: Control: Brake: 90% | Speed: 18.6/0.0 km/h | Distance: 6.0m | Moving: True
+19:17:42.639: EMERGENCY BRAKE: 5.8m < 4m - Target speed: 0 km/h
+19:17:42.645: Control: Brake: 96% | Speed: 18.6/0.0 km/h | Distance: 5.8m | Moving: True
+19:17:42.746: EMERGENCY BRAKE: 5.6m < 4m - Target speed: 0 km/h
+19:17:42.751: Control: Brake: 100% | Speed: 18.6/0.0 km/h | Distance: 5.6m | Moving: True
+19:17:42.851: EMERGENCY BRAKE: 5.7m < 4m - Target speed: 0 km/h
+19:17:42.858: Control: Brake: 100% | Speed: 18.6/0.0 km/h | Distance: 5.7m | Moving: True
+19:17:42.959: EMERGENCY BRAKE: 5.6m < 4m - Target speed: 0 km/h
+19:17:42.964: Control: Brake: 100% | Speed: 18.6/0.0 km/h | Distance: 5.6m | Moving: True
+19:17:43.065: EMERGENCY BRAKE: 5.4m < 4m - Target speed: 0 km/h
+19:17:43.069: Control: Brake: 100% | Speed: 18.6/0.0 km/h | Distance: 5.4m | Moving: True
+19:17:43.170: EMERGENCY BRAKE: 5.3m < 4m - Target speed: 0 km/h
+19:17:43.176: Control: Brake: 100% | Speed: 18.6/0.0 km/h | Distance: 5.3m | Moving: True
+19:17:43.276: EMERGENCY BRAKE: 5.2m < 4m - Target speed: 0 km/h
+19:17:43.282: Control: Brake: 100% | Speed: 18.6/0.0 km/h | Distance: 5.2m | Moving: True
+19:17:43.383: EMERGENCY BRAKE: 5.1m < 4m - Target speed: 0 km/h
+19:17:43.387: Control: Brake: 100% | Speed: 24.4/0.0 km/h | Distance: 5.1m | Moving: True
+19:17:43.487: EMERGENCY BRAKE: 5.0m < 4m - Target speed: 0 km/h
+19:17:43.493: Control: Brake: 100% | Speed: 24.4/0.0 km/h | Distance: 5.0m | Moving: True
+19:17:43.594: EMERGENCY BRAKE: 4.9m < 4m - Target speed: 0 km/h
+19:17:43.600: Control: Brake: 100% | Speed: 24.4/0.0 km/h | Distance: 4.9m | Moving: True
+19:17:43.700: EMERGENCY BRAKE: 4.7m < 4m - Target speed: 0 km/h
+19:17:43.705: Control: Brake: 100% | Speed: 24.4/0.0 km/h | Distance: 4.7m | Moving: True
+19:17:43.805: EMERGENCY BRAKE: 4.7m < 4m - Target speed: 0 km/h
+19:17:43.810: Control: Brake: 100% | Speed: 24.4/0.0 km/h | Distance: 4.7m | Moving: True
+19:17:43.911: EMERGENCY BRAKE: 4.5m < 4m - Target speed: 0 km/h
+19:17:43.917: Control: Brake: 100% | Speed: 24.4/0.0 km/h | Distance: 4.5m | Moving: True
+19:17:44.018: EMERGENCY BRAKE: 4.5m < 4m - Target speed: 0 km/h
+19:17:44.022: Control: Brake: 100% | Speed: 24.4/0.0 km/h | Distance: 4.5m | Moving: True
+19:17:44.123: EMERGENCY BRAKE: 4.5m < 4m - Target speed: 0 km/h
+19:17:44.129: Control: Brake: 100% | Speed: 24.4/0.0 km/h | Distance: 4.5m | Moving: True
+19:17:44.230: EMERGENCY BRAKE: 4.5m < 4m - Target speed: 0 km/h
+19:17:44.236: Control: Brake: 100% | Speed: 24.4/0.0 km/h | Distance: 4.5m | Moving: True
+19:17:44.336: EMERGENCY BRAKE: 4.5m < 4m - Target speed: 0 km/h
+19:17:44.341: Control: Brake: 100% | Speed: 24.4/0.0 km/h | Distance: 4.5m | Moving: True
+19:17:44.442: EMERGENCY BRAKE: 4.5m < 4m - Target speed: 0 km/h
+19:17:44.448: Control: Brake: 100% | Speed: 24.4/0.0 km/h | Distance: 4.5m | Moving: True
+19:17:44.549: EMERGENCY BRAKE: 4.5m < 4m - Target speed: 0 km/h
+19:17:44.554: Control: Brake: 100% | Speed: 26.1/0.0 km/h | Distance: 4.5m | Moving: True
+19:17:44.655: EMERGENCY BRAKE: 4.5m < 4m - Target speed: 0 km/h
+19:17:44.661: Control: Brake: 100% | Speed: 26.1/0.0 km/h | Distance: 4.5m | Moving: True
+19:17:44.762: EMERGENCY BRAKE: 4.5m < 4m - Target speed: 0 km/h
+19:17:44.768: Control: Brake: 100% | Speed: 26.1/0.0 km/h | Distance: 4.5m | Moving: True
+19:17:44.869: EMERGENCY BRAKE: 4.5m < 4m - Target speed: 0 km/h
+19:17:44.874: Control: Brake: 100% | Speed: 26.1/0.0 km/h | Distance: 4.5m | Moving: True
+19:17:44.974: EMERGENCY BRAKE: 4.5m < 4m - Target speed: 0 km/h
+19:17:44.980: Control: Brake: 100% | Speed: 26.1/0.0 km/h | Distance: 4.5m | Moving: True
+19:17:45.081: EMERGENCY BRAKE: 4.5m < 4m - Target speed: 0 km/h
+19:17:45.087: Control: Brake: 100% | Speed: 26.1/0.0 km/h | Distance: 4.5m | Moving: True
+19:17:45.188: EMERGENCY BRAKE: 4.5m < 4m - Target speed: 0 km/h
+19:17:45.192: Control: Brake: 100% | Speed: 26.1/0.0 km/h | Distance: 4.5m | Moving: True
+19:17:45.292: EMERGENCY BRAKE: 4.5m < 4m - Target speed: 0 km/h
+19:17:45.298: Control: Brake: 100% | Speed: 26.1/0.0 km/h | Distance: 4.5m | Moving: True
+19:17:45.399: EMERGENCY BRAKE: 4.5m < 4m - Target speed: 0 km/h
+19:17:45.404: Control: Brake: 100% | Speed: 26.1/0.0 km/h | Distance: 4.5m | Moving: True
+19:17:45.505: WAITING: Target not confirmed moving - Speed = 0
+19:17:45.509: Control: Brake: 100% | Speed: 26.1/0.0 km/h | Distance: infm | Moving: False
+19:17:45.609: WAITING: Target not confirmed moving - Speed = 0
+19:17:45.615: Control: Brake: 100% | Speed: 26.1/0.0 km/h | Distance: infm | Moving: False
+19:17:45.716: WAITING: Target not confirmed moving - Speed = 0
+19:17:45.722: Control: Brake: 100% | Speed: 26.1/0.0 km/h | Distance: infm | Moving: False
+19:17:45.822: WAITING: Target not confirmed moving - Speed = 0
+19:17:45.827: Control: Brake: 100% | Speed: 26.8/0.0 km/h | Distance: infm | Moving: False
+19:17:45.928: WAITING: Target not confirmed moving - Speed = 0
+19:17:45.934: Control: Brake: 100% | Speed: 26.8/0.0 km/h | Distance: infm | Moving: False
+19:17:46.034: WAITING: Target not confirmed moving - Speed = 0
+19:17:46.040: Control: Brake: 100% | Speed: 26.8/0.0 km/h | Distance: infm | Moving: False
+19:17:46.141: WAITING: Target not confirmed moving - Speed = 0
+19:17:46.146: Control: Brake: 100% | Speed: 26.8/0.0 km/h | Distance: infm | Moving: False
+19:17:46.247: WAITING: Target not confirmed moving - Speed = 0
+19:17:46.253: Control: Brake: 100% | Speed: 26.8/0.0 km/h | Distance: infm | Moving: False
+19:17:46.353: WAITING: Target not confirmed moving - Speed = 0
+19:17:46.359: Control: Brake: 100% | Speed: 26.8/0.0 km/h | Distance: infm | Moving: False
+19:17:46.460: WAITING: Target not confirmed moving - Speed = 0
+19:17:46.465: Control: Brake: 100% | Speed: 26.8/0.0 km/h | Distance: infm | Moving: False
+19:17:46.566: WAITING: Target not confirmed moving - Speed = 0
+19:17:46.572: Control: Brake: 100% | Speed: 26.8/0.0 km/h | Distance: infm | Moving: False
+19:17:46.673: WAITING: Target not confirmed moving - Speed = 0
+19:17:46.678: Control: Brake: 100% | Speed: 26.8/0.0 km/h | Distance: infm | Moving: False
+19:17:46.779: WAITING: Target not confirmed moving - Speed = 0
+19:17:46.785: Control: Brake: 100% | Speed: 26.8/0.0 km/h | Distance: infm | Moving: False
+19:17:46.886: WAITING: Target not confirmed moving - Speed = 0
+19:17:46.891: Control: Brake: 100% | Speed: 26.8/0.0 km/h | Distance: infm | Moving: False
+19:17:46.992: WAITING: Target not confirmed moving - Speed = 0
+19:17:46.997: Control: Brake: 100% | Speed: 21.3/0.0 km/h | Distance: infm | Moving: False
+19:17:47.097: WAITING: Target not confirmed moving - Speed = 0
+19:17:47.103: Control: Brake: 100% | Speed: 21.3/0.0 km/h | Distance: infm | Moving: False
+19:17:47.204: WAITING: Target not confirmed moving - Speed = 0
+19:17:47.210: Control: Brake: 100% | Speed: 21.3/0.0 km/h | Distance: infm | Moving: False
+19:17:47.311: WAITING: Target not confirmed moving - Speed = 0
+19:17:47.315: Control: Brake: 100% | Speed: 21.3/0.0 km/h | Distance: infm | Moving: False
+19:17:47.416: WAITING: Target not confirmed moving - Speed = 0
+19:17:47.421: Control: Brake: 100% | Speed: 21.3/0.0 km/h | Distance: infm | Moving: False
+19:17:47.522: WAITING: Target not confirmed moving - Speed = 0
+19:17:47.528: Control: Brake: 100% | Speed: 21.3/0.0 km/h | Distance: infm | Moving: False
+19:17:47.629: WAITING: Target not confirmed moving - Speed = 0
+19:17:47.633: Control: Brake: 100% | Speed: 21.3/0.0 km/h | Distance: infm | Moving: False
+19:17:47.734: WAITING: Target not confirmed moving - Speed = 0
+19:17:47.738: Control: Brake: 100% | Speed: 21.3/0.0 km/h | Distance: infm | Moving: False
+19:17:47.839: WAITING: Target not confirmed moving - Speed = 0
+19:17:47.845: Control: Brake: 100% | Speed: 21.3/0.0 km/h | Distance: infm | Moving: False
+19:17:47.945: WAITING: Target not confirmed moving - Speed = 0
+19:17:47.950: Control: Brake: 100% | Speed: 21.3/0.0 km/h | Distance: infm | Moving: False
+19:17:48.050: WAITING: Target not confirmed moving - Speed = 0
+19:17:48.056: Control: Brake: 100% | Speed: 21.3/0.0 km/h | Distance: infm | Moving: False
+19:17:48.157: WAITING: Target not confirmed moving - Speed = 0
+19:17:48.162: Control: Brake: 92% | Speed: 16.1/0.0 km/h | Distance: infm | Moving: False
+19:17:48.264: WAITING: Target not confirmed moving - Speed = 0
+19:17:48.269: Control: Brake: 98% | Speed: 16.1/0.0 km/h | Distance: infm | Moving: False
+19:17:48.369: WAITING: Target not confirmed moving - Speed = 0
+19:17:48.375: Control: Brake: 100% | Speed: 16.1/0.0 km/h | Distance: infm | Moving: False
+19:17:48.476: WAITING: Target not confirmed moving - Speed = 0
+19:17:48.482: Control: Brake: 100% | Speed: 16.1/0.0 km/h | Distance: infm | Moving: False
+19:17:48.583: WAITING: Target not confirmed moving - Speed = 0
+19:17:48.587: Control: Brake: 100% | Speed: 16.1/0.0 km/h | Distance: infm | Moving: False
+19:17:48.687: WAITING: Target not confirmed moving - Speed = 0
+19:17:48.693: Control: Brake: 100% | Speed: 16.1/0.0 km/h | Distance: infm | Moving: False
+19:17:48.794: WAITING: Target not confirmed moving - Speed = 0
+19:17:48.800: Control: Brake: 100% | Speed: 16.1/0.0 km/h | Distance: infm | Moving: False
+19:17:48.901: WAITING: Target not confirmed moving - Speed = 0
+19:17:48.906: Control: Brake: 100% | Speed: 16.1/0.0 km/h | Distance: infm | Moving: False
+19:17:49.006: WAITING: Target not confirmed moving - Speed = 0
+19:17:49.012: Control: Brake: 100% | Speed: 16.1/0.0 km/h | Distance: infm | Moving: False
+19:17:49.113: WAITING: Target not confirmed moving - Speed = 0
+19:17:49.119: Control: Brake: 100% | Speed: 16.1/0.0 km/h | Distance: infm | Moving: False
+19:17:49.219: WAITING: Target not confirmed moving - Speed = 0
+19:17:49.225: Control: Brake: 100% | Speed: 16.1/0.0 km/h | Distance: infm | Moving: False
+19:17:49.326: WAITING: Target not confirmed moving - Speed = 0
+19:17:49.332: Control: Brake: 92% | Speed: 11.2/0.0 km/h | Distance: infm | Moving: False
+19:17:49.433: WAITING: Target not confirmed moving - Speed = 0
+19:17:49.438: Control: Brake: 98% | Speed: 11.2/0.0 km/h | Distance: infm | Moving: False
+19:17:49.538: WAITING: Target not confirmed moving - Speed = 0
+19:17:49.544: Control: Brake: 100% | Speed: 11.2/0.0 km/h | Distance: infm | Moving: False
+19:17:49.645: WAITING: Target not confirmed moving - Speed = 0
+19:17:49.651: Control: Brake: 100% | Speed: 11.2/0.0 km/h | Distance: infm | Moving: False
+19:17:49.751: WAITING: Target not confirmed moving - Speed = 0
+19:17:49.756: Control: Brake: 100% | Speed: 11.2/0.0 km/h | Distance: infm | Moving: False
+19:17:49.857: WAITING: Target not confirmed moving - Speed = 0
+19:17:49.865: Control: Brake: 100% | Speed: 11.2/0.0 km/h | Distance: infm | Moving: False
+19:17:49.967: WAITING: Target not confirmed moving - Speed = 0
+19:17:49.972: Control: Brake: 100% | Speed: 11.2/0.0 km/h | Distance: infm | Moving: False
+19:17:50.073: WAITING: Target not confirmed moving - Speed = 0
+19:17:50.079: Control: Brake: 100% | Speed: 11.2/0.0 km/h | Distance: infm | Moving: False
+19:17:50.179: WAITING: Target not confirmed moving - Speed = 0
+19:17:50.185: Control: Brake: 100% | Speed: 11.2/0.0 km/h | Distance: infm | Moving: False
+19:17:50.286: WAITING: Target not confirmed moving - Speed = 0
+19:17:50.291: Control: Brake: 100% | Speed: 11.2/0.0 km/h | Distance: infm | Moving: False
+19:17:50.392: WAITING: Target not confirmed moving - Speed = 0
+19:17:50.398: Control: Brake: 100% | Speed: 11.2/0.0 km/h | Distance: infm | Moving: False
+19:17:50.498: WAITING: Target not confirmed moving - Speed = 0
+19:17:50.504: Control: Brake: 92% | Speed: 4.1/0.0 km/h | Distance: infm | Moving: False
+19:17:50.604: WAITING: Target not confirmed moving - Speed = 0
+19:17:50.610: Control: Brake: 98% | Speed: 4.1/0.0 km/h | Distance: infm | Moving: False
+19:17:50.711: WAITING: Target not confirmed moving - Speed = 0
+19:17:50.716: Control: Brake: 100% | Speed: 4.1/0.0 km/h | Distance: infm | Moving: False
+19:17:50.817: WAITING: Target not confirmed moving - Speed = 0
+19:17:50.823: Control: Brake: 100% | Speed: 4.1/0.0 km/h | Distance: infm | Moving: False
+19:17:50.924: WAITING: Target not confirmed moving - Speed = 0
+19:17:50.929: Control: Brake: 100% | Speed: 4.1/0.0 km/h | Distance: infm | Moving: False
+19:17:51.030: WAITING: Target not confirmed moving - Speed = 0
+19:17:51.036: Control: Brake: 100% | Speed: 4.1/0.0 km/h | Distance: infm | Moving: False
+19:17:51.136: WAITING: Target not confirmed moving - Speed = 0
+19:17:51.142: Control: Brake: 100% | Speed: 4.1/0.0 km/h | Distance: infm | Moving: False
+19:17:51.243: WAITING: Target not confirmed moving - Speed = 0
+19:17:51.249: Control: Brake: 100% | Speed: 4.1/0.0 km/h | Distance: infm | Moving: False
+19:17:51.350: WAITING: Target not confirmed moving - Speed = 0
+19:17:51.355: Control: Brake: 100% | Speed: 4.1/0.0 km/h | Distance: infm | Moving: False
+19:17:51.456: WAITING: Target not confirmed moving - Speed = 0
+19:17:51.461: Control: Brake: 100% | Speed: 4.1/0.0 km/h | Distance: infm | Moving: False
+19:17:51.562: WAITING: Target not confirmed moving - Speed = 0
+19:17:51.568: Control: Brake: 100% | Speed: 4.1/0.0 km/h | Distance: infm | Moving: False
+19:17:51.669: WAITING: Target not confirmed moving - Speed = 0
+19:17:51.674: Control: Brake: 92% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:51.775: WAITING: Target not confirmed moving - Speed = 0
+19:17:51.780: Control: Brake: 98% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:51.881: WAITING: Target not confirmed moving - Speed = 0
+19:17:51.887: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:51.987: WAITING: Target not confirmed moving - Speed = 0
+19:17:51.993: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:52.093: WAITING: Target not confirmed moving - Speed = 0
+19:17:52.099: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:52.199: WAITING: Target not confirmed moving - Speed = 0
+19:17:52.205: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:52.306: WAITING: Target not confirmed moving - Speed = 0
+19:17:52.311: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:52.412: WAITING: Target not confirmed moving - Speed = 0
+19:17:52.418: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:52.519: WAITING: Target not confirmed moving - Speed = 0
+19:17:52.525: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:52.625: WAITING: Target not confirmed moving - Speed = 0
+19:17:52.631: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:52.732: WAITING: Target not confirmed moving - Speed = 0
+19:17:52.738: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:52.838: WAITING: Target not confirmed moving - Speed = 0
+19:17:52.844: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:52.944: WAITING: Target not confirmed moving - Speed = 0
+19:17:52.950: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:53.051: WAITING: Target not confirmed moving - Speed = 0
+19:17:53.056: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:53.157: WAITING: Target not confirmed moving - Speed = 0
+19:17:53.163: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:53.263: WAITING: Target not confirmed moving - Speed = 0
+19:17:53.269: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:53.370: WAITING: Target not confirmed moving - Speed = 0
+19:17:53.375: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:53.476: WAITING: Target not confirmed moving - Speed = 0
+19:17:53.481: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:53.582: WAITING: Target not confirmed moving - Speed = 0
+19:17:53.587: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:53.688: WAITING: Target not confirmed moving - Speed = 0
+19:17:53.694: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:53.794: WAITING: Target not confirmed moving - Speed = 0
+19:17:53.800: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:53.901: WAITING: Target not confirmed moving - Speed = 0
+19:17:53.907: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:54.007: WAITING: Target not confirmed moving - Speed = 0
+19:17:54.013: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:54.113: WAITING: Target not confirmed moving - Speed = 0
+19:17:54.119: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:54.220: WAITING: Target not confirmed moving - Speed = 0
+19:17:54.225: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:54.326: WAITING: Target not confirmed moving - Speed = 0
+19:17:54.332: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:54.433: WAITING: Target not confirmed moving - Speed = 0
+19:17:54.437: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:54.538: WAITING: Target not confirmed moving - Speed = 0
+19:17:54.542: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:54.643: WAITING: Target not confirmed moving - Speed = 0
+19:17:54.648: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:54.749: WAITING: Target not confirmed moving - Speed = 0
+19:17:54.754: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:54.855: WAITING: Target not confirmed moving - Speed = 0
+19:17:54.861: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:54.961: WAITING: Target not confirmed moving - Speed = 0
+19:17:54.967: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:55.068: WAITING: Target not confirmed moving - Speed = 0
+19:17:55.074: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:55.175: WAITING: Target not confirmed moving - Speed = 0
+19:17:55.180: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:55.281: WAITING: Target not confirmed moving - Speed = 0
+19:17:55.287: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:55.387: WAITING: Target not confirmed moving - Speed = 0
+19:17:55.393: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:55.494: WAITING: Target not confirmed moving - Speed = 0
+19:17:55.500: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:55.600: WAITING: Target not confirmed moving - Speed = 0
+19:17:55.606: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:55.706: WAITING: Target not confirmed moving - Speed = 0
+19:17:55.712: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:55.813: WAITING: Target not confirmed moving - Speed = 0
+19:17:55.819: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:55.919: WAITING: Target not confirmed moving - Speed = 0
+19:17:55.924: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:56.024: WAITING: Target not confirmed moving - Speed = 0
+19:17:56.030: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:56.131: WAITING: Target not confirmed moving - Speed = 0
+19:17:56.136: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:56.237: WAITING: Target not confirmed moving - Speed = 0
+19:17:56.242: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:56.342: WAITING: Target not confirmed moving - Speed = 0
+19:17:56.348: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:56.449: WAITING: Target not confirmed moving - Speed = 0
+19:17:56.455: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:56.555: WAITING: Target not confirmed moving - Speed = 0
+19:17:56.559: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:56.660: WAITING: Target not confirmed moving - Speed = 0
+19:17:56.666: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:56.766: WAITING: Target not confirmed moving - Speed = 0
+19:17:56.772: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:56.873: WAITING: Target not confirmed moving - Speed = 0
+19:17:56.877: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:56.978: WAITING: Target not confirmed moving - Speed = 0
+19:17:56.983: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:57.084: WAITING: Target not confirmed moving - Speed = 0
+19:17:57.090: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:57.191: WAITING: Target not confirmed moving - Speed = 0
+19:17:57.195: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:57.296: WAITING: Target not confirmed moving - Speed = 0
+19:17:57.302: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:57.402: WAITING: Target not confirmed moving - Speed = 0
+19:17:57.406: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:57.507: WAITING: Target not confirmed moving - Speed = 0
+19:17:57.512: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:57.612: WAITING: Target not confirmed moving - Speed = 0
+19:17:57.618: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:57.718: WAITING: Target not confirmed moving - Speed = 0
+19:17:57.724: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:57.825: WAITING: Target not confirmed moving - Speed = 0
+19:17:57.829: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:57.930: WAITING: Target not confirmed moving - Speed = 0
+19:17:57.935: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:58.036: WAITING: Target not confirmed moving - Speed = 0
+19:17:58.041: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:58.142: WAITING: Target not confirmed moving - Speed = 0
+19:17:58.147: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:58.247: WAITING: Target not confirmed moving - Speed = 0
+19:17:58.253: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:58.354: WAITING: Target not confirmed moving - Speed = 0
+19:17:58.359: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:58.460: WAITING: Target not confirmed moving - Speed = 0
+19:17:58.465: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:58.565: WAITING: Target not confirmed moving - Speed = 0
+19:17:58.571: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:58.672: WAITING: Target not confirmed moving - Speed = 0
+19:17:58.677: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:58.778: WAITING: Target not confirmed moving - Speed = 0
+19:17:58.782: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:58.883: WAITING: Target not confirmed moving - Speed = 0
+19:17:58.889: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:58.989: WAITING: Target not confirmed moving - Speed = 0
+19:17:58.995: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:59.096: WAITING: Target not confirmed moving - Speed = 0
+19:17:59.100: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:59.201: WAITING: Target not confirmed moving - Speed = 0
+19:17:59.205: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:59.305: WAITING: Target not confirmed moving - Speed = 0
+19:17:59.311: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:59.412: WAITING: Target not confirmed moving - Speed = 0
+19:17:59.417: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:59.517: WAITING: Target not confirmed moving - Speed = 0
+19:17:59.523: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:59.624: WAITING: Target not confirmed moving - Speed = 0
+19:17:59.629: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:59.730: WAITING: Target not confirmed moving - Speed = 0
+19:17:59.735: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:59.836: WAITING: Target not confirmed moving - Speed = 0
+19:17:59.842: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:17:59.943: WAITING: Target not confirmed moving - Speed = 0
+19:17:59.949: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:00.049: WAITING: Target not confirmed moving - Speed = 0
+19:18:00.053: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:00.154: WAITING: Target not confirmed moving - Speed = 0
+19:18:00.160: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:00.261: WAITING: Target not confirmed moving - Speed = 0
+19:18:00.267: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:00.368: WAITING: Target not confirmed moving - Speed = 0
+19:18:00.373: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:00.474: WAITING: Target not confirmed moving - Speed = 0
+19:18:00.480: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:00.580: WAITING: Target not confirmed moving - Speed = 0
+19:18:00.586: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:00.687: WAITING: Target not confirmed moving - Speed = 0
+19:18:00.693: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:00.793: WAITING: Target not confirmed moving - Speed = 0
+19:18:00.799: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:00.900: WAITING: Target not confirmed moving - Speed = 0
+19:18:00.905: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:01.006: WAITING: Target not confirmed moving - Speed = 0
+19:18:01.012: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:01.113: WAITING: Target not confirmed moving - Speed = 0
+19:18:01.118: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:01.219: WAITING: Target not confirmed moving - Speed = 0
+19:18:01.223: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:01.324: WAITING: Target not confirmed moving - Speed = 0
+19:18:01.330: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:01.430: WAITING: Target not confirmed moving - Speed = 0
+19:18:01.436: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:01.537: WAITING: Target not confirmed moving - Speed = 0
+19:18:01.541: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:01.642: WAITING: Target not confirmed moving - Speed = 0
+19:18:01.648: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:01.748: WAITING: Target not confirmed moving - Speed = 0
+19:18:01.754: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:01.855: WAITING: Target not confirmed moving - Speed = 0
+19:18:01.859: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:01.960: WAITING: Target not confirmed moving - Speed = 0
+19:18:01.966: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:02.067: WAITING: Target not confirmed moving - Speed = 0
+19:18:02.071: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:02.172: WAITING: Target not confirmed moving - Speed = 0
+19:18:02.176: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:02.277: WAITING: Target not confirmed moving - Speed = 0
+19:18:02.283: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:02.383: WAITING: Target not confirmed moving - Speed = 0
+19:18:02.389: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:02.490: WAITING: Target not confirmed moving - Speed = 0
+19:18:02.494: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:02.595: WAITING: Target not confirmed moving - Speed = 0
+19:18:02.601: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:02.702: WAITING: Target not confirmed moving - Speed = 0
+19:18:02.708: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:02.808: WAITING: Target not confirmed moving - Speed = 0
+19:18:02.813: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:02.913: WAITING: Target not confirmed moving - Speed = 0
+19:18:02.919: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:03.019: WAITING: Target not confirmed moving - Speed = 0
+19:18:03.025: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:03.126: WAITING: Target not confirmed moving - Speed = 0
+19:18:03.130: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:03.231: WAITING: Target not confirmed moving - Speed = 0
+19:18:03.237: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:03.337: WAITING: Target not confirmed moving - Speed = 0
+19:18:03.343: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:03.444: WAITING: Target not confirmed moving - Speed = 0
+19:18:03.448: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:03.548: WAITING: Target not confirmed moving - Speed = 0
+19:18:03.554: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:03.655: WAITING: Target not confirmed moving - Speed = 0
+19:18:03.661: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:03.762: WAITING: Target not confirmed moving - Speed = 0
+19:18:03.765: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:03.866: WAITING: Target not confirmed moving - Speed = 0
+19:18:03.872: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:03.972: WAITING: Target not confirmed moving - Speed = 0
+19:18:03.978: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:04.079: WAITING: Target not confirmed moving - Speed = 0
+19:18:04.084: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:04.184: WAITING: Target not confirmed moving - Speed = 0
+19:18:04.190: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:04.291: WAITING: Target not confirmed moving - Speed = 0
+19:18:04.297: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:04.397: WAITING: Target not confirmed moving - Speed = 0
+19:18:04.403: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:04.503: WAITING: Target not confirmed moving - Speed = 0
+19:18:04.509: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:04.610: WAITING: Target not confirmed moving - Speed = 0
+19:18:04.615: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:04.716: WAITING: Target not confirmed moving - Speed = 0
+19:18:04.722: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:04.822: WAITING: Target not confirmed moving - Speed = 0
+19:18:04.828: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:04.929: WAITING: Target not confirmed moving - Speed = 0
+19:18:04.934: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:05.035: WAITING: Target not confirmed moving - Speed = 0
+19:18:05.040: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:05.141: WAITING: Target not confirmed moving - Speed = 0
+19:18:05.147: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:05.248: WAITING: Target not confirmed moving - Speed = 0
+19:18:05.252: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:05.353: WAITING: Target not confirmed moving - Speed = 0
+19:18:05.359: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:05.459: WAITING: Target not confirmed moving - Speed = 0
+19:18:05.465: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:05.566: WAITING: Target not confirmed moving - Speed = 0
+19:18:05.570: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:05.671: WAITING: Target not confirmed moving - Speed = 0
+19:18:05.677: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:05.777: WAITING: Target not confirmed moving - Speed = 0
+19:18:05.783: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:05.884: WAITING: Target not confirmed moving - Speed = 0
+19:18:05.888: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:05.989: WAITING: Target not confirmed moving - Speed = 0
+19:18:05.996: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:06.096: WAITING: Target not confirmed moving - Speed = 0
+19:18:06.102: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:06.202: WAITING: Target not confirmed moving - Speed = 0
+19:18:06.207: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:06.308: WAITING: Target not confirmed moving - Speed = 0
+19:18:06.314: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:06.416: WAITING: Target not confirmed moving - Speed = 0
+19:18:06.422: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:06.522: WAITING: Target not confirmed moving - Speed = 0
+19:18:06.531: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:06.631: WAITING: Target not confirmed moving - Speed = 0
+19:18:06.637: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:06.738: WAITING: Target not confirmed moving - Speed = 0
+19:18:06.743: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:06.844: WAITING: Target not confirmed moving - Speed = 0
+19:18:06.850: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:06.950: WAITING: Target not confirmed moving - Speed = 0
+19:18:06.956: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:07.057: WAITING: Target not confirmed moving - Speed = 0
+19:18:07.062: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:07.163: WAITING: Target not confirmed moving - Speed = 0
+19:18:07.168: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:07.269: WAITING: Target not confirmed moving - Speed = 0
+19:18:07.275: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:07.375: WAITING: Target not confirmed moving - Speed = 0
+19:18:07.381: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:07.482: WAITING: Target not confirmed moving - Speed = 0
+19:18:07.487: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:07.588: WAITING: Target not confirmed moving - Speed = 0
+19:18:07.594: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:07.694: WAITING: Target not confirmed moving - Speed = 0
+19:18:07.700: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:07.801: WAITING: Target not confirmed moving - Speed = 0
+19:18:07.806: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:07.907: WAITING: Target not confirmed moving - Speed = 0
+19:18:07.913: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:08.013: WAITING: Target not confirmed moving - Speed = 0
+19:18:08.019: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:08.120: WAITING: Target not confirmed moving - Speed = 0
+19:18:08.125: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:08.226: WAITING: Target not confirmed moving - Speed = 0
+19:18:08.232: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:08.332: WAITING: Target not confirmed moving - Speed = 0
+19:18:08.338: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:08.439: WAITING: Target not confirmed moving - Speed = 0
+19:18:08.445: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:08.545: WAITING: Target not confirmed moving - Speed = 0
+19:18:08.551: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:08.652: WAITING: Target not confirmed moving - Speed = 0
+19:18:08.657: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:08.758: WAITING: Target not confirmed moving - Speed = 0
+19:18:08.764: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:08.864: WAITING: Target not confirmed moving - Speed = 0
+19:18:08.870: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:08.971: WAITING: Target not confirmed moving - Speed = 0
+19:18:08.977: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:09.077: WAITING: Target not confirmed moving - Speed = 0
+19:18:09.083: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:09.184: WAITING: Target not confirmed moving - Speed = 0
+19:18:09.189: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:09.290: WAITING: Target not confirmed moving - Speed = 0
+19:18:09.296: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:09.396: WAITING: Target not confirmed moving - Speed = 0
+19:18:09.402: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:09.503: WAITING: Target not confirmed moving - Speed = 0
+19:18:09.508: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:09.609: WAITING: Target not confirmed moving - Speed = 0
+19:18:09.615: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:09.715: WAITING: Target not confirmed moving - Speed = 0
+19:18:09.721: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:09.821: WAITING: Target not confirmed moving - Speed = 0
+19:18:09.827: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:09.928: WAITING: Target not confirmed moving - Speed = 0
+19:18:09.934: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:10.034: WAITING: Target not confirmed moving - Speed = 0
+19:18:10.040: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:10.140: WAITING: Target not confirmed moving - Speed = 0
+19:18:10.146: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:10.247: WAITING: Target not confirmed moving - Speed = 0
+19:18:10.252: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:10.353: WAITING: Target not confirmed moving - Speed = 0
+19:18:10.359: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:10.459: WAITING: Target not confirmed moving - Speed = 0
+19:18:10.465: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:10.566: WAITING: Target not confirmed moving - Speed = 0
+19:18:10.572: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:10.672: WAITING: Target not confirmed moving - Speed = 0
+19:18:10.678: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:10.778: WAITING: Target not confirmed moving - Speed = 0
+19:18:10.784: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:10.884: WAITING: Target not confirmed moving - Speed = 0
+19:18:10.890: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:10.891: TARGET MOVEMENT DETECTED: Vel=0.70m/s, Dist=5.2m
+19:18:10.990: WAITING: Target not confirmed moving - Speed = 0
+19:18:10.998: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.2m | Moving: False
+19:18:11.098: WAITING: Target not confirmed moving - Speed = 0
+19:18:11.104: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.3m | Moving: False
+19:18:11.204: WAITING: Target not confirmed moving - Speed = 0
+19:18:11.210: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.3m | Moving: False
+19:18:11.311: WAITING: Target not confirmed moving - Speed = 0
+19:18:11.317: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.3m | Moving: False
+19:18:11.417: WAITING: Target not confirmed moving - Speed = 0
+19:18:11.423: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.3m | Moving: False
+19:18:11.524: WAITING: Target not confirmed moving - Speed = 0
+19:18:11.530: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.3m | Moving: False
+19:18:11.631: WAITING: Target not confirmed moving - Speed = 0
+19:18:11.636: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.6m | Moving: False
+19:18:11.737: WAITING: Target not confirmed moving - Speed = 0
+19:18:11.743: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.6m | Moving: False
+19:18:11.843: WAITING: Target not confirmed moving - Speed = 0
+19:18:11.849: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.7m | Moving: False
+19:18:11.949: EMERGENCY BRAKE: 5.8m < 4m - Target speed: 0 km/h
+19:18:11.955: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.8m | Moving: True
+19:18:12.056: EMERGENCY BRAKE: 5.8m < 4m - Target speed: 0 km/h
+19:18:12.061: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.8m | Moving: True
+19:18:12.162: EMERGENCY BRAKE: 5.8m < 4m - Target speed: 0 km/h
+19:18:12.168: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.8m | Moving: True
+19:18:12.268: EMERGENCY BRAKE: 5.8m < 4m - Target speed: 0 km/h
+19:18:12.274: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.8m | Moving: True
+19:18:12.375: EMERGENCY BRAKE: 5.8m < 4m - Target speed: 0 km/h
+19:18:12.380: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.8m | Moving: True
+19:18:12.481: EMERGENCY BRAKE: 5.8m < 4m - Target speed: 0 km/h
+19:18:12.486: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.8m | Moving: True
+19:18:12.587: EMERGENCY BRAKE: 5.8m < 4m - Target speed: 0 km/h
+19:18:12.592: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.8m | Moving: True
+19:18:12.693: EMERGENCY BRAKE: 5.8m < 4m - Target speed: 0 km/h
+19:18:12.699: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.8m | Moving: True
+19:18:12.799: EMERGENCY BRAKE: 5.8m < 4m - Target speed: 0 km/h
+19:18:12.805: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.8m | Moving: True
+19:18:12.906: EMERGENCY BRAKE: 5.8m < 4m - Target speed: 0 km/h
+19:18:12.911: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.8m | Moving: True
+19:18:13.012: EMERGENCY BRAKE: 5.8m < 4m - Target speed: 0 km/h
+19:18:13.018: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.8m | Moving: True
+19:18:13.118: EMERGENCY BRAKE: 5.8m < 4m - Target speed: 0 km/h
+19:18:13.124: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.8m | Moving: True
+19:18:13.224: EMERGENCY BRAKE: 5.8m < 4m - Target speed: 0 km/h
+19:18:13.230: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.8m | Moving: True
+19:18:13.331: EMERGENCY BRAKE: 5.8m < 4m - Target speed: 0 km/h
+19:18:13.338: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.8m | Moving: True
+19:18:13.439: WAITING: Target not confirmed moving - Speed = 0
+19:18:13.444: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:13.545: WAITING: Target not confirmed moving - Speed = 0
+19:18:13.551: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:13.651: WAITING: Target not confirmed moving - Speed = 0
+19:18:13.657: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:13.758: WAITING: Target not confirmed moving - Speed = 0
+19:18:13.764: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:13.864: WAITING: Target not confirmed moving - Speed = 0
+19:18:13.870: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:13.970: WAITING: Target not confirmed moving - Speed = 0
+19:18:13.976: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:14.077: WAITING: Target not confirmed moving - Speed = 0
+19:18:14.082: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:14.183: WAITING: Target not confirmed moving - Speed = 0
+19:18:14.189: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:14.290: WAITING: Target not confirmed moving - Speed = 0
+19:18:14.296: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:14.396: WAITING: Target not confirmed moving - Speed = 0
+19:18:14.402: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:14.503: WAITING: Target not confirmed moving - Speed = 0
+19:18:14.508: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:14.609: WAITING: Target not confirmed moving - Speed = 0
+19:18:14.614: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:14.715: WAITING: Target not confirmed moving - Speed = 0
+19:18:14.720: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:14.821: WAITING: Target not confirmed moving - Speed = 0
+19:18:14.827: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:14.842: TARGET MOVEMENT DETECTED: Vel=3.00m/s, Dist=3.8m
+19:18:14.927: WAITING: Target not confirmed moving - Speed = 0
+19:18:14.934: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.8m | Moving: False
+19:18:15.036: WAITING: Target not confirmed moving - Speed = 0
+19:18:15.042: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.4m | Moving: False
+19:18:15.142: WAITING: Target not confirmed moving - Speed = 0
+19:18:15.148: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.3m | Moving: False
+19:18:15.248: WAITING: Target not confirmed moving - Speed = 0
+19:18:15.254: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.1m | Moving: False
+19:18:15.355: WAITING: Target not confirmed moving - Speed = 0
+19:18:15.361: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.0m | Moving: False
+19:18:15.461: WAITING: Target not confirmed moving - Speed = 0
+19:18:15.466: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.9m | Moving: False
+19:18:15.567: WAITING: Target not confirmed moving - Speed = 0
+19:18:15.573: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.6m | Moving: False
+19:18:15.674: WAITING: Target not confirmed moving - Speed = 0
+19:18:15.680: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.6m | Moving: False
+19:18:15.780: WAITING: Target not confirmed moving - Speed = 0
+19:18:15.784: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.6m | Moving: False
+19:18:15.885: EMERGENCY BRAKE: 2.6m < 4m - Target speed: 0 km/h
+19:18:15.891: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.6m | Moving: True
+19:18:15.992: EMERGENCY BRAKE: 2.6m < 4m - Target speed: 0 km/h
+19:18:15.998: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.6m | Moving: True
+19:18:16.098: EMERGENCY BRAKE: 2.6m < 4m - Target speed: 0 km/h
+19:18:16.102: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.6m | Moving: True
+19:18:16.204: EMERGENCY BRAKE: 2.6m < 4m - Target speed: 0 km/h
+19:18:16.209: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.6m | Moving: True
+19:18:16.309: EMERGENCY BRAKE: 2.6m < 4m - Target speed: 0 km/h
+19:18:16.315: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.6m | Moving: True
+19:18:16.416: EMERGENCY BRAKE: 2.6m < 4m - Target speed: 0 km/h
+19:18:16.421: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.6m | Moving: True
+19:18:16.522: EMERGENCY BRAKE: 2.6m < 4m - Target speed: 0 km/h
+19:18:16.528: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.6m | Moving: True
+19:18:16.628: EMERGENCY BRAKE: 2.6m < 4m - Target speed: 0 km/h
+19:18:16.634: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.6m | Moving: True
+19:18:16.735: EMERGENCY BRAKE: 2.6m < 4m - Target speed: 0 km/h
+19:18:16.739: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.6m | Moving: True
+19:18:16.840: EMERGENCY BRAKE: 2.6m < 4m - Target speed: 0 km/h
+19:18:16.846: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.6m | Moving: True
+19:18:16.947: EMERGENCY BRAKE: 2.6m < 4m - Target speed: 0 km/h
+19:18:16.952: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.6m | Moving: True
+19:18:17.053: EMERGENCY BRAKE: 2.6m < 4m - Target speed: 0 km/h
+19:18:17.059: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.6m | Moving: True
+19:18:17.160: EMERGENCY BRAKE: 2.6m < 4m - Target speed: 0 km/h
+19:18:17.166: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.6m | Moving: True
+19:18:17.266: WAITING: Target not confirmed moving - Speed = 0
+19:18:17.272: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:17.373: WAITING: Target not confirmed moving - Speed = 0
+19:18:17.379: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:17.479: WAITING: Target not confirmed moving - Speed = 0
+19:18:17.485: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:17.586: WAITING: Target not confirmed moving - Speed = 0
+19:18:17.590: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:17.690: WAITING: Target not confirmed moving - Speed = 0
+19:18:17.696: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:17.797: WAITING: Target not confirmed moving - Speed = 0
+19:18:17.803: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:17.903: WAITING: Target not confirmed moving - Speed = 0
+19:18:17.907: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:18.008: WAITING: Target not confirmed moving - Speed = 0
+19:18:18.014: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:18.114: WAITING: Target not confirmed moving - Speed = 0
+19:18:18.120: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:18.221: WAITING: Target not confirmed moving - Speed = 0
+19:18:18.225: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:18.326: WAITING: Target not confirmed moving - Speed = 0
+19:18:18.332: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:18.433: WAITING: Target not confirmed moving - Speed = 0
+19:18:18.439: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:18.539: WAITING: Target not confirmed moving - Speed = 0
+19:18:18.544: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:18.645: WAITING: Target not confirmed moving - Speed = 0
+19:18:18.650: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:18.751: WAITING: Target not confirmed moving - Speed = 0
+19:18:18.757: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:18.857: WAITING: Target not confirmed moving - Speed = 0
+19:18:18.862: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:18.963: WAITING: Target not confirmed moving - Speed = 0
+19:18:18.968: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:19.069: WAITING: Target not confirmed moving - Speed = 0
+19:18:19.075: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:19.175: WAITING: Target not confirmed moving - Speed = 0
+19:18:19.179: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:19.280: WAITING: Target not confirmed moving - Speed = 0
+19:18:19.286: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:19.387: WAITING: Target not confirmed moving - Speed = 0
+19:18:19.393: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:19.493: WAITING: Target not confirmed moving - Speed = 0
+19:18:19.498: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:19.599: WAITING: Target not confirmed moving - Speed = 0
+19:18:19.605: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:19.705: WAITING: Target not confirmed moving - Speed = 0
+19:18:19.711: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:19.811: WAITING: Target not confirmed moving - Speed = 0
+19:18:19.817: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:19.918: WAITING: Target not confirmed moving - Speed = 0
+19:18:19.923: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:20.024: WAITING: Target not confirmed moving - Speed = 0
+19:18:20.029: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:20.130: WAITING: Target not confirmed moving - Speed = 0
+19:18:20.136: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:20.236: WAITING: Target not confirmed moving - Speed = 0
+19:18:20.242: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:20.343: WAITING: Target not confirmed moving - Speed = 0
+19:18:20.347: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:20.448: WAITING: Target not confirmed moving - Speed = 0
+19:18:20.454: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:20.555: WAITING: Target not confirmed moving - Speed = 0
+19:18:20.561: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:20.661: WAITING: Target not confirmed moving - Speed = 0
+19:18:20.666: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:20.766: WAITING: Target not confirmed moving - Speed = 0
+19:18:20.773: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:20.874: WAITING: Target not confirmed moving - Speed = 0
+19:18:20.880: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:20.980: WAITING: Target not confirmed moving - Speed = 0
+19:18:20.985: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:21.085: WAITING: Target not confirmed moving - Speed = 0
+19:18:21.091: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:21.192: WAITING: Target not confirmed moving - Speed = 0
+19:18:21.198: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:21.298: WAITING: Target not confirmed moving - Speed = 0
+19:18:21.302: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:21.403: WAITING: Target not confirmed moving - Speed = 0
+19:18:21.407: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:21.508: WAITING: Target not confirmed moving - Speed = 0
+19:18:21.513: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:21.614: WAITING: Target not confirmed moving - Speed = 0
+19:18:21.618: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:21.719: WAITING: Target not confirmed moving - Speed = 0
+19:18:21.725: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:21.825: WAITING: Target not confirmed moving - Speed = 0
+19:18:21.831: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:21.932: WAITING: Target not confirmed moving - Speed = 0
+19:18:21.936: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:22.037: WAITING: Target not confirmed moving - Speed = 0
+19:18:22.042: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:22.143: WAITING: Target not confirmed moving - Speed = 0
+19:18:22.149: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:22.249: WAITING: Target not confirmed moving - Speed = 0
+19:18:22.254: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:22.354: WAITING: Target not confirmed moving - Speed = 0
+19:18:22.360: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:22.461: WAITING: Target not confirmed moving - Speed = 0
+19:18:22.467: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:22.568: WAITING: Target not confirmed moving - Speed = 0
+19:18:22.572: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:22.673: WAITING: Target not confirmed moving - Speed = 0
+19:18:22.678: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:22.779: WAITING: Target not confirmed moving - Speed = 0
+19:18:22.785: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:22.886: WAITING: Target not confirmed moving - Speed = 0
+19:18:22.891: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:22.992: WAITING: Target not confirmed moving - Speed = 0
+19:18:22.998: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:23.098: WAITING: Target not confirmed moving - Speed = 0
+19:18:23.104: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:23.204: WAITING: Target not confirmed moving - Speed = 0
+19:18:23.210: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:23.311: WAITING: Target not confirmed moving - Speed = 0
+19:18:23.317: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:23.417: WAITING: Target not confirmed moving - Speed = 0
+19:18:23.423: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:23.524: WAITING: Target not confirmed moving - Speed = 0
+19:18:23.529: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:23.630: WAITING: Target not confirmed moving - Speed = 0
+19:18:23.636: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:23.736: WAITING: Target not confirmed moving - Speed = 0
+19:18:23.742: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:23.843: WAITING: Target not confirmed moving - Speed = 0
+19:18:23.848: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:23.949: WAITING: Target not confirmed moving - Speed = 0
+19:18:23.955: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:24.055: WAITING: Target not confirmed moving - Speed = 0
+19:18:24.061: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:24.161: WAITING: Target not confirmed moving - Speed = 0
+19:18:24.167: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:24.268: WAITING: Target not confirmed moving - Speed = 0
+19:18:24.272: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:24.373: WAITING: Target not confirmed moving - Speed = 0
+19:18:24.377: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:24.478: WAITING: Target not confirmed moving - Speed = 0
+19:18:24.484: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:24.584: WAITING: Target not confirmed moving - Speed = 0
+19:18:24.590: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:24.691: WAITING: Target not confirmed moving - Speed = 0
+19:18:24.695: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:24.796: WAITING: Target not confirmed moving - Speed = 0
+19:18:24.802: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:24.902: WAITING: Target not confirmed moving - Speed = 0
+19:18:24.908: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:25.009: WAITING: Target not confirmed moving - Speed = 0
+19:18:25.013: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:25.113: WAITING: Target not confirmed moving - Speed = 0
+19:18:25.119: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:25.220: WAITING: Target not confirmed moving - Speed = 0
+19:18:25.225: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:25.326: WAITING: Target not confirmed moving - Speed = 0
+19:18:25.331: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:25.431: WAITING: Target not confirmed moving - Speed = 0
+19:18:25.437: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:25.538: WAITING: Target not confirmed moving - Speed = 0
+19:18:25.543: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:25.644: WAITING: Target not confirmed moving - Speed = 0
+19:18:25.648: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:25.749: WAITING: Target not confirmed moving - Speed = 0
+19:18:25.754: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:25.855: WAITING: Target not confirmed moving - Speed = 0
+19:18:25.861: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:25.962: WAITING: Target not confirmed moving - Speed = 0
+19:18:25.966: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:26.066: WAITING: Target not confirmed moving - Speed = 0
+19:18:26.070: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:26.171: WAITING: Target not confirmed moving - Speed = 0
+19:18:26.177: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:26.277: WAITING: Target not confirmed moving - Speed = 0
+19:18:26.282: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:26.383: WAITING: Target not confirmed moving - Speed = 0
+19:18:26.388: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:26.489: WAITING: Target not confirmed moving - Speed = 0
+19:18:26.495: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:26.595: WAITING: Target not confirmed moving - Speed = 0
+19:18:26.600: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:26.701: WAITING: Target not confirmed moving - Speed = 0
+19:18:26.706: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:26.807: WAITING: Target not confirmed moving - Speed = 0
+19:18:26.813: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:26.914: WAITING: Target not confirmed moving - Speed = 0
+19:18:26.918: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:27.019: WAITING: Target not confirmed moving - Speed = 0
+19:18:27.025: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:27.125: WAITING: Target not confirmed moving - Speed = 0
+19:18:27.131: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:27.232: WAITING: Target not confirmed moving - Speed = 0
+19:18:27.236: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:27.336: WAITING: Target not confirmed moving - Speed = 0
+19:18:27.341: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:27.441: WAITING: Target not confirmed moving - Speed = 0
+19:18:27.447: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:27.549: WAITING: Target not confirmed moving - Speed = 0
+19:18:27.553: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:27.654: WAITING: Target not confirmed moving - Speed = 0
+19:18:27.661: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:27.762: WAITING: Target not confirmed moving - Speed = 0
+19:18:27.768: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:27.868: WAITING: Target not confirmed moving - Speed = 0
+19:18:27.873: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:27.974: WAITING: Target not confirmed moving - Speed = 0
+19:18:27.980: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:28.081: WAITING: Target not confirmed moving - Speed = 0
+19:18:28.087: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:28.187: WAITING: Target not confirmed moving - Speed = 0
+19:18:28.193: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:28.294: WAITING: Target not confirmed moving - Speed = 0
+19:18:28.299: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:28.400: WAITING: Target not confirmed moving - Speed = 0
+19:18:28.406: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:28.506: WAITING: Target not confirmed moving - Speed = 0
+19:18:28.512: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:28.612: WAITING: Target not confirmed moving - Speed = 0
+19:18:28.618: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:28.719: WAITING: Target not confirmed moving - Speed = 0
+19:18:28.725: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:28.825: WAITING: Target not confirmed moving - Speed = 0
+19:18:28.831: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:28.932: WAITING: Target not confirmed moving - Speed = 0
+19:18:28.938: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:29.038: WAITING: Target not confirmed moving - Speed = 0
+19:18:29.044: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:29.145: WAITING: Target not confirmed moving - Speed = 0
+19:18:29.150: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:29.251: WAITING: Target not confirmed moving - Speed = 0
+19:18:29.257: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:29.357: WAITING: Target not confirmed moving - Speed = 0
+19:18:29.363: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:29.464: WAITING: Target not confirmed moving - Speed = 0
+19:18:29.470: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:29.571: WAITING: Target not confirmed moving - Speed = 0
+19:18:29.576: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:29.677: WAITING: Target not confirmed moving - Speed = 0
+19:18:29.683: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:29.783: WAITING: Target not confirmed moving - Speed = 0
+19:18:29.789: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:29.890: WAITING: Target not confirmed moving - Speed = 0
+19:18:29.896: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:29.996: WAITING: Target not confirmed moving - Speed = 0
+19:18:30.002: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:30.103: WAITING: Target not confirmed moving - Speed = 0
+19:18:30.109: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:30.210: WAITING: Target not confirmed moving - Speed = 0
+19:18:30.216: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:30.317: WAITING: Target not confirmed moving - Speed = 0
+19:18:30.323: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:30.364: TARGET MOVEMENT DETECTED: Vel=1.20m/s, Dist=5.0m
+19:18:30.423: WAITING: Target not confirmed moving - Speed = 0
+19:18:30.428: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.0m | Moving: False
+19:18:30.528: WAITING: Target not confirmed moving - Speed = 0
+19:18:30.535: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 5.1m | Moving: False
+19:18:30.636: WAITING: Target not confirmed moving - Speed = 0
+19:18:30.641: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 4.9m | Moving: False
+19:18:30.742: WAITING: Target not confirmed moving - Speed = 0
+19:18:30.746: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 4.8m | Moving: False
+19:18:30.847: WAITING: Target not confirmed moving - Speed = 0
+19:18:30.853: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 4.7m | Moving: False
+19:18:30.953: WAITING: Target not confirmed moving - Speed = 0
+19:18:30.959: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 4.6m | Moving: False
+19:18:31.060: WAITING: Target not confirmed moving - Speed = 0
+19:18:31.064: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 4.6m | Moving: False
+19:18:31.165: WAITING: Target not confirmed moving - Speed = 0
+19:18:31.171: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 4.5m | Moving: False
+19:18:31.271: WAITING: Target not confirmed moving - Speed = 0
+19:18:31.277: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 4.4m | Moving: False
+19:18:31.378: EMERGENCY BRAKE: 4.3m < 4m - Target speed: 0 km/h
+19:18:31.382: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 4.3m | Moving: True
+19:18:31.482: EMERGENCY BRAKE: 4.3m < 4m - Target speed: 0 km/h
+19:18:31.488: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 4.3m | Moving: True
+19:18:31.589: EMERGENCY BRAKE: 4.1m < 4m - Target speed: 0 km/h
+19:18:31.595: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 4.1m | Moving: True
+19:18:31.696: EMERGENCY BRAKE: 3.9m < 4m - Target speed: 0 km/h
+19:18:31.700: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.9m | Moving: True
+19:18:31.800: EMERGENCY BRAKE: 3.8m < 4m - Target speed: 0 km/h
+19:18:31.804: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.8m | Moving: True
+19:18:31.905: EMERGENCY BRAKE: 3.7m < 4m - Target speed: 0 km/h
+19:18:31.911: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.7m | Moving: True
+19:18:32.012: EMERGENCY BRAKE: 3.8m < 4m - Target speed: 0 km/h
+19:18:32.017: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.8m | Moving: True
+19:18:32.118: EMERGENCY BRAKE: 3.7m < 4m - Target speed: 0 km/h
+19:18:32.123: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.9m | Moving: True
+19:18:32.224: EMERGENCY BRAKE: 3.8m < 4m - Target speed: 0 km/h
+19:18:32.230: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.8m | Moving: True
+19:18:32.331: EMERGENCY BRAKE: 3.7m < 4m - Target speed: 0 km/h
+19:18:32.336: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.7m | Moving: True
+19:18:32.437: EMERGENCY BRAKE: 3.7m < 4m - Target speed: 0 km/h
+19:18:32.443: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.7m | Moving: True
+19:18:32.543: EMERGENCY BRAKE: 3.6m < 4m - Target speed: 0 km/h
+19:18:32.549: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.6m | Moving: True
+19:18:32.650: EMERGENCY BRAKE: 3.6m < 4m - Target speed: 0 km/h
+19:18:32.655: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.6m | Moving: True
+19:18:32.756: EMERGENCY BRAKE: 3.6m < 4m - Target speed: 0 km/h
+19:18:32.762: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.6m | Moving: True
+19:18:32.862: EMERGENCY BRAKE: 3.5m < 4m - Target speed: 0 km/h
+19:18:32.869: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.4m | Moving: True
+19:18:32.969: EMERGENCY BRAKE: 3.4m < 4m - Target speed: 0 km/h
+19:18:32.975: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.4m | Moving: True
+19:18:33.076: EMERGENCY BRAKE: 3.3m < 4m - Target speed: 0 km/h
+19:18:33.082: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.3m | Moving: True
+19:18:33.182: EMERGENCY BRAKE: 3.2m < 4m - Target speed: 0 km/h
+19:18:33.187: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.2m | Moving: True
+19:18:33.287: EMERGENCY BRAKE: 3.1m < 4m - Target speed: 0 km/h
+19:18:33.293: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.1m | Moving: True
+19:18:33.394: EMERGENCY BRAKE: 3.0m < 4m - Target speed: 0 km/h
+19:18:33.400: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.0m | Moving: True
+19:18:33.500: EMERGENCY BRAKE: 3.0m < 4m - Target speed: 0 km/h
+19:18:33.505: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.0m | Moving: True
+19:18:33.605: EMERGENCY BRAKE: 3.0m < 4m - Target speed: 0 km/h
+19:18:33.609: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.0m | Moving: True
+19:18:33.710: EMERGENCY BRAKE: 3.0m < 4m - Target speed: 0 km/h
+19:18:33.716: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.0m | Moving: True
+19:18:33.817: EMERGENCY BRAKE: 3.0m < 4m - Target speed: 0 km/h
+19:18:33.822: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.0m | Moving: True
+19:18:33.922: EMERGENCY BRAKE: 3.0m < 4m - Target speed: 0 km/h
+19:18:33.929: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.0m | Moving: True
+19:18:34.030: EMERGENCY BRAKE: 3.0m < 4m - Target speed: 0 km/h
+19:18:34.036: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.0m | Moving: True
+19:18:34.136: EMERGENCY BRAKE: 3.0m < 4m - Target speed: 0 km/h
+19:18:34.142: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.0m | Moving: True
+19:18:34.243: EMERGENCY BRAKE: 3.0m < 4m - Target speed: 0 km/h
+19:18:34.249: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.0m | Moving: True
+19:18:34.349: EMERGENCY BRAKE: 3.0m < 4m - Target speed: 0 km/h
+19:18:34.355: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.0m | Moving: True
+19:18:34.456: EMERGENCY BRAKE: 3.0m < 4m - Target speed: 0 km/h
+19:18:34.462: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.0m | Moving: True
+19:18:34.562: EMERGENCY BRAKE: 3.0m < 4m - Target speed: 0 km/h
+19:18:34.568: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.0m | Moving: True
+19:18:34.669: EMERGENCY BRAKE: 3.0m < 4m - Target speed: 0 km/h
+19:18:34.674: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.0m | Moving: True
+19:18:34.775: EMERGENCY BRAKE: 3.0m < 4m - Target speed: 0 km/h
+19:18:34.781: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 3.0m | Moving: True
+19:18:34.881: WAITING: Target not confirmed moving - Speed = 0
+19:18:34.887: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:34.988: WAITING: Target not confirmed moving - Speed = 0
+19:18:34.993: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:35.094: WAITING: Target not confirmed moving - Speed = 0
+19:18:35.100: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:35.200: WAITING: Target not confirmed moving - Speed = 0
+19:18:35.206: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:35.307: WAITING: Target not confirmed moving - Speed = 0
+19:18:35.312: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:35.413: WAITING: Target not confirmed moving - Speed = 0
+19:18:35.418: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:35.519: WAITING: Target not confirmed moving - Speed = 0
+19:18:35.525: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:35.625: WAITING: Target not confirmed moving - Speed = 0
+19:18:35.631: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:35.731: WAITING: Target not confirmed moving - Speed = 0
+19:18:35.737: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:35.838: WAITING: Target not confirmed moving - Speed = 0
+19:18:35.844: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:35.944: WAITING: Target not confirmed moving - Speed = 0
+19:18:35.950: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:36.051: WAITING: Target not confirmed moving - Speed = 0
+19:18:36.057: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:36.158: WAITING: Target not confirmed moving - Speed = 0
+19:18:36.163: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:36.264: WAITING: Target not confirmed moving - Speed = 0
+19:18:36.270: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:36.371: WAITING: Target not confirmed moving - Speed = 0
+19:18:36.377: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:36.477: WAITING: Target not confirmed moving - Speed = 0
+19:18:36.483: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:36.584: WAITING: Target not confirmed moving - Speed = 0
+19:18:36.589: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:36.690: WAITING: Target not confirmed moving - Speed = 0
+19:18:36.696: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:36.796: WAITING: Target not confirmed moving - Speed = 0
+19:18:36.803: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:36.903: WAITING: Target not confirmed moving - Speed = 0
+19:18:36.909: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:37.010: WAITING: Target not confirmed moving - Speed = 0
+19:18:37.016: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:37.116: WAITING: Target not confirmed moving - Speed = 0
+19:18:37.122: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:37.223: WAITING: Target not confirmed moving - Speed = 0
+19:18:37.228: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:37.329: WAITING: Target not confirmed moving - Speed = 0
+19:18:37.335: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:37.436: WAITING: Target not confirmed moving - Speed = 0
+19:18:37.442: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:37.542: WAITING: Target not confirmed moving - Speed = 0
+19:18:37.548: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:37.649: WAITING: Target not confirmed moving - Speed = 0
+19:18:37.655: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:37.756: WAITING: Target not confirmed moving - Speed = 0
+19:18:37.761: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:37.862: WAITING: Target not confirmed moving - Speed = 0
+19:18:37.867: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:37.968: WAITING: Target not confirmed moving - Speed = 0
+19:18:37.974: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:38.074: WAITING: Target not confirmed moving - Speed = 0
+19:18:38.080: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:38.181: WAITING: Target not confirmed moving - Speed = 0
+19:18:38.185: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:38.286: WAITING: Target not confirmed moving - Speed = 0
+19:18:38.291: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:38.392: WAITING: Target not confirmed moving - Speed = 0
+19:18:38.398: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:38.446: TARGET MOVEMENT DETECTED: Vel=1.20m/s, Dist=2.7m
+19:18:38.499: WAITING: Target not confirmed moving - Speed = 0
+19:18:38.503: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.7m | Moving: False
+19:18:38.604: WAITING: Target not confirmed moving - Speed = 0
+19:18:38.609: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.6m | Moving: False
+19:18:38.710: WAITING: Target not confirmed moving - Speed = 0
+19:18:38.716: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.4m | Moving: False
+19:18:38.817: WAITING: Target not confirmed moving - Speed = 0
+19:18:38.821: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 2.1m | Moving: False
+19:18:38.922: WAITING: Target not confirmed moving - Speed = 0
+19:18:38.928: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 1.9m | Moving: False
+19:18:39.029: WAITING: Target not confirmed moving - Speed = 0
+19:18:39.034: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 1.8m | Moving: False
+19:18:39.135: WAITING: Target not confirmed moving - Speed = 0
+19:18:39.140: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 1.6m | Moving: False
+19:18:39.241: WAITING: Target not confirmed moving - Speed = 0
+19:18:39.247: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 1.5m | Moving: False
+19:18:39.348: WAITING: Target not confirmed moving - Speed = 0
+19:18:39.353: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 1.2m | Moving: False
+19:18:39.454: EMERGENCY BRAKE: 1.0m < 4m - Target speed: 0 km/h
+19:18:39.460: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 1.0m | Moving: True
+19:18:39.561: EMERGENCY BRAKE: 0.9m < 4m - Target speed: 0 km/h
+19:18:39.566: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 0.9m | Moving: True
+19:18:39.667: EMERGENCY BRAKE: 0.9m < 4m - Target speed: 0 km/h
+19:18:39.673: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 0.9m | Moving: True
+19:18:39.774: EMERGENCY BRAKE: 0.9m < 4m - Target speed: 0 km/h
+19:18:39.780: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 0.9m | Moving: True
+19:18:39.881: EMERGENCY BRAKE: 0.9m < 4m - Target speed: 0 km/h
+19:18:39.886: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 0.9m | Moving: True
+19:18:39.987: EMERGENCY BRAKE: 0.9m < 4m - Target speed: 0 km/h
+19:18:39.992: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 0.9m | Moving: True
+19:18:40.093: EMERGENCY BRAKE: 0.9m < 4m - Target speed: 0 km/h
+19:18:40.099: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 0.9m | Moving: True
+19:18:40.200: EMERGENCY BRAKE: 0.9m < 4m - Target speed: 0 km/h
+19:18:40.205: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 0.9m | Moving: True
+19:18:40.306: EMERGENCY BRAKE: 0.9m < 4m - Target speed: 0 km/h
+19:18:40.311: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 0.9m | Moving: True
+19:18:40.412: EMERGENCY BRAKE: 0.9m < 4m - Target speed: 0 km/h
+19:18:40.418: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 0.9m | Moving: True
+19:18:40.518: EMERGENCY BRAKE: 0.9m < 4m - Target speed: 0 km/h
+19:18:40.524: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 0.9m | Moving: True
+19:18:40.625: EMERGENCY BRAKE: 0.9m < 4m - Target speed: 0 km/h
+19:18:40.631: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 0.9m | Moving: True
+19:18:40.731: EMERGENCY BRAKE: 0.9m < 4m - Target speed: 0 km/h
+19:18:40.737: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 0.9m | Moving: True
+19:18:40.838: EMERGENCY BRAKE: 0.9m < 4m - Target speed: 0 km/h
+19:18:40.844: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 0.9m | Moving: True
+19:18:40.944: EMERGENCY BRAKE: 0.9m < 4m - Target speed: 0 km/h
+19:18:40.950: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: 0.9m | Moving: True
+19:18:41.050: WAITING: Target not confirmed moving - Speed = 0
+19:18:41.056: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:41.157: WAITING: Target not confirmed moving - Speed = 0
+19:18:41.162: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:41.263: WAITING: Target not confirmed moving - Speed = 0
+19:18:41.269: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:41.370: WAITING: Target not confirmed moving - Speed = 0
+19:18:41.376: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:41.476: WAITING: Target not confirmed moving - Speed = 0
+19:18:41.481: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:41.581: WAITING: Target not confirmed moving - Speed = 0
+19:18:41.587: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:41.688: WAITING: Target not confirmed moving - Speed = 0
+19:18:41.693: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:41.793: WAITING: Target not confirmed moving - Speed = 0
+19:18:41.798: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:41.898: WAITING: Target not confirmed moving - Speed = 0
+19:18:41.905: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:42.005: WAITING: Target not confirmed moving - Speed = 0
+19:18:42.011: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:42.112: WAITING: Target not confirmed moving - Speed = 0
+19:18:42.116: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:42.216: WAITING: Target not confirmed moving - Speed = 0
+19:18:42.221: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:42.322: WAITING: Target not confirmed moving - Speed = 0
+19:18:42.328: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:42.428: WAITING: Target not confirmed moving - Speed = 0
+19:18:42.433: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:42.533: WAITING: Target not confirmed moving - Speed = 0
+19:18:42.539: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:42.640: WAITING: Target not confirmed moving - Speed = 0
+19:18:42.646: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:42.746: WAITING: Target not confirmed moving - Speed = 0
+19:18:42.751: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:42.852: WAITING: Target not confirmed moving - Speed = 0
+19:18:42.858: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:42.959: WAITING: Target not confirmed moving - Speed = 0
+19:18:42.964: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:43.065: WAITING: Target not confirmed moving - Speed = 0
+19:18:43.070: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:43.171: WAITING: Target not confirmed moving - Speed = 0
+19:18:43.177: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:43.278: WAITING: Target not confirmed moving - Speed = 0
+19:18:43.283: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:43.383: WAITING: Target not confirmed moving - Speed = 0
+19:18:43.389: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:43.490: WAITING: Target not confirmed moving - Speed = 0
+19:18:43.496: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:43.596: WAITING: Target not confirmed moving - Speed = 0
+19:18:43.602: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:43.702: WAITING: Target not confirmed moving - Speed = 0
+19:18:43.708: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:43.809: WAITING: Target not confirmed moving - Speed = 0
+19:18:43.815: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:43.916: WAITING: Target not confirmed moving - Speed = 0
+19:18:43.920: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:44.020: WAITING: Target not confirmed moving - Speed = 0
+19:18:44.026: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:44.126: WAITING: Target not confirmed moving - Speed = 0
+19:18:44.132: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:44.233: WAITING: Target not confirmed moving - Speed = 0
+19:18:44.238: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:44.338: WAITING: Target not confirmed moving - Speed = 0
+19:18:44.342: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:44.443: WAITING: Target not confirmed moving - Speed = 0
+19:18:44.449: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:44.549: WAITING: Target not confirmed moving - Speed = 0
+19:18:44.554: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:44.655: WAITING: Target not confirmed moving - Speed = 0
+19:18:44.661: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:44.762: WAITING: Target not confirmed moving - Speed = 0
+19:18:44.768: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:44.869: WAITING: Target not confirmed moving - Speed = 0
+19:18:44.873: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:44.974: WAITING: Target not confirmed moving - Speed = 0
+19:18:44.980: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:45.080: WAITING: Target not confirmed moving - Speed = 0
+19:18:45.086: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:45.187: WAITING: Target not confirmed moving - Speed = 0
+19:18:45.193: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:45.294: WAITING: Target not confirmed moving - Speed = 0
+19:18:45.299: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:45.400: WAITING: Target not confirmed moving - Speed = 0
+19:18:45.406: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:45.506: WAITING: Target not confirmed moving - Speed = 0
+19:18:45.512: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:45.612: WAITING: Target not confirmed moving - Speed = 0
+19:18:45.618: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:45.718: WAITING: Target not confirmed moving - Speed = 0
+19:18:45.724: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:45.824: WAITING: Target not confirmed moving - Speed = 0
+19:18:45.830: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:45.930: WAITING: Target not confirmed moving - Speed = 0
+19:18:45.936: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:46.037: WAITING: Target not confirmed moving - Speed = 0
+19:18:46.043: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:46.143: WAITING: Target not confirmed moving - Speed = 0
+19:18:46.149: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:46.249: WAITING: Target not confirmed moving - Speed = 0
+19:18:46.255: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:46.356: WAITING: Target not confirmed moving - Speed = 0
+19:18:46.361: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:46.462: WAITING: Target not confirmed moving - Speed = 0
+19:18:46.468: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:46.568: WAITING: Target not confirmed moving - Speed = 0
+19:18:46.574: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:46.675: WAITING: Target not confirmed moving - Speed = 0
+19:18:46.680: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:46.781: WAITING: Target not confirmed moving - Speed = 0
+19:18:46.787: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:46.887: WAITING: Target not confirmed moving - Speed = 0
+19:18:46.893: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:46.994: WAITING: Target not confirmed moving - Speed = 0
+19:18:47.000: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:47.100: WAITING: Target not confirmed moving - Speed = 0
+19:18:47.106: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:47.207: WAITING: Target not confirmed moving - Speed = 0
+19:18:47.212: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:47.313: WAITING: Target not confirmed moving - Speed = 0
+19:18:47.319: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:47.420: WAITING: Target not confirmed moving - Speed = 0
+19:18:47.425: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:47.526: WAITING: Target not confirmed moving - Speed = 0
+19:18:47.531: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:47.632: WAITING: Target not confirmed moving - Speed = 0
+19:18:47.638: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:47.738: WAITING: Target not confirmed moving - Speed = 0
+19:18:47.744: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:47.845: WAITING: Target not confirmed moving - Speed = 0
+19:18:47.850: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:47.951: WAITING: Target not confirmed moving - Speed = 0
+19:18:47.956: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:48.057: WAITING: Target not confirmed moving - Speed = 0
+19:18:48.064: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:48.164: WAITING: Target not confirmed moving - Speed = 0
+19:18:48.170: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:48.271: WAITING: Target not confirmed moving - Speed = 0
+19:18:48.277: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:48.378: WAITING: Target not confirmed moving - Speed = 0
+19:18:48.382: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:48.483: WAITING: Target not confirmed moving - Speed = 0
+19:18:48.488: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:48.589: WAITING: Target not confirmed moving - Speed = 0
+19:18:48.595: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:48.696: WAITING: Target not confirmed moving - Speed = 0
+19:18:48.701: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:48.801: WAITING: Target not confirmed moving - Speed = 0
+19:18:48.807: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:48.908: WAITING: Target not confirmed moving - Speed = 0
+19:18:48.913: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:49.014: WAITING: Target not confirmed moving - Speed = 0
+19:18:49.019: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:49.120: WAITING: Target not confirmed moving - Speed = 0
+19:18:49.126: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:49.227: WAITING: Target not confirmed moving - Speed = 0
+19:18:49.232: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:49.332: WAITING: Target not confirmed moving - Speed = 0
+19:18:49.337: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:49.438: WAITING: Target not confirmed moving - Speed = 0
+19:18:49.443: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:49.544: WAITING: Target not confirmed moving - Speed = 0
+19:18:49.550: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:49.650: WAITING: Target not confirmed moving - Speed = 0
+19:18:49.654: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:49.755: WAITING: Target not confirmed moving - Speed = 0
+19:18:49.759: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:49.860: WAITING: Target not confirmed moving - Speed = 0
+19:18:49.866: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:49.966: WAITING: Target not confirmed moving - Speed = 0
+19:18:49.971: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:50.071: WAITING: Target not confirmed moving - Speed = 0
+19:18:50.076: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:50.176: WAITING: Target not confirmed moving - Speed = 0
+19:18:50.182: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:50.283: WAITING: Target not confirmed moving - Speed = 0
+19:18:50.288: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:50.389: WAITING: Target not confirmed moving - Speed = 0
+19:18:50.395: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:50.496: WAITING: Target not confirmed moving - Speed = 0
+19:18:50.502: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:50.602: WAITING: Target not confirmed moving - Speed = 0
+19:18:50.607: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:50.707: WAITING: Target not confirmed moving - Speed = 0
+19:18:50.713: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:50.814: WAITING: Target not confirmed moving - Speed = 0
+19:18:50.820: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:50.921: WAITING: Target not confirmed moving - Speed = 0
+19:18:50.925: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:51.025: WAITING: Target not confirmed moving - Speed = 0
+19:18:51.030: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:51.131: WAITING: Target not confirmed moving - Speed = 0
+19:18:51.137: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:51.237: WAITING: Target not confirmed moving - Speed = 0
+19:18:51.242: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:51.342: WAITING: Target not confirmed moving - Speed = 0
+19:18:51.348: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:51.449: WAITING: Target not confirmed moving - Speed = 0
+19:18:51.455: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:51.556: WAITING: Target not confirmed moving - Speed = 0
+19:18:51.561: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:51.662: WAITING: Target not confirmed moving - Speed = 0
+19:18:51.668: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:51.768: WAITING: Target not confirmed moving - Speed = 0
+19:18:51.774: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:51.875: WAITING: Target not confirmed moving - Speed = 0
+19:18:51.879: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:51.980: WAITING: Target not confirmed moving - Speed = 0
+19:18:51.986: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:52.086: WAITING: Target not confirmed moving - Speed = 0
+19:18:52.091: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:52.192: WAITING: Target not confirmed moving - Speed = 0
+19:18:52.196: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:52.297: WAITING: Target not confirmed moving - Speed = 0
+19:18:52.303: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:52.404: WAITING: Target not confirmed moving - Speed = 0
+19:18:52.410: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:52.510: WAITING: Target not confirmed moving - Speed = 0
+19:18:52.515: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:52.616: WAITING: Target not confirmed moving - Speed = 0
+19:18:52.621: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:52.722: WAITING: Target not confirmed moving - Speed = 0
+19:18:52.728: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:52.828: WAITING: Target not confirmed moving - Speed = 0
+19:18:52.834: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:52.935: WAITING: Target not confirmed moving - Speed = 0
+19:18:52.940: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:53.041: WAITING: Target not confirmed moving - Speed = 0
+19:18:53.046: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:53.147: WAITING: Target not confirmed moving - Speed = 0
+19:18:53.152: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:53.253: WAITING: Target not confirmed moving - Speed = 0
+19:18:53.260: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:53.360: WAITING: Target not confirmed moving - Speed = 0
+19:18:53.365: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:53.466: WAITING: Target not confirmed moving - Speed = 0
+19:18:53.470: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:53.571: WAITING: Target not confirmed moving - Speed = 0
+19:18:53.577: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:53.678: WAITING: Target not confirmed moving - Speed = 0
+19:18:53.682: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:53.783: WAITING: Target not confirmed moving - Speed = 0
+19:18:53.789: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:53.890: WAITING: Target not confirmed moving - Speed = 0
+19:18:53.896: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:53.996: WAITING: Target not confirmed moving - Speed = 0
+19:18:54.001: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:54.102: WAITING: Target not confirmed moving - Speed = 0
+19:18:54.108: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:54.209: WAITING: Target not confirmed moving - Speed = 0
+19:18:54.215: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:54.315: WAITING: Target not confirmed moving - Speed = 0
+19:18:54.320: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:54.421: WAITING: Target not confirmed moving - Speed = 0
+19:18:54.427: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:54.528: WAITING: Target not confirmed moving - Speed = 0
+19:18:54.533: Control: Brake: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:18:54.535: Stopping Target-Based ACC System
+*** END TIME: 2025-09-28 19:18:54.601167 ***

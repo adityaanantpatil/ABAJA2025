@@ -1,0 +1,5 @@
+*** AUTONOMOUS DRIVING LOG ***
+*** START TIME: 2025-09-29 19:33:47.878033 ***
+--------------------------------------------------
+19:33:47.878: Starting Autonomous Driving System
+19:33:47.879: ERROR: Could not open camera

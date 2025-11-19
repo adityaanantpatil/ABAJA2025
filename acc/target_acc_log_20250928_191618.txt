@@ -1,0 +1,432 @@
+*** TARGET-BASED ADAPTIVE CRUISE CONTROL LOG ***
+*** START TIME: 2025-09-28 19:16:18.144773 ***
+------------------------------------------------------------
+19:16:18.144: Starting Target-Based Adaptive Cruise Control System
+19:16:18.258: Camera initialized successfully
+19:16:18.281: Radar initialized on channel 1
+19:16:18.283: GNSS initialized on /dev/ttyTHS1
+19:16:18.284: GNSS monitoring started
+19:16:18.284: Enhanced radar monitoring started
+19:16:18.285: Target-based ACC control loop started
+19:16:18.285: Camera display started
+19:16:18.285: All systems started successfully
+19:16:20.155: TARGET-BASED ACC ACTIVATED - Waiting for target movement
+19:16:20.178: WAITING: Target not confirmed moving - Speed = 0
+19:16:20.283: WAITING: Target not confirmed moving - Speed = 0
+19:16:20.390: WAITING: Target not confirmed moving - Speed = 0
+19:16:20.496: WAITING: Target not confirmed moving - Speed = 0
+19:16:20.502: TARGET MOVEMENT DETECTED: Vel=1.00m/s, Dist=6.7m
+19:16:20.601: WAITING: Target not confirmed moving - Speed = 0
+19:16:20.707: WAITING: Target not confirmed moving - Speed = 0
+19:16:20.814: WAITING: Target not confirmed moving - Speed = 0
+19:16:20.919: WAITING: Target not confirmed moving - Speed = 0
+19:16:21.025: WAITING: Target not confirmed moving - Speed = 0
+19:16:21.130: WAITING: Target not confirmed moving - Speed = 0
+19:16:21.236: WAITING: Target not confirmed moving - Speed = 0
+19:16:21.342: WAITING: Target not confirmed moving - Speed = 0
+19:16:21.448: WAITING: Target not confirmed moving - Speed = 0
+19:16:21.554: EMERGENCY BRAKE: 6.3m < 4m - Target speed: 0 km/h
+19:16:21.660: EMERGENCY BRAKE: 6.3m < 4m - Target speed: 0 km/h
+19:16:21.765: EMERGENCY BRAKE: 6.3m < 4m - Target speed: 0 km/h
+19:16:21.871: EMERGENCY BRAKE: 6.3m < 4m - Target speed: 0 km/h
+19:16:21.977: EMERGENCY BRAKE: 6.3m < 4m - Target speed: 0 km/h
+19:16:22.084: EMERGENCY BRAKE: 6.3m < 4m - Target speed: 0 km/h
+19:16:22.189: EMERGENCY BRAKE: 6.3m < 4m - Target speed: 0 km/h
+19:16:22.296: EMERGENCY BRAKE: 6.3m < 4m - Target speed: 0 km/h
+19:16:22.402: EMERGENCY BRAKE: 6.3m < 4m - Target speed: 0 km/h
+19:16:22.507: EMERGENCY BRAKE: 6.3m < 4m - Target speed: 0 km/h
+19:16:22.614: EMERGENCY BRAKE: 6.3m < 4m - Target speed: 0 km/h
+19:16:22.721: EMERGENCY BRAKE: 6.3m < 4m - Target speed: 0 km/h
+19:16:22.826: WAITING: Target not confirmed moving - Speed = 0
+19:16:22.930: WAITING: Target not confirmed moving - Speed = 0
+19:16:23.036: WAITING: Target not confirmed moving - Speed = 0
+19:16:23.142: WAITING: Target not confirmed moving - Speed = 0
+19:16:23.248: WAITING: Target not confirmed moving - Speed = 0
+19:16:23.354: WAITING: Target not confirmed moving - Speed = 0
+19:16:23.460: WAITING: Target not confirmed moving - Speed = 0
+19:16:23.566: WAITING: Target not confirmed moving - Speed = 0
+19:16:23.672: WAITING: Target not confirmed moving - Speed = 0
+19:16:23.777: WAITING: Target not confirmed moving - Speed = 0
+19:16:23.883: WAITING: Target not confirmed moving - Speed = 0
+19:16:23.990: WAITING: Target not confirmed moving - Speed = 0
+19:16:24.095: WAITING: Target not confirmed moving - Speed = 0
+19:16:24.199: WAITING: Target not confirmed moving - Speed = 0
+19:16:24.306: WAITING: Target not confirmed moving - Speed = 0
+19:16:24.412: WAITING: Target not confirmed moving - Speed = 0
+19:16:24.518: WAITING: Target not confirmed moving - Speed = 0
+19:16:24.624: WAITING: Target not confirmed moving - Speed = 0
+19:16:24.729: WAITING: Target not confirmed moving - Speed = 0
+19:16:24.835: WAITING: Target not confirmed moving - Speed = 0
+19:16:24.942: WAITING: Target not confirmed moving - Speed = 0
+19:16:25.047: WAITING: Target not confirmed moving - Speed = 0
+19:16:25.154: WAITING: Target not confirmed moving - Speed = 0
+19:16:25.261: WAITING: Target not confirmed moving - Speed = 0
+19:16:25.366: WAITING: Target not confirmed moving - Speed = 0
+19:16:25.472: WAITING: Target not confirmed moving - Speed = 0
+19:16:25.555: EMERGENCY BRAKE ACTIVATED
+19:16:25.578: WAITING: Target not confirmed moving - Speed = 0
+19:16:25.583: Control: Brake: 92% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:25.683: WAITING: Target not confirmed moving - Speed = 0
+19:16:25.689: Control: Brake: 84% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:25.790: WAITING: Target not confirmed moving - Speed = 0
+19:16:25.796: Control: Brake: 76% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:25.898: WAITING: Target not confirmed moving - Speed = 0
+19:16:25.902: Control: Brake: 68% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:26.002: WAITING: Target not confirmed moving - Speed = 0
+19:16:26.008: Control: Brake: 60% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:26.109: WAITING: Target not confirmed moving - Speed = 0
+19:16:26.115: Control: Brake: 52% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:26.215: WAITING: Target not confirmed moving - Speed = 0
+19:16:26.220: Control: Brake: 44% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:26.320: WAITING: Target not confirmed moving - Speed = 0
+19:16:26.326: Control: Brake: 36% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:26.427: WAITING: Target not confirmed moving - Speed = 0
+19:16:26.433: Control: Brake: 28% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:26.534: WAITING: Target not confirmed moving - Speed = 0
+19:16:26.539: Control: Brake: 20% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:26.639: WAITING: Target not confirmed moving - Speed = 0
+19:16:26.645: Control: Brake: 12% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:26.712: TARGET MOVEMENT DETECTED: Vel=1.20m/s, Dist=6.2m
+19:16:26.746: WAITING: Target not confirmed moving - Speed = 0
+19:16:26.751: Control: Brake: 4% | Speed: 0.0/0.0 km/h | Distance: 6.2m | Moving: False
+19:16:26.852: WAITING: Target not confirmed moving - Speed = 0
+19:16:26.957: WAITING: Target not confirmed moving - Speed = 0
+19:16:27.062: WAITING: Target not confirmed moving - Speed = 0
+19:16:27.169: WAITING: Target not confirmed moving - Speed = 0
+19:16:27.274: WAITING: Target not confirmed moving - Speed = 0
+19:16:27.380: WAITING: Target not confirmed moving - Speed = 0
+19:16:27.486: WAITING: Target not confirmed moving - Speed = 0
+19:16:27.592: WAITING: Target not confirmed moving - Speed = 0
+19:16:27.698: WAITING: Target not confirmed moving - Speed = 0
+19:16:27.805: EMERGENCY BRAKE: 6.9m < 4m - Target speed: 0 km/h
+19:16:27.911: EMERGENCY BRAKE: 6.9m < 4m - Target speed: 0 km/h
+19:16:28.017: EMERGENCY BRAKE: 6.9m < 4m - Target speed: 0 km/h
+19:16:28.123: EMERGENCY BRAKE: 6.9m < 4m - Target speed: 0 km/h
+19:16:28.229: EMERGENCY BRAKE: 6.9m < 4m - Target speed: 0 km/h
+19:16:28.335: EMERGENCY BRAKE: 6.9m < 4m - Target speed: 0 km/h
+19:16:28.441: EMERGENCY BRAKE: 6.9m < 4m - Target speed: 0 km/h
+19:16:28.547: EMERGENCY BRAKE: 6.9m < 4m - Target speed: 0 km/h
+19:16:28.653: EMERGENCY BRAKE: 6.9m < 4m - Target speed: 0 km/h
+19:16:28.759: EMERGENCY BRAKE: 6.9m < 4m - Target speed: 0 km/h
+19:16:28.864: FOLLOWING: 10.6m - Target speed: 8.7 km/h
+19:16:28.869: Control: Throttle: 4% | Speed: 0.0/8.7 km/h | Distance: 10.6m | Moving: True
+19:16:28.971: FOLLOWING: 11.1m - Target speed: 9.5 km/h
+19:16:28.976: Control: Throttle: 8% | Speed: 0.0/9.5 km/h | Distance: 11.1m | Moving: True
+19:16:29.076: FOLLOWING: 11.4m - Target speed: 9.9 km/h
+19:16:29.082: Control: Throttle: 12% | Speed: 0.0/9.9 km/h | Distance: 11.4m | Moving: True
+19:16:29.183: FOLLOWING: 11.6m - Target speed: 10.2 km/h
+19:16:29.189: Control: Throttle: 16% | Speed: 0.0/10.2 km/h | Distance: 11.6m | Moving: True
+19:16:29.289: FOLLOWING: 12.2m - Target speed: 11.0 km/h
+19:16:29.294: Control: Throttle: 20% | Speed: 0.0/11.0 km/h | Distance: 12.2m | Moving: True
+19:16:29.395: FOLLOWING: 12.5m - Target speed: 11.4 km/h
+19:16:29.401: Control: Throttle: 24% | Speed: 0.0/11.4 km/h | Distance: 12.5m | Moving: True
+19:16:29.502: FOLLOWING: 12.7m - Target speed: 11.8 km/h
+19:16:29.507: Control: Throttle: 28% | Speed: 0.0/11.8 km/h | Distance: 12.7m | Moving: True
+19:16:29.608: FOLLOWING: 13.3m - Target speed: 12.6 km/h
+19:16:29.612: Control: Throttle: 32% | Speed: 0.0/12.6 km/h | Distance: 13.3m | Moving: True
+19:16:29.713: FOLLOWING: 13.6m - Target speed: 13.0 km/h
+19:16:29.718: Control: Throttle: 36% | Speed: 0.0/13.0 km/h | Distance: 13.6m | Moving: True
+19:16:29.819: FOLLOWING: 13.9m - Target speed: 13.4 km/h
+19:16:29.825: Control: Throttle: 40% | Speed: 0.0/13.4 km/h | Distance: 13.9m | Moving: True
+19:16:29.926: FOLLOWING: 14.5m - Target speed: 14.3 km/h
+19:16:29.930: Control: Throttle: 44% | Speed: 0.0/14.3 km/h | Distance: 14.5m | Moving: True
+19:16:30.030: FOLLOWING: 14.8m - Target speed: 14.7 km/h
+19:16:30.036: Control: Throttle: 48% | Speed: 0.0/14.7 km/h | Distance: 14.8m | Moving: True
+19:16:30.137: FOLLOWING: 15.1m - Target speed: 15.1 km/h
+19:16:30.143: Control: Throttle: 52% | Speed: 0.0/15.1 km/h | Distance: 15.1m | Moving: True
+19:16:30.244: FOLLOWING: 15.6m - Target speed: 15.6 km/h
+19:16:30.247: Control: Throttle: 56% | Speed: 0.0/15.6 km/h | Distance: 15.6m | Moving: True
+19:16:30.348: FOLLOWING: 15.9m - Target speed: 15.9 km/h
+19:16:30.355: Control: Throttle: 60% | Speed: 0.0/15.9 km/h | Distance: 15.9m | Moving: True
+19:16:30.456: FOLLOWING: 16.3m - Target speed: 16.3 km/h
+19:16:30.462: Control: Throttle: 64% | Speed: 0.0/16.3 km/h | Distance: 16.3m | Moving: True
+19:16:30.562: FOLLOWING: 16.8m - Target speed: 16.8 km/h
+19:16:30.566: Control: Throttle: 68% | Speed: 0.0/16.8 km/h | Distance: 16.8m | Moving: True
+19:16:30.667: FOLLOWING: 17.2m - Target speed: 17.2 km/h
+19:16:30.673: Control: Throttle: 72% | Speed: 0.0/17.2 km/h | Distance: 17.2m | Moving: True
+19:16:30.774: FOLLOWING: 17.5m - Target speed: 17.5 km/h
+19:16:30.780: Control: Throttle: 76% | Speed: 0.0/17.5 km/h | Distance: 17.5m | Moving: True
+19:16:30.880: FOLLOWING: 18.0m - Target speed: 18.0 km/h
+19:16:30.886: Control: Throttle: 80% | Speed: 0.0/18.0 km/h | Distance: 18.0m | Moving: True
+19:16:30.986: FOLLOWING: 18.3m - Target speed: 18.3 km/h
+19:16:30.993: Control: Throttle: 84% | Speed: 0.0/18.3 km/h | Distance: 18.3m | Moving: True
+19:16:31.093: FOLLOWING: 18.6m - Target speed: 18.6 km/h
+19:16:31.099: Control: Throttle: 88% | Speed: 0.0/18.6 km/h | Distance: 18.6m | Moving: True
+19:16:31.200: FOLLOWING: 19.2m - Target speed: 19.2 km/h
+19:16:31.206: Control: Throttle: 92% | Speed: 0.0/19.2 km/h | Distance: 19.2m | Moving: True
+19:16:31.306: FOLLOWING: 19.5m - Target speed: 19.5 km/h
+19:16:31.313: Control: Throttle: 96% | Speed: 0.0/19.5 km/h | Distance: 19.5m | Moving: True
+19:16:31.413: FOLLOWING: 19.8m - Target speed: 19.8 km/h
+19:16:31.418: Control: Throttle: 100% | Speed: 0.0/19.8 km/h | Distance: 19.8m | Moving: True
+19:16:31.519: FOLLOWING: 20.4m - Target speed: 20.4 km/h
+19:16:31.525: Control: Throttle: 100% | Speed: 0.0/20.4 km/h | Distance: 20.4m | Moving: True
+19:16:31.626: FOLLOWING: 20.8m - Target speed: 20.8 km/h
+19:16:31.631: Control: Throttle: 100% | Speed: 0.0/20.8 km/h | Distance: 20.8m | Moving: True
+19:16:31.732: FOLLOWING: 21.1m - Target speed: 21.1 km/h
+19:16:31.738: Control: Throttle: 100% | Speed: 0.0/21.1 km/h | Distance: 21.1m | Moving: True
+19:16:31.838: FOLLOWING: 21.7m - Target speed: 21.7 km/h
+19:16:31.844: Control: Throttle: 100% | Speed: 0.0/21.7 km/h | Distance: 21.7m | Moving: True
+19:16:31.945: FOLLOWING: 22.0m - Target speed: 22.0 km/h
+19:16:31.950: Control: Throttle: 100% | Speed: 0.0/22.0 km/h | Distance: 22.0m | Moving: True
+19:16:32.051: FOLLOWING: 22.3m - Target speed: 22.3 km/h
+19:16:32.057: Control: Throttle: 100% | Speed: 0.0/22.3 km/h | Distance: 22.3m | Moving: True
+19:16:32.157: FOLLOWING: 23.0m - Target speed: 23.0 km/h
+19:16:32.163: Control: Throttle: 100% | Speed: 0.0/23.0 km/h | Distance: 23.0m | Moving: True
+19:16:32.264: FOLLOWING: 23.3m - Target speed: 23.3 km/h
+19:16:32.269: Control: Throttle: 100% | Speed: 0.0/23.3 km/h | Distance: 23.3m | Moving: True
+19:16:32.370: FOLLOWING: 23.6m - Target speed: 23.6 km/h
+19:16:32.376: Control: Throttle: 100% | Speed: 0.0/23.6 km/h | Distance: 23.6m | Moving: True
+19:16:32.476: FOLLOWING: 24.2m - Target speed: 24.2 km/h
+19:16:32.482: Control: Throttle: 100% | Speed: 0.0/24.2 km/h | Distance: 24.2m | Moving: True
+19:16:32.582: FOLLOWING: 24.5m - Target speed: 24.5 km/h
+19:16:32.588: Control: Throttle: 100% | Speed: 0.0/24.5 km/h | Distance: 24.5m | Moving: True
+19:16:32.689: FOLLOWING: 24.8m - Target speed: 24.8 km/h
+19:16:32.695: Control: Throttle: 100% | Speed: 0.0/24.8 km/h | Distance: 24.8m | Moving: True
+19:16:32.795: FREE DRIVING: 25.4m - Cruising at 25.0 km/h
+19:16:32.801: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 25.4m | Moving: True
+19:16:32.902: FREE DRIVING: 25.7m - Cruising at 25.0 km/h
+19:16:32.907: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 25.7m | Moving: True
+19:16:33.008: FREE DRIVING: 25.9m - Cruising at 25.0 km/h
+19:16:33.014: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 25.9m | Moving: True
+19:16:33.115: FREE DRIVING: 26.5m - Cruising at 25.0 km/h
+19:16:33.121: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 26.5m | Moving: True
+19:16:33.221: FREE DRIVING: 26.7m - Cruising at 25.0 km/h
+19:16:33.227: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 26.7m | Moving: True
+19:16:33.328: FREE DRIVING: 27.0m - Cruising at 25.0 km/h
+19:16:33.334: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 27.0m | Moving: True
+19:16:33.435: FREE DRIVING: 27.5m - Cruising at 25.0 km/h
+19:16:33.441: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 27.5m | Moving: True
+19:16:33.541: FREE DRIVING: 27.8m - Cruising at 25.0 km/h
+19:16:33.547: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 27.8m | Moving: True
+19:16:33.648: FREE DRIVING: 28.0m - Cruising at 25.0 km/h
+19:16:33.653: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 28.0m | Moving: True
+19:16:33.754: FREE DRIVING: 28.4m - Cruising at 25.0 km/h
+19:16:33.760: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 28.4m | Moving: True
+19:16:33.861: FREE DRIVING: 28.6m - Cruising at 25.0 km/h
+19:16:33.866: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 28.6m | Moving: True
+19:16:33.967: FREE DRIVING: 28.9m - Cruising at 25.0 km/h
+19:16:33.973: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 28.9m | Moving: True
+19:16:34.073: FREE DRIVING: 29.1m - Cruising at 25.0 km/h
+19:16:34.079: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 29.3m | Moving: True
+19:16:34.180: FREE DRIVING: 29.5m - Cruising at 25.0 km/h
+19:16:34.185: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 29.5m | Moving: True
+19:16:34.286: FREE DRIVING: 29.7m - Cruising at 25.0 km/h
+19:16:34.291: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 29.7m | Moving: True
+19:16:34.392: FREE DRIVING: 30.0m - Cruising at 25.0 km/h
+19:16:34.398: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 30.2m | Moving: True
+19:16:34.499: FREE DRIVING: 30.4m - Cruising at 25.0 km/h
+19:16:34.504: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 30.4m | Moving: True
+19:16:34.605: FREE DRIVING: 30.6m - Cruising at 25.0 km/h
+19:16:34.610: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 30.6m | Moving: True
+19:16:34.711: FREE DRIVING: 30.8m - Cruising at 25.0 km/h
+19:16:34.716: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 31.1m | Moving: True
+19:16:34.817: FREE DRIVING: 31.3m - Cruising at 25.0 km/h
+19:16:34.823: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 31.3m | Moving: True
+19:16:34.924: FREE DRIVING: 31.5m - Cruising at 25.0 km/h
+19:16:34.928: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 31.5m | Moving: True
+19:16:35.029: FREE DRIVING: 31.7m - Cruising at 25.0 km/h
+19:16:35.033: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 31.7m | Moving: True
+19:16:35.133: FREE DRIVING: 32.2m - Cruising at 25.0 km/h
+19:16:35.139: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 32.2m | Moving: True
+19:16:35.240: FREE DRIVING: 32.4m - Cruising at 25.0 km/h
+19:16:35.245: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 32.4m | Moving: True
+19:16:35.346: FREE DRIVING: 32.7m - Cruising at 25.0 km/h
+19:16:35.352: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 32.7m | Moving: True
+19:16:35.452: FREE DRIVING: 33.1m - Cruising at 25.0 km/h
+19:16:35.458: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 33.1m | Moving: True
+19:16:35.559: FREE DRIVING: 33.3m - Cruising at 25.0 km/h
+19:16:35.564: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 33.3m | Moving: True
+19:16:35.665: FREE DRIVING: 33.6m - Cruising at 25.0 km/h
+19:16:35.671: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 33.6m | Moving: True
+19:16:35.772: FREE DRIVING: 34.0m - Cruising at 25.0 km/h
+19:16:35.777: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 34.0m | Moving: True
+19:16:35.878: FREE DRIVING: 34.3m - Cruising at 25.0 km/h
+19:16:35.882: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 34.3m | Moving: True
+19:16:35.983: FREE DRIVING: 34.6m - Cruising at 25.0 km/h
+19:16:35.988: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 34.6m | Moving: True
+19:16:36.089: FREE DRIVING: 35.1m - Cruising at 25.0 km/h
+19:16:36.095: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 35.1m | Moving: True
+19:16:36.196: FREE DRIVING: 35.3m - Cruising at 25.0 km/h
+19:16:36.200: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 35.3m | Moving: True
+19:16:36.300: FREE DRIVING: 35.6m - Cruising at 25.0 km/h
+19:16:36.306: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 35.6m | Moving: True
+19:16:36.407: FREE DRIVING: 36.1m - Cruising at 25.0 km/h
+19:16:36.412: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 36.1m | Moving: True
+19:16:36.513: FREE DRIVING: 36.4m - Cruising at 25.0 km/h
+19:16:36.517: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 36.4m | Moving: True
+19:16:36.618: FREE DRIVING: 36.6m - Cruising at 25.0 km/h
+19:16:36.624: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 36.6m | Moving: True
+19:16:36.725: FREE DRIVING: 37.2m - Cruising at 25.0 km/h
+19:16:36.733: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 37.2m | Moving: True
+19:16:36.834: FREE DRIVING: 37.4m - Cruising at 25.0 km/h
+19:16:36.839: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 37.4m | Moving: True
+19:16:36.940: FREE DRIVING: 37.7m - Cruising at 25.0 km/h
+19:16:36.946: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 37.7m | Moving: True
+19:16:37.047: FREE DRIVING: 38.2m - Cruising at 25.0 km/h
+19:16:37.051: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 38.2m | Moving: True
+19:16:37.152: FREE DRIVING: 38.5m - Cruising at 25.0 km/h
+19:16:37.158: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 38.5m | Moving: True
+19:16:37.259: FREE DRIVING: 38.8m - Cruising at 25.0 km/h
+19:16:37.265: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 38.8m | Moving: True
+19:16:37.366: FREE DRIVING: 39.3m - Cruising at 25.0 km/h
+19:16:37.371: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 39.3m | Moving: True
+19:16:37.472: FREE DRIVING: 39.5m - Cruising at 25.0 km/h
+19:16:37.478: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 39.5m | Moving: True
+19:16:37.578: FREE DRIVING: 39.7m - Cruising at 25.0 km/h
+19:16:37.584: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 39.7m | Moving: True
+19:16:37.685: FREE DRIVING: 40.0m - Cruising at 25.0 km/h
+19:16:37.691: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 40.0m | Moving: True
+19:16:37.792: FREE DRIVING: 40.0m - Cruising at 25.0 km/h
+19:16:37.797: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 40.0m | Moving: True
+19:16:37.898: FREE DRIVING: 40.0m - Cruising at 25.0 km/h
+19:16:37.903: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 40.0m | Moving: True
+19:16:38.004: FREE DRIVING: 40.0m - Cruising at 25.0 km/h
+19:16:38.009: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 40.0m | Moving: True
+19:16:38.110: FREE DRIVING: 40.0m - Cruising at 25.0 km/h
+19:16:38.116: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 40.0m | Moving: True
+19:16:38.217: FREE DRIVING: 40.0m - Cruising at 25.0 km/h
+19:16:38.222: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 40.0m | Moving: True
+19:16:38.323: FREE DRIVING: 40.0m - Cruising at 25.0 km/h
+19:16:38.328: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 40.0m | Moving: True
+19:16:38.429: FREE DRIVING: 40.0m - Cruising at 25.0 km/h
+19:16:38.435: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 40.0m | Moving: True
+19:16:38.536: FREE DRIVING: 40.0m - Cruising at 25.0 km/h
+19:16:38.540: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 40.0m | Moving: True
+19:16:38.641: FREE DRIVING: 40.0m - Cruising at 25.0 km/h
+19:16:38.646: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 40.0m | Moving: True
+19:16:38.747: FREE DRIVING: 40.0m - Cruising at 25.0 km/h
+19:16:38.753: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 40.0m | Moving: True
+19:16:38.854: FREE DRIVING: 40.0m - Cruising at 25.0 km/h
+19:16:38.858: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 40.0m | Moving: True
+19:16:38.959: FREE DRIVING: 40.0m - Cruising at 25.0 km/h
+19:16:38.963: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 40.0m | Moving: True
+19:16:39.064: FREE DRIVING: 40.0m - Cruising at 25.0 km/h
+19:16:39.070: Control: Throttle: 100% | Speed: 0.0/25.0 km/h | Distance: 40.0m | Moving: True
+19:16:39.171: WAITING: Target not confirmed moving - Speed = 0
+19:16:39.175: Control: Brake: 6% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:39.276: WAITING: Target not confirmed moving - Speed = 0
+19:16:39.281: Control: Throttle: 4% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:39.382: WAITING: Target not confirmed moving - Speed = 0
+19:16:39.388: Control: Throttle: 8% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:39.489: WAITING: Target not confirmed moving - Speed = 0
+19:16:39.493: Control: Throttle: 12% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:39.594: WAITING: Target not confirmed moving - Speed = 0
+19:16:39.600: Control: Throttle: 16% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:39.700: WAITING: Target not confirmed moving - Speed = 0
+19:16:39.706: Control: Throttle: 20% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:39.807: WAITING: Target not confirmed moving - Speed = 0
+19:16:39.812: Control: Throttle: 24% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:39.912: WAITING: Target not confirmed moving - Speed = 0
+19:16:39.918: Control: Throttle: 28% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:40.019: WAITING: Target not confirmed moving - Speed = 0
+19:16:40.025: Control: Throttle: 32% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:40.127: WAITING: Target not confirmed moving - Speed = 0
+19:16:40.133: Control: Throttle: 36% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:40.233: WAITING: Target not confirmed moving - Speed = 0
+19:16:40.239: Control: Throttle: 40% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:40.340: WAITING: Target not confirmed moving - Speed = 0
+19:16:40.345: Control: Throttle: 44% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:40.445: WAITING: Target not confirmed moving - Speed = 0
+19:16:40.451: Control: Throttle: 48% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:40.552: WAITING: Target not confirmed moving - Speed = 0
+19:16:40.558: Control: Throttle: 52% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:40.659: WAITING: Target not confirmed moving - Speed = 0
+19:16:40.663: Control: Throttle: 56% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:40.764: WAITING: Target not confirmed moving - Speed = 0
+19:16:40.770: Control: Throttle: 60% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:40.870: WAITING: Target not confirmed moving - Speed = 0
+19:16:40.876: Control: Throttle: 64% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:40.977: WAITING: Target not confirmed moving - Speed = 0
+19:16:40.981: Control: Throttle: 68% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:41.082: WAITING: Target not confirmed moving - Speed = 0
+19:16:41.088: Control: Throttle: 72% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:41.189: WAITING: Target not confirmed moving - Speed = 0
+19:16:41.194: Control: Throttle: 76% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:41.295: WAITING: Target not confirmed moving - Speed = 0
+19:16:41.300: Control: Throttle: 80% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:41.401: WAITING: Target not confirmed moving - Speed = 0
+19:16:41.407: Control: Throttle: 84% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:41.508: WAITING: Target not confirmed moving - Speed = 0
+19:16:41.513: Control: Throttle: 88% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:41.614: WAITING: Target not confirmed moving - Speed = 0
+19:16:41.620: Control: Throttle: 92% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:41.720: WAITING: Target not confirmed moving - Speed = 0
+19:16:41.726: Control: Throttle: 96% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:41.827: WAITING: Target not confirmed moving - Speed = 0
+19:16:41.832: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:41.932: WAITING: Target not confirmed moving - Speed = 0
+19:16:41.938: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:42.039: WAITING: Target not confirmed moving - Speed = 0
+19:16:42.045: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:42.145: WAITING: Target not confirmed moving - Speed = 0
+19:16:42.150: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:42.251: WAITING: Target not confirmed moving - Speed = 0
+19:16:42.257: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:42.357: WAITING: Target not confirmed moving - Speed = 0
+19:16:42.363: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:42.464: WAITING: Target not confirmed moving - Speed = 0
+19:16:42.468: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:42.568: WAITING: Target not confirmed moving - Speed = 0
+19:16:42.574: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:42.675: WAITING: Target not confirmed moving - Speed = 0
+19:16:42.681: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:42.781: WAITING: Target not confirmed moving - Speed = 0
+19:16:42.786: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:42.886: WAITING: Target not confirmed moving - Speed = 0
+19:16:42.892: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:42.993: WAITING: Target not confirmed moving - Speed = 0
+19:16:42.999: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:43.100: WAITING: Target not confirmed moving - Speed = 0
+19:16:43.104: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:43.205: WAITING: Target not confirmed moving - Speed = 0
+19:16:43.210: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:43.311: WAITING: Target not confirmed moving - Speed = 0
+19:16:43.317: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:43.418: WAITING: Target not confirmed moving - Speed = 0
+19:16:43.422: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:43.523: WAITING: Target not confirmed moving - Speed = 0
+19:16:43.527: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:43.627: WAITING: Target not confirmed moving - Speed = 0
+19:16:43.631: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:43.731: WAITING: Target not confirmed moving - Speed = 0
+19:16:43.736: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:43.836: WAITING: Target not confirmed moving - Speed = 0
+19:16:43.842: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:43.943: WAITING: Target not confirmed moving - Speed = 0
+19:16:43.948: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:44.049: WAITING: Target not confirmed moving - Speed = 0
+19:16:44.054: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:44.154: WAITING: Target not confirmed moving - Speed = 0
+19:16:44.160: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:44.261: WAITING: Target not confirmed moving - Speed = 0
+19:16:44.267: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:44.368: WAITING: Target not confirmed moving - Speed = 0
+19:16:44.373: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:44.474: WAITING: Target not confirmed moving - Speed = 0
+19:16:44.480: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:44.581: WAITING: Target not confirmed moving - Speed = 0
+19:16:44.586: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:44.687: WAITING: Target not confirmed moving - Speed = 0
+19:16:44.693: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:44.793: WAITING: Target not confirmed moving - Speed = 0
+19:16:44.799: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:44.899: WAITING: Target not confirmed moving - Speed = 0
+19:16:44.905: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:45.006: WAITING: Target not confirmed moving - Speed = 0
+19:16:45.011: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:45.112: WAITING: Target not confirmed moving - Speed = 0
+19:16:45.118: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:45.218: WAITING: Target not confirmed moving - Speed = 0
+19:16:45.225: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:45.325: WAITING: Target not confirmed moving - Speed = 0
+19:16:45.331: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:45.431: WAITING: Target not confirmed moving - Speed = 0
+19:16:45.437: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:45.538: WAITING: Target not confirmed moving - Speed = 0
+19:16:45.543: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:45.644: WAITING: Target not confirmed moving - Speed = 0
+19:16:45.649: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:45.750: WAITING: Target not confirmed moving - Speed = 0
+19:16:45.756: Control: Throttle: 100% | Speed: 0.0/0.0 km/h | Distance: infm | Moving: False
+19:16:45.757: Stopping Target-Based ACC System
+*** END TIME: 2025-09-28 19:16:45.824566 ***

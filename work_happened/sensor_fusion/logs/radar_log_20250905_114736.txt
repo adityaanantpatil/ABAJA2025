@@ -1,0 +1,17 @@
+canlib version: 8.49
+Logging to: radar_logs/radar_log_20250905_114736.txt
+Using channel: Kvaser USBcan Light 2xHS (channel 0), EAN: 73-30130-00714-7
+Starting radar data acquisition...
+Make sure radar is powered (12V) and CAN connections are proper
+Press Ctrl+C to stop
+Stats: 100 frames, 3424.5 FPS
+Stats: 200 frames, 3543.0 FPS
+Stats: 300 frames, 3537.3 FPS
+Stats: 400 frames, 3537.2 FPS
+Stats: 500 frames, 231.8 FPS
+Stats: 600 frames, 274.5 FPS
+Stats: 700 frames, 316.2 FPS
+Stats: 800 frames, 357.0 FPS
+
+Stopping radar acquisition...
+Radar session ended. Log saved to: radar_logs/radar_log_20250905_114736.txt

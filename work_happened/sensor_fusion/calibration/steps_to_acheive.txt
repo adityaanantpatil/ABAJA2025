@@ -1,0 +1,27 @@
+Step 2: Coordinate System Calibration(done)
+
+This initial, one-time process establishes the mathematical relationship between the camera's perspective and the vehicle's physical space. A common origin is defined at the center of the vehicle's front axle on the ground, serving as a universal reference point. The primary task is to find the extrinsic parameters—the camera's height, pitch, yaw, and roll relative to the vehicle—by using a calibration target like a large checkerboard. This calibration results in a transformation matrix that allows the system to accurately project any pixel from the camera's 2D image onto the 3D ground plane, translating it into real-world longitudinal (X) and lateral (Y) distances in meters within the vehicle's coordinate system.
+
+Phase 2: The Real-Time Fusion Loop
+
+Following calibration, the system enters its continuous operational state, the real-time fusion loop. This core software process runs constantly as the vehicle operates, performing all subsequent steps to perceive and interpret the environment.
+
+Step 3: Acquire Data from Both Sensors
+
+In this step, the system simultaneously gathers data from both the radar and the camera. The software listens to the vehicle's CAN bus to capture Tracked Object Info messages from the Starkenn Radar (CAN IDs 0x710-0x72F). For each object tracked, the radar provides its precise longitudinal and lateral distance (Xdistance​, Ydistance​), relative speeds (Vx​, Vy​), and a unique Tracking ID. In parallel, the system captures video frames from the camera and processes them with a YOLOv10 model. For every person detected, the model outputs a 2D bounding box in pixel coordinates along with a confidence score.
+
+Step 4: Transform Camera Detections
+
+To make the sensor data comparable, the camera's pixel-based detections must be converted into the radar's real-world metric coordinate system. Using the transformation matrix derived from the calibration step, the system takes the bottom-center point of each person's bounding box and projects it onto the ground plane. This action transforms the 2D pixel detection into an estimated (X, Y) position in meters. At the conclusion of this step, for each moment in time, the system holds two distinct lists: a radar list containing objects with accurate distance and velocity, and a camera list containing objects identified as "person" with an estimated position.
+
+Step 5: Associate Detections with Nearest Neighbor (NN)
+
+With both sensor outputs in a common coordinate system, the next step is to match objects between the two lists. A "gating" mechanism is first applied as a quick filter, where for each person detected by the camera, only radar tracks within a reasonable proximity (e.g., a 3-meter radius) are considered for a match. This prevents illogical associations between distant objects. For each camera detection, the system then calculates the Euclidean distance, using the formula distance=(Xcamera​−Xradar​)2+(Ycamera​−Yradar​)2​, to every radar track that passed the gating check. The radar track with the smallest calculated distance is identified as the "Nearest Neighbor," creating a confirmed pair between the YOLO detection and the radar track.
+
+Step 6: Fuse the Paired Objects
+
+Once a camera object is successfully matched with a radar object, their data is merged to create a single, high-confidence "fused" object. This new object cherry-picks the best attributes from each sensor. It discards the camera's estimated position in favor of the radar's far more accurate Xdistance​, Ydistance​, Vx​, and Vy​ measurements. Conversely, it takes the classification label ("person") from the YOLO model, as the radar cannot identify the type of object it is tracking. The existence of this fused object is now confirmed by two different types of sensors, making it significantly more reliable than a detection from a single source.
+
+Step 7: Act on Fused Data for AEB/ACC
+
+The final output of the fusion process is a high-confidence list of objects around the vehicle, which the ADAS logic can now act upon. For Autonomous Emergency Braking (AEB), the system uses the highly accurate distance (Xdistance​) and relative velocity (Vx​) of the nearest fused object in its path to calculate the Time-to-Collision (TTC). If the TTC falls below a predefined safety threshold, a braking command is automatically triggered. For Adaptive Cruise Control (ACC), the system can lock onto a fused object directly ahead, using its precise distance and velocity to modulate the vehicle's speed and maintain a safe following distance.

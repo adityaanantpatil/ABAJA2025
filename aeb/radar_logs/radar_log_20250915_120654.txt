@@ -1,0 +1,13 @@
+***RADAR DATA LOG***
+***START DATE AND TIME 09/15/2025 12:06:54.542***
+***HEX***
+***500 KBPS***
+***Kvaser USBcan Light 2xHS***
+***[START LOGGING SESSION]***
+Time	Dir	ID	DLC	Data			Parsed_Info
+--------------------------------------------------------------------------------
+12:06:54.542 Tx 0x3F5 8 00 00 00 00 00 00 00 00 (Vehicle Speed: 0.0 km/h)
+12:07:22.943	ERROR	---	---	CAN Error: A hardware error was detected (-15)
+***[END LOGGING SESSION]***
+***END DATE AND TIME 09/15/2025 12:07:22.953***
+***TOTAL FRAMES: 0***

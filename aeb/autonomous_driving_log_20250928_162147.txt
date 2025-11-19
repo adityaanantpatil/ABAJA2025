@@ -1,0 +1,49 @@
+*** AUTONOMOUS DRIVING LOG ***
+*** START TIME: 2025-09-28 16:21:47.065946 ***
+--------------------------------------------------
+16:21:47.066: Starting Autonomous Driving System
+16:21:47.178: Camera initialized successfully
+16:21:47.203: Radar initialized on channel 1
+16:21:47.204: Radar monitoring started
+16:21:47.205: Control loop started
+16:21:47.206: Camera display started
+16:21:47.206: All systems started successfully
+16:21:50.124: Increasing acceleration to 10%
+16:21:53.137: Increasing acceleration to 20%
+16:21:56.153: Increasing acceleration to 40%
+16:21:59.168: Increasing acceleration to 60%
+16:22:02.183: Increasing acceleration to 100%
+16:22:03.087: EMERGENCY BRAKE! Object detected at 9.88m
+16:22:15.551: Manual emergency brake activated
+16:22:16.051: Manual emergency brake activated
+16:22:16.083: Manual emergency brake activated
+16:22:16.115: Manual emergency brake activated
+16:22:16.149: Manual emergency brake activated
+16:22:16.183: Manual emergency brake activated
+16:22:16.215: Manual emergency brake activated
+16:22:16.251: Manual emergency brake activated
+16:22:16.283: Manual emergency brake activated
+16:22:16.316: Manual emergency brake activated
+16:22:16.351: Manual emergency brake activated
+16:22:16.714: Manual emergency brake activated
+16:22:17.213: Manual emergency brake activated
+16:22:17.251: Manual emergency brake activated
+16:22:17.283: Manual emergency brake activated
+16:22:17.316: Manual emergency brake activated
+16:22:17.351: Manual emergency brake activated
+16:22:17.384: Manual emergency brake activated
+16:22:17.416: Manual emergency brake activated
+16:22:17.451: Manual emergency brake activated
+16:22:17.483: Manual emergency brake activated
+16:22:17.516: Manual emergency brake activated
+16:22:17.551: Manual emergency brake activated
+16:22:25.196: Object cleared, resuming normal operation
+16:22:25.197: Increasing acceleration to 10%
+16:22:28.209: Increasing acceleration to 20%
+16:22:29.017: EMERGENCY BRAKE! Object detected at 9.99m
+16:22:52.716: Manual emergency brake activated
+16:22:53.084: Manual emergency brake activated
+16:22:53.284: Manual emergency brake activated
+16:22:53.785: Emergency stop requested by user
+16:22:53.785: Stopping Autonomous Driving System
+*** END TIME: 2025-09-28 16:22:53.894478 ***

@@ -1,0 +1,15 @@
+*** THROTTLE-ONLY ACC CONTROL LOG ***
+*** MOTOR CUTOFF SOLUTION ***
+*** START TIME: 2025-09-29 19:50:48.143337 ***
+------------------------------------------------------------
+19:50:48.143: Starting Throttle-Only ACC System (Motor Cutoff Solution)
+19:50:48.262: Camera initialized successfully
+19:50:48.276: Radar initialized on channel 1
+19:50:48.278: GNSS initialized on /dev/ttyTHS1
+19:50:48.279: GNSS monitoring started
+19:50:48.279: Radar monitoring started
+19:50:48.280: THROTTLE-ONLY CONTROL LOOP STARTED
+19:50:48.280: Camera display started
+19:50:48.280: All systems started successfully
+19:50:55.269: Stopping Throttle-Only ACC System
+*** END TIME: 2025-09-29 19:50:55.333762 ***
